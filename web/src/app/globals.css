@@ -1,26 +1,34 @@
+/* Estilos do site inteiro: cores, fontes e o fundo listrado
+   dos espaços reservados para fotos e mapas. */
+   
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-forest: #0e2a20;
+  --color-forest-2: #163828;
+  --color-forest-line: #3a5a4a;
+  --color-leaf: #1f5a3d;
+  --color-ink: #13241b;
+  --color-muted: #4f5e55;
+  --color-paper: #f5f6f1;
+  --color-sage: #e8ede3;
+  --color-line: #dde3d8;
+  --color-line-strong: #c5cec0;
+  --color-mist: #c9d3c8;
+  --color-accent: #e9b23a;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.placeholder-light {
+  background: repeating-linear-gradient(135deg, #d9e0d4 0 14px, #cfd8ca 14px 28px);
+}
+.placeholder-dark {
+  background: repeating-linear-gradient(135deg, #163828 0 14px, #1b4130 14px 28px);
 }
