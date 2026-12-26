@@ -1,0 +1,6653 @@
+{
+ "48627": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:02.863Z",
+   "dado": 3150935
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:04.875Z",
+   "dado": {
+    "registros": 19592,
+    "meses": [
+     49,
+     47,
+     49,
+     178,
+     448,
+     2307,
+     6940,
+     4386,
+     2568,
+     958,
+     158,
+     32
+    ],
+    "paises": [
+     [
+      "US",
+      16722
+     ],
+     [
+      "CA",
+      1166
+     ],
+     [
+      "DE",
+      234
+     ],
+     [
+      "SE",
+      197
+     ],
+     [
+      "FR",
+      122
+     ],
+     [
+      "NL",
+      106
+     ],
+     [
+      "AT",
+      45
+     ],
+     [
+      "BE",
+      43
+     ],
+     [
+      "ZZ",
+      41
+     ],
+     [
+      "RU",
+      40
+     ],
+     [
+      "KZ",
+      37
+     ],
+     [
+      "UA",
+      34
+     ],
+     [
+      "PL",
+      32
+     ],
+     [
+      "KR",
+      27
+     ],
+     [
+      "NO",
+      22
+     ],
+     [
+      "BR",
+      20
+     ],
+     [
+      "PT",
+      15
+     ],
+     [
+      "ES",
+      14
+     ],
+     [
+      "CH",
+      11
+     ],
+     [
+      "CN",
+      11
+     ],
+     [
+      "GB",
+      11
+     ],
+     [
+      "CZ",
+      10
+     ],
+     [
+      "DK",
+      6
+     ],
+     [
+      "EE",
+      6
+     ],
+     [
+      "TR",
+      6
+     ],
+     [
+      "SI",
+      5
+     ],
+     [
+      "BY",
+      4
+     ],
+     [
+      "NZ",
+      4
+     ],
+     [
+      "SK",
+      4
+     ],
+     [
+      "CR",
+      3
+     ],
+     [
+      "IT",
+      3
+     ],
+     [
+      "PK",
+      3
+     ],
+     [
+      "BG",
+      2
+     ],
+     [
+      "HU",
+      2
+     ],
+     [
+      "LT",
+      2
+     ],
+     [
+      "MX",
+      2
+     ],
+     [
+      "BA",
+      1
+     ],
+     [
+      "BO",
+      1
+     ],
+     [
+      "CK",
+      1
+     ],
+     [
+      "JP",
+      1
+     ],
+     [
+      "LU",
+      1
+     ],
+     [
+      "VC",
+      1
+     ]
+    ]
+   }
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:04.997Z",
+   "dado": "LC"
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:05.277Z",
+   "dado": {
+    "come": [
+     [
+      "Bombus terrestris",
+      ""
+     ],
+     [
+      "Bombus vestalis",
+      ""
+     ],
+     [
+      "Bombus pascuorum",
+      ""
+     ],
+     [
+      "Glenostictia pictifrons",
+      ""
+     ],
+     [
+      "Bracon mellitor",
+      ""
+     ],
+     [
+      "Epistrophella emarginata",
+      ""
+     ]
+    ],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:05.306Z",
+   "dado": [
+    "Brauneria purpurea",
+    "Helichroa purpurea",
+    "Lepachys purpurea",
+    "Rudbeckia purpurea",
+    "Echinacea intermedia",
+    "Echinacea serotina",
+    "Helichroa alba",
+    "Helichroa amoena"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:05.322Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:05.181Z",
+   "dado": 1
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:05.415Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:05.438Z",
+   "dado": [
+    "Heliantheae",
+    "Asteroideae",
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  }
+ },
+ "51454": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:00.695Z",
+   "dado": 2874199
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:02.355Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:02.546Z",
+   "dado": {
+    "registros": 27739,
+    "meses": [
+     901,
+     728,
+     744,
+     1024,
+     2794,
+     3381,
+     3210,
+     3846,
+     3206,
+     3129,
+     1948,
+     1107
+    ],
+    "paises": [
+     [
+      "IT",
+      8004
+     ],
+     [
+      "ES",
+      6235
+     ],
+     [
+      "AR",
+      4275
+     ],
+     [
+      "BR",
+      1247
+     ],
+     [
+      "FR",
+      958
+     ],
+     [
+      "AU",
+      951
+     ],
+     [
+      "US",
+      895
+     ],
+     [
+      "CL",
+      822
+     ],
+     [
+      "GB",
+      589
+     ],
+     [
+      "ZA",
+      588
+     ],
+     [
+      "UY",
+      431
+     ],
+     [
+      "NZ",
+      332
+     ],
+     [
+      "PT",
+      321
+     ],
+     [
+      "PY",
+      284
+     ],
+     [
+      "NL",
+      174
+     ],
+     [
+      "CH",
+      161
+     ],
+     [
+      "BE",
+      151
+     ],
+     [
+      "DE",
+      134
+     ],
+     [
+      "HR",
+      73
+     ],
+     [
+      "JP",
+      72
+     ],
+     [
+      "ZZ",
+      67
+     ],
+     [
+      "CN",
+      66
+     ],
+     [
+      "GR",
+      35
+     ],
+     [
+      "SI",
+      35
+     ],
+     [
+      "MX",
+      29
+     ],
+     [
+      "ET",
+      27
+     ],
+     [
+      "AL",
+      23
+     ],
+     [
+      "PE",
+      15
+     ],
+     [
+      "BO",
+      14
+     ],
+     [
+      "GE",
+      13
+     ],
+     [
+      "IN",
+      10
+     ],
+     [
+      "KR",
+      9
+     ],
+     [
+      "RU",
+      9
+     ],
+     [
+      "NO",
+      5
+     ],
+     [
+      "NP",
+      5
+     ],
+     [
+      "SE",
+      5
+     ],
+     [
+      "SM",
+      5
+     ],
+     [
+      "UA",
+      5
+     ],
+     [
+      "AT",
+      4
+     ],
+     [
+      "BM",
+      4
+     ],
+     [
+      "CO",
+      4
+     ],
+     [
+      "HN",
+      4
+     ],
+     [
+      "PF",
+      4
+     ],
+     [
+      "PK",
+      4
+     ],
+     [
+      "RE",
+      4
+     ],
+     [
+      "RS",
+      4
+     ],
+     [
+      "CY",
+      3
+     ],
+     [
+      "EC",
+      3
+     ],
+     [
+      "GY",
+      3
+     ],
+     [
+      "LK",
+      3
+     ],
+     [
+      "ME",
+      3
+     ],
+     [
+      "MK",
+      3
+     ],
+     [
+      "NC",
+      3
+     ],
+     [
+      "PL",
+      3
+     ],
+     [
+      "TN",
+      3
+     ],
+     [
+      "TW",
+      3
+     ],
+     [
+      "BG",
+      2
+     ],
+     [
+      "EG",
+      2
+     ],
+     [
+      "GT",
+      2
+     ],
+     [
+      "ID",
+      2
+     ],
+     [
+      "IM",
+      2
+     ],
+     [
+      "KE",
+      2
+     ],
+     [
+      "LA",
+      2
+     ],
+     [
+      "MA",
+      2
+     ],
+     [
+      "MG",
+      2
+     ],
+     [
+      "MT",
+      2
+     ],
+     [
+      "NF",
+      2
+     ],
+     [
+      "RO",
+      2
+     ],
+     [
+      "TO",
+      2
+     ],
+     [
+      "AD",
+      1
+     ],
+     [
+      "AZ",
+      1
+     ],
+     [
+      "BA",
+      1
+     ],
+     [
+      "BT",
+      1
+     ],
+     [
+      "CA",
+      1
+     ],
+     [
+      "CD",
+      1
+     ],
+     [
+      "CR",
+      1
+     ],
+     [
+      "CZ",
+      1
+     ],
+     [
+      "DK",
+      1
+     ],
+     [
+      "EE",
+      1
+     ],
+     [
+      "FI",
+      1
+     ],
+     [
+      "GD",
+      1
+     ],
+     [
+      "GI",
+      1
+     ],
+     [
+      "HU",
+      1
+     ],
+     [
+      "IE",
+      1
+     ],
+     [
+      "LS",
+      1
+     ],
+     [
+      "PG",
+      1
+     ],
+     [
+      "PS",
+      1
+     ],
+     [
+      "SA",
+      1
+     ],
+     [
+      "SC",
+      1
+     ],
+     [
+      "SH",
+      1
+     ],
+     [
+      "VE",
+      1
+     ],
+     [
+      "ZW",
+      1
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:02.791Z",
+   "dado": {
+    "come": [
+     [
+      "Bombus bellicosus",
+      ""
+     ],
+     [
+      "Augochlorella ephyra",
+      ""
+     ],
+     [
+      "Xylocopa ciliata",
+      ""
+     ],
+     [
+      "Augochlora semiramis",
+      ""
+     ],
+     [
+      "Xylocopa augusti",
+      ""
+     ]
+    ],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:02.810Z",
+   "dado": [
+    "Granadilla caerulea",
+    "Passiflora chinensis",
+    "Passiflora granadilla",
+    "Passiflora hartwiesiana",
+    "Passiflora loureiroi",
+    "Passiflora mayana",
+    "Passiflora selloi",
+    "Passiflora stenophylla"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:02.826Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:02.962Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:02.971Z",
+   "dado": {
+    "de": "genero",
+    "nome": "Passiflora",
+    "min": 23.04,
+    "max": 27.3
+   }
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:02.993Z",
+   "dado": [
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  }
+ },
+ "52666": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5421410
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "VU"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 3988,
+    "meses": [
+     49,
+     78,
+     191,
+     411,
+     621,
+     480,
+     233,
+     207,
+     240,
+     262,
+     157,
+     55
+    ],
+    "paises": [
+     [
+      "US",
+      3670
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:55:56.308Z",
+   "dado": []
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T22:55:57.076Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:55:56.461Z",
+   "dado": 2
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:55:56.472Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:55:57.334Z",
+   "dado": [
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:49.574Z",
+   "dado": [
+    {
+     "pagina": 34071915,
+     "livro": "Botany for young people: Part 2, How plants behave",
+     "ano": 1872
+    },
+    {
+     "pagina": 34119685,
+     "livro": "Descriptive and physiological botany",
+     "ano": 1837
+    },
+    {
+     "pagina": 307056,
+     "livro": "New illustration of the sexual system of Carolus von Linnaeus",
+     "ano": 1807
+    }
+   ]
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 52666,
+    "cientifico": "Dionaea muscipula",
+    "nome": "Venus Flytrap",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Caryophyllales"
+     ],
+     [
+      "Family",
+      "Droseraceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "/fotos/dioneia-0.webp",
+     "mini": "/fotos/dioneia-p.webp",
+     "autor": "Rosario Douglas",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/179262536",
+     "pos": [
+      50,
+      50
+     ],
+     "razao": 1.5
+    },
+    {
+     "url": "/fotos/dioneia-1.webp",
+     "mini": "/fotos/dioneia-1.webp",
+     "autor": "Reid Hardin",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/259126340",
+     "razao": 1.501
+    },
+    {
+     "url": "/fotos/dioneia-2.webp",
+     "mini": "/fotos/dioneia-2.webp",
+     "autor": "Chris Wyse",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/242486927",
+     "razao": 1.333
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "Closes its leaf only when an insect touches the hairs twice in a row.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Venus Flytrap",
+    "wikipedia": "https://en.wikipedia.org/wiki/Venus_flytrap",
+    "col": "36B65",
+    "eol": "584643",
+    "commons": "Dionaea muscipula"
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "US"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "4": 19,
+    "5": 11,
+    "8": 69,
+    "12": 2
+   }
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:59:13.941Z",
+   "dado": [
+    [
+     "United States",
+     "Imperiled"
+    ]
+   ]
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:59:14.088Z",
+   "dado": null
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:59:14.196Z",
+   "dado": {
+    "rega": "Moderate",
+    "luz": [
+     "full sun",
+     "part shade"
+    ],
+    "ciclo": "Lives for many years"
+   }
+  }
+ },
+ "53821": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5275521
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 1548,
+    "meses": [
+     95,
+     66,
+     68,
+     62,
+     87,
+     96,
+     96,
+     104,
+     122,
+     126,
+     100,
+     129
+    ],
+    "paises": [
+     [
+      "NA",
+      1020
+     ],
+     [
+      "AO",
+      198
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:55:37.010Z",
+   "dado": [
+    "Tumboa bainesii",
+    "Tumboa strobilifera",
+    "Welwitschia bainesii",
+    "Welwitschia namibiana",
+    "Welwitschia mirabilis subsp. mirabilis",
+    "Welwitschia mirabilis subsp. namibiana"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:55:36.739Z",
+   "dado": 1
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:55:37.494Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:55:37.573Z",
+   "dado": [
+    "Gnetidae",
+    "Acrogymnospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T22:55:39.336Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:41.582Z",
+   "dado": [
+    {
+     "pagina": 41316866,
+     "livro": "The American naturalist",
+     "ano": 1878
+    },
+    {
+     "pagina": 438969,
+     "livro": "Curtis's botanical magazine",
+     "ano": 1863
+    },
+    {
+     "pagina": 13624216,
+     "livro": "The natural history of plants",
+     "ano": 1895
+    }
+   ]
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 53821,
+    "cientifico": "Welwitschia mirabilis",
+    "nome": "Welwitschia",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Gnetopsida"
+     ],
+     [
+      "Order",
+      "Welwitschiales"
+     ],
+     [
+      "Family",
+      "Welwitschiaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "/fotos/welwitschia-0.webp",
+     "mini": "/fotos/welwitschia-p.webp",
+     "autor": "dune_ninja",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/140856221",
+     "pos": [
+      50,
+      50
+     ],
+     "razao": 1.333
+    },
+    {
+     "url": "/fotos/welwitschia-1.webp",
+     "mini": "/fotos/welwitschia-1.webp",
+     "autor": "Joey Santore",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/116663126",
+     "razao": 1.501
+    },
+    {
+     "url": "/fotos/welwitschia-2.webp",
+     "mini": "/fotos/welwitschia-2.webp",
+     "autor": "Margaret Bonner",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/408226184",
+     "razao": 1.778
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "It has only two leaves, which keep growing for its whole life.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Welwitschia",
+    "wikipedia": "https://en.wikipedia.org/wiki/Welwitschia_mirabilis",
+    "col": "5BX2Q",
+    "eol": "1156352",
+    "commons": "Welwitschia mirabilis"
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "NA",
+    "AO"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "7": 15,
+    "13": 85
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:59:13.943Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:59:13.933Z",
+   "dado": null
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:59:14.985Z",
+   "dado": null
+  }
+ },
+ "54449": {
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 54449,
+    "cientifico": "Carnegiea gigantea",
+    "nome": "Saguaro",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Caryophyllales"
+     ],
+     [
+      "Family",
+      "Cactaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34304159/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/34304159/medium.jpg",
+     "autor": "John Brew",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/22157636",
+     "razao": 1.333,
+     "pos": [
+      70,
+      45
+     ]
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113108388/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/113108388/medium.jpeg",
+     "autor": "Bob Miller",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/69675929",
+     "razao": 0.75
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173347219/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/173347219/medium.jpg",
+     "autor": "David Rankin",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/103557678",
+     "razao": 1.333
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "Grows very slowly: its first arm can take more than 50 years to appear.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saguaro",
+    "wikipedia": "https://en.wikipedia.org/wiki/Saguaro",
+    "col": "5XBVT",
+    "eol": "483624",
+    "commons": "Carnegiea gigantea"
+   }
+  },
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5384200
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 52422,
+    "meses": [
+     4137,
+     4830,
+     5599,
+     6924,
+     10151,
+     2090,
+     1914,
+     1747,
+     2574,
+     3349,
+     2581,
+     4539
+    ],
+    "paises": [
+     [
+      "US",
+      49935
+     ],
+     [
+      "MX",
+      2339
+     ]
+    ]
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "US",
+    "MX"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "2": 5,
+    "3": 2,
+    "5": 8,
+    "13": 84
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [
+     [
+      "Leptonycteris yerbabuenae",
+      "lesser long-nosed bat"
+     ],
+     [
+      "Leptonycteris nivalis",
+      "Mexican long-nosed bat"
+     ]
+    ],
+    "comido": []
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:57.815Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-26T16:58:57.384Z",
+   "dado": 2
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:57.574Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-26T16:58:57.620Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:57.824Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-26T16:58:58.510Z",
+   "dado": [
+    "Echinocereeae",
+    "Cactoideae",
+    "Cactineae",
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-26T17:03:53.982Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:59:03.597Z",
+   "dado": [
+    {
+     "pagina": 41416923,
+     "livro": "The American naturalist",
+     "ano": 1881
+    },
+    {
+     "pagina": 27758706,
+     "livro": "Flore des serres et des jardins de l'Europe",
+     "ano": 1854
+    },
+    {
+     "pagina": 33846617,
+     "livro": "A history of British fossil mammals and birds",
+     "ano": 1846
+    }
+   ]
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-26T16:59:50.047Z",
+   "dado": [
+    "Cereus giganteus",
+    "Pilocereus giganteus",
+    "Carnegiea gigantea f. aberrans",
+    "Carnegiea gigantea f. cristata"
+   ]
+  }
+ },
+ "56133": {
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 56133,
+    "cientifico": "Quercus robur",
+    "nome": "English Oak",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Fagales"
+     ],
+     [
+      "Family",
+      "Fagaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454986415/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/454986415/medium.jpeg",
+     "autor": "Sylvain Montagner",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/254057460",
+     "razao": 1.5,
+     "pos": [
+      40,
+      40
+     ]
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216854955/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/216854955/medium.jpeg",
+     "autor": "Nico",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/127718410",
+     "razao": 1.5
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592576646/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/592576646/medium.jpg",
+     "autor": "Patrice Dupont",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/327121814",
+     "razao": 0.75
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "It can live for centuries and shelters hundreds of other species.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "English Oak",
+    "wikipedia": "https://en.wikipedia.org/wiki/Quercus_robur",
+    "col": "4R5YN",
+    "eol": "1151323",
+    "commons": "Quercus robur"
+   }
+  },
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 2878688
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 1743842,
+    "meses": [
+     77405,
+     36403,
+     55648,
+     97385,
+     162985,
+     193562,
+     198701,
+     182215,
+     156431,
+     103771,
+     55335,
+     33050
+    ],
+    "paises": [
+     [
+      "FR",
+      325070
+     ],
+     [
+      "GB",
+      321146
+     ],
+     [
+      "DE",
+      262908
+     ],
+     [
+      "SE",
+      215420
+     ],
+     [
+      "NL",
+      197104
+     ],
+     [
+      "DK",
+      106546
+     ],
+     [
+      "BE",
+      59484
+     ],
+     [
+      "PL",
+      46579
+     ],
+     [
+      "RU",
+      37845
+     ],
+     [
+      "LU",
+      23541
+     ],
+     [
+      "AT",
+      23489
+     ],
+     [
+      "NO",
+      20811
+     ]
+    ]
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "GB",
+    "FR",
+    "DE",
+    "SE",
+    "DK",
+    "NL",
+    "BE",
+    "PL",
+    "NO",
+    "FI",
+    "IE",
+    "ES",
+    "PT",
+    "IT",
+    "CH",
+    "AT",
+    "CZ",
+    "SK",
+    "HU",
+    "RO",
+    "BG",
+    "GR",
+    "UA",
+    "BY",
+    "RU",
+    "EE",
+    "LV",
+    "LT",
+    "TR"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "4": 66,
+    "5": 5,
+    "6": 11,
+    "8": 8,
+    "10": 1,
+    "11": 1,
+    "12": 7
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [
+     [
+      "Bombus terrestris",
+      "buff-tailed bumblebee"
+     ],
+     [
+      "Andrena ferox",
+      ""
+     ],
+     [
+      "Lasioglossum monstrificum",
+      ""
+     ],
+     [
+      "Lasioglossum marginatum",
+      ""
+     ],
+     [
+      "Lasioglossum pygmaeum",
+      ""
+     ],
+     [
+      "Nomada mutica",
+      ""
+     ]
+    ],
+    "comido": []
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:57.842Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-26T16:58:57.378Z",
+   "dado": 7
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-26T16:58:57.417Z",
+   "dado": {
+    "de": "especie",
+    "nome": "Quercus robur",
+    "min": 5.333,
+    "max": 11.63
+   }
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:57.823Z",
+   "dado": null
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:57.936Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-26T16:58:58.682Z",
+   "dado": [
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-26T17:01:42.582Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:59:07.584Z",
+   "dado": [
+    {
+     "pagina": 60736033,
+     "livro": "D. Io. Hieron. Kniphofii pathol. et prax. in Acad. Erfurt. prof. publ. ordin. facult. med. senior. et adsess. primar., Acad. Caesar. nat. curiosor adiuncti, et bibliothecarii Botanica in originali, seu, Herbarium vivum",
+     "ano": 1758
+    },
+    {
+     "pagina": 8212237,
+     "livro": "Insecten",
+     "ano": 1881
+    },
+    {
+     "pagina": 9440993,
+     "livro": "Die Pflanzenfeinde aus der Klasse der Insekten",
+     "ano": 1874
+    }
+   ]
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-26T16:59:50.036Z",
+   "dado": []
+  }
+ },
+ "57983": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:35:59.036Z",
+   "dado": 9206251
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:01.205Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:01.220Z",
+   "dado": {
+    "registros": 110864,
+    "meses": [
+     1014,
+     797,
+     1028,
+     4012,
+     4207,
+     8130,
+     14760,
+     17422,
+     14564,
+     5915,
+     2092,
+     753
+    ],
+    "paises": [
+     [
+      "US",
+      37482
+     ],
+     [
+      "GB",
+      8487
+     ],
+     [
+      "SE",
+      6856
+     ],
+     [
+      "DE",
+      6559
+     ],
+     [
+      "FR",
+      4684
+     ],
+     [
+      "AF",
+      3600
+     ],
+     [
+      "RU",
+      3477
+     ],
+     [
+      "BE",
+      3379
+     ],
+     [
+      "MX",
+      3379
+     ],
+     [
+      "NL",
+      3112
+     ],
+     [
+      "CA",
+      2215
+     ],
+     [
+      "ES",
+      1711
+     ],
+     [
+      "FI",
+      1701
+     ],
+     [
+      "HU",
+      1299
+     ],
+     [
+      "DK",
+      1214
+     ],
+     [
+      "UA",
+      1162
+     ],
+     [
+      "RO",
+      1101
+     ],
+     [
+      "CH",
+      1009
+     ],
+     [
+      "AT",
+      931
+     ],
+     [
+      "NO",
+      926
+     ],
+     [
+      "AU",
+      753
+     ],
+     [
+      "IL",
+      697
+     ],
+     [
+      "IT",
+      622
+     ],
+     [
+      "PL",
+      549
+     ],
+     [
+      "TR",
+      418
+     ],
+     [
+      "AR",
+      339
+     ],
+     [
+      "BR",
+      272
+     ],
+     [
+      "BG",
+      246
+     ],
+     [
+      "CN",
+      246
+     ],
+     [
+      "PT",
+      239
+     ],
+     [
+      "CZ",
+      235
+     ],
+     [
+      "TZ",
+      166
+     ],
+     [
+      "IN",
+      148
+     ],
+     [
+      "IR",
+      148
+     ],
+     [
+      "ZA",
+      134
+     ],
+     [
+      "EE",
+      127
+     ],
+     [
+      "SK",
+      120
+     ],
+     [
+      "KR",
+      119
+     ],
+     [
+      "PK",
+      104
+     ],
+     [
+      "JP",
+      91
+     ],
+     [
+      "ZZ",
+      91
+     ],
+     [
+      "ZM",
+      90
+     ],
+     [
+      "ZW",
+      79
+     ],
+     [
+      "KZ",
+      77
+     ],
+     [
+      "CO",
+      65
+     ],
+     [
+      "CL",
+      63
+     ],
+     [
+      "LU",
+      63
+     ],
+     [
+      "NZ",
+      62
+     ],
+     [
+      "RS",
+      56
+     ],
+     [
+      "BY",
+      52
+     ],
+     [
+      "IQ",
+      52
+     ],
+     [
+      "GR",
+      47
+     ],
+     [
+      "ET",
+      44
+     ],
+     [
+      "MW",
+      42
+     ],
+     [
+      "IM",
+      40
+     ],
+     [
+      "IE",
+      37
+     ],
+     [
+      "EG",
+      34
+     ],
+     [
+      "UY",
+      32
+     ],
+     [
+      "KE",
+      30
+     ],
+     [
+      "TH",
+      30
+     ],
+     [
+      "TW",
+      28
+     ],
+     [
+      "CD",
+      27
+     ],
+     [
+      "CU",
+      27
+     ],
+     [
+      "PE",
+      27
+     ],
+     [
+      "PR",
+      27
+     ],
+     [
+      "ID",
+      26
+     ],
+     [
+      "EC",
+      25
+     ],
+     [
+      "HR",
+      25
+     ],
+     [
+      "SI",
+      24
+     ],
+     [
+      "GE",
+      23
+     ],
+     [
+      "HK",
+      22
+     ],
+     [
+      "CM",
+      21
+     ],
+     [
+      "PA",
+      21
+     ],
+     [
+      "PH",
+      20
+     ],
+     [
+      "DZ",
+      19
+     ],
+     [
+      "CR",
+      18
+     ],
+     [
+      "HN",
+      18
+     ],
+     [
+      "JO",
+      18
+     ],
+     [
+      "MA",
+      18
+     ],
+     [
+      "UG",
+      17
+     ],
+     [
+      "BO",
+      15
+     ],
+     [
+      "GT",
+      14
+     ],
+     [
+      "MD",
+      14
+     ],
+     [
+      "SV",
+      14
+     ],
+     [
+      "MN",
+      12
+     ],
+     [
+      "AM",
+      11
+     ],
+     [
+      "MY",
+      11
+     ],
+     [
+      "RE",
+      11
+     ],
+     [
+      "DO",
+      10
+     ],
+     [
+      "BD",
+      9
+     ],
+     [
+      "BT",
+      9
+     ],
+     [
+      "LT",
+      9
+     ],
+     [
+      "BA",
+      8
+     ],
+     [
+      "KP",
+      8
+     ],
+     [
+      "MG",
+      8
+     ],
+     [
+      "TN",
+      8
+     ],
+     [
+      "AL",
+      7
+     ],
+     [
+      "AX",
+      6
+     ],
+     [
+      "LV",
+      6
+     ],
+     [
+      "MK",
+      6
+     ],
+     [
+      "NG",
+      6
+     ],
+     [
+      "NP",
+      6
+     ],
+     [
+      "PF",
+      6
+     ],
+     [
+      "SY",
+      6
+     ],
+     [
+      "AE",
+      5
+     ],
+     [
+      "KW",
+      5
+     ],
+     [
+      "LS",
+      5
+     ],
+     [
+      "NI",
+      5
+     ],
+     [
+      "GF",
+      4
+     ],
+     [
+      "PM",
+      4
+     ],
+     [
+      "PS",
+      4
+     ],
+     [
+      "RW",
+      4
+     ],
+     [
+      "TO",
+      4
+     ],
+     [
+      "VE",
+      4
+     ],
+     [
+      "AO",
+      3
+     ],
+     [
+      "AZ",
+      3
+     ],
+     [
+      "BJ",
+      3
+     ],
+     [
+      "BM",
+      3
+     ],
+     [
+      "GP",
+      3
+     ],
+     [
+      "IS",
+      3
+     ],
+     [
+      "MQ",
+      3
+     ],
+     [
+      "NA",
+      3
+     ],
+     [
+      "NC",
+      3
+     ],
+     [
+      "SG",
+      3
+     ],
+     [
+      "YT",
+      3
+     ],
+     [
+      "BW",
+      2
+     ],
+     [
+      "CY",
+      2
+     ],
+     [
+      "GL",
+      2
+     ],
+     [
+      "GQ",
+      2
+     ],
+     [
+      "GY",
+      2
+     ],
+     [
+      "HT",
+      2
+     ],
+     [
+      "LB",
+      2
+     ],
+     [
+      "MC",
+      2
+     ],
+     [
+      "PY",
+      2
+     ],
+     [
+      "SD",
+      2
+     ],
+     [
+      "SO",
+      2
+     ],
+     [
+      "TG",
+      2
+     ],
+     [
+      "VN",
+      2
+     ],
+     [
+      "BI",
+      1
+     ],
+     [
+      "BL",
+      1
+     ],
+     [
+      "BN",
+      1
+     ],
+     [
+      "BS",
+      1
+     ],
+     [
+      "BZ",
+      1
+     ],
+     [
+      "GG",
+      1
+     ],
+     [
+      "GI",
+      1
+     ],
+     [
+      "JE",
+      1
+     ],
+     [
+      "KG",
+      1
+     ],
+     [
+      "LA",
+      1
+     ],
+     [
+      "LI",
+      1
+     ],
+     [
+      "LK",
+      1
+     ],
+     [
+      "ME",
+      1
+     ],
+     [
+      "MM",
+      1
+     ],
+     [
+      "MS",
+      1
+     ],
+     [
+      "SA",
+      1
+     ],
+     [
+      "SC",
+      1
+     ],
+     [
+      "SJ",
+      1
+     ],
+     [
+      "TD",
+      1
+     ],
+     [
+      "TL",
+      1
+     ],
+     [
+      "TT",
+      1
+     ],
+     [
+      "VI",
+      1
+     ]
+    ]
+   }
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:01.324Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:01.323Z",
+   "dado": 14
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:01.375Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:01.376Z",
+   "dado": [
+    "Heliantheae",
+    "Asteroideae",
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:01.387Z",
+   "dado": {
+    "come": [
+     [
+      "Bombus terrestris",
+      ""
+     ],
+     [
+      "Apis mellifera",
+      ""
+     ],
+     [
+      "Halictus scabiosae",
+      ""
+     ],
+     [
+      "Lasioglossum subhirtum",
+      ""
+     ],
+     [
+      "Bombus pascuorum",
+      ""
+     ],
+     [
+      "Bombus lapidarius",
+      ""
+     ]
+    ],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:01.427Z",
+   "dado": [
+    "Helianthus aridus",
+    "Helianthus erythrocarpus",
+    "Helianthus indicus",
+    "Helianthus jaegeri",
+    "Helianthus lenticularis",
+    "Helianthus lindheimerianus",
+    "Helianthus macrocarpus",
+    "Helianthus ovatus"
+   ]
+  }
+ },
+ "59567": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 2684120
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "EN"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 21433,
+    "meses": [
+     585,
+     624,
+     873,
+     1072,
+     1736,
+     1956,
+     2057,
+     2183,
+     1517,
+     1528,
+     814,
+     597
+    ],
+    "paises": [
+     [
+      "US",
+      7264
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:55:40.546Z",
+   "dado": [
+    "Americus gigantea",
+    "Americus giganteus",
+    "Sequoia wellingtonia",
+    "Steinhauera gigantea",
+    "Taxodium giganteum",
+    "Taxodium washingtonianum",
+    "Washingtonia californica",
+    "Washingtonia gigantea"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:55:40.700Z",
+   "dado": 2
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:55:40.711Z",
+   "dado": {
+    "de": "genero",
+    "nome": "Sequoiadendron",
+    "min": 72.2,
+    "max": 83.6
+   }
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:55:41.566Z",
+   "dado": [
+    "Cupressales",
+    "Pinidae",
+    "Acrogymnospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T22:55:42.568Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:41.341Z",
+   "dado": null
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 59567,
+    "cientifico": "Sequoiadendron giganteum",
+    "nome": "Giant Sequoia",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Pinopsida"
+     ],
+     [
+      "Order",
+      "Pinales"
+     ],
+     [
+      "Family",
+      "Cupressaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "/fotos/sequoia-0.webp",
+     "mini": "/fotos/sequoia-p.webp",
+     "autor": "Dean Hester",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/259121220",
+     "pos": [
+      50,
+      40
+     ],
+     "razao": 0.75
+    },
+    {
+     "url": "/fotos/sequoia-1.webp",
+     "mini": "/fotos/sequoia-1.webp",
+     "autor": "Hank Raizen",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/407125763",
+     "razao": 0.753
+    },
+    {
+     "url": "/fotos/sequoia-2.webp",
+     "mini": "/fotos/sequoia-2.webp",
+     "autor": "Jeff Lahr",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/64273031",
+     "razao": 0.682
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "The largest tree in the world by volume of wood.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Giant Sequoia",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum",
+    "col": "4WSQK",
+    "eol": "323361",
+    "commons": "Sequoiadendron giganteum"
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "US"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "4": 7,
+    "5": 56,
+    "8": 6,
+    "12": 26,
+    "13": 5
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:38.270Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:38.188Z",
+   "dado": [
+    [
+     "United States",
+     "Vulnerable"
+    ]
+   ]
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:38.659Z",
+   "dado": null
+  }
+ },
+ "82814": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 2882449
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 10050,
+    "meses": [
+     265,
+     260,
+     312,
+     464,
+     524,
+     1156,
+     1660,
+     1705,
+     998,
+     627,
+     373,
+     259
+    ],
+    "paises": [
+     [
+      "CN",
+      1231
+     ],
+     [
+      "JP",
+      942
+     ],
+     [
+      "AU",
+      849
+     ],
+     [
+      "IN",
+      729
+     ],
+     [
+      "TH",
+      618
+     ],
+     [
+      "VN",
+      483
+     ],
+     [
+      "KR",
+      472
+     ],
+     [
+      "ID",
+      222
+     ],
+     [
+      "LK",
+      159
+     ],
+     [
+      "KH",
+      113
+     ],
+     [
+      "MM",
+      24
+     ],
+     [
+      "NP",
+      16
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:55:46.598Z",
+   "dado": [
+    "Nelumbium album",
+    "Nelumbium asiaticum",
+    "Nelumbium caspicum",
+    "Nelumbium caspium",
+    "Nelumbium discolor",
+    "Nelumbium javanicum",
+    "Nelumbium marginatum",
+    "Nelumbium nelumbo"
+   ]
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:55:46.563Z",
+   "dado": {
+    "de": "especie",
+    "nome": "Nelumbo nucifera",
+    "min": 0.0117,
+    "max": 2.58
+   }
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:55:46.759Z",
+   "dado": 9
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:55:46.784Z",
+   "dado": [
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T22:55:48.101Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:45.448Z",
+   "dado": [
+    {
+     "pagina": 307094,
+     "livro": "New illustration of the sexual system of Carolus von Linnaeus",
+     "ano": 1807
+    },
+    {
+     "pagina": 21659646,
+     "livro": "Australasia illustrated",
+     "ano": 1892
+    },
+    {
+     "pagina": 33893843,
+     "livro": "Flora indica",
+     "ano": 1855
+    }
+   ]
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 82814,
+    "cientifico": "Nelumbo nucifera",
+    "nome": "Sacred Lotus",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Proteales"
+     ],
+     [
+      "Family",
+      "Nelumbonaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "/fotos/lotus-0.webp",
+     "mini": "/fotos/lotus-p.webp",
+     "autor": "Chandan Hebbale",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/71675517",
+     "pos": [
+      50,
+      50
+     ],
+     "razao": 0.75
+    },
+    {
+     "url": "/fotos/lotus-1.webp",
+     "mini": "/fotos/lotus-1.webp",
+     "autor": "Oleg Kosterin",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/39273317",
+     "razao": 1.544
+    },
+    {
+     "url": "/fotos/lotus-2.webp",
+     "mini": "/fotos/lotus-2.webp",
+     "autor": "Tom Ferguson",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/169096062",
+     "razao": 0.75
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "Water rolls off its leaves and carries the dirt away.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Sacred Lotus",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+    "col": "465R5",
+    "eol": "596454",
+    "commons": "Nelumbo nucifera"
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "CN",
+    "IN",
+    "JP",
+    "TH",
+    "VN",
+    "ID",
+    "AU",
+    "KR",
+    "KH",
+    "LA",
+    "MM",
+    "NP",
+    "LK",
+    "BD"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "1": 35,
+    "2": 17,
+    "4": 31,
+    "7": 8,
+    "13": 4,
+    "14": 1
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:39.300Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:39.219Z",
+   "dado": null
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:39.854Z",
+   "dado": null
+  }
+ },
+ "83168": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 2684940
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "CR"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 17963,
+    "meses": [
+     407,
+     200,
+     618,
+     674,
+     548,
+     462,
+     726,
+     538,
+     390,
+     756,
+     448,
+     214
+    ],
+    "paises": [
+     [
+      "BR",
+      17191
+     ],
+     [
+      "AR",
+      193
+     ],
+     [
+      "PY",
+      9
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:54:19.571Z",
+   "dado": [
+    "Columbea angustifolia",
+    "Araucaria brasiliana",
+    "Araucaria brasiliensis",
+    "Araucaria dioica",
+    "Araucaria elegans",
+    "Araucaria ridolfiana",
+    "Araucaria saviana",
+    "Columbea brasiliana"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:54:19.795Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:54:20.142Z",
+   "dado": {
+    "de": "genero",
+    "nome": "Araucaria",
+    "min": 174.7,
+    "max": 192.9
+   }
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:54:20.630Z",
+   "dado": [
+    "Araucariales",
+    "Pinidae",
+    "Acrogymnospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T23:07:10.804Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:14:54.495Z",
+   "dado": [
+    {
+     "pagina": 42525924,
+     "livro": "Vilmorin's Blumengärtnerei",
+     "ano": 1896
+    }
+   ]
+  }
+ },
+ "85027": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:27.862Z",
+   "dado": 2753146
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:29.043Z",
+   "dado": {
+    "registros": 169838,
+    "meses": [
+     5970,
+     991,
+     1683,
+     7102,
+     16664,
+     37809,
+     45187,
+     13500,
+     5810,
+     2136,
+     1049,
+     2060
+    ],
+    "paises": [
+     [
+      "FR",
+      52963
+     ],
+     [
+      "DE",
+      20496
+     ],
+     [
+      "CH",
+      19731
+     ],
+     [
+      "AT",
+      17117
+     ],
+     [
+      "RU",
+      9110
+     ],
+     [
+      "SE",
+      8607
+     ],
+     [
+      "ES",
+      7964
+     ],
+     [
+      "IT",
+      6473
+     ],
+     [
+      "PL",
+      5345
+     ],
+     [
+      "SK",
+      4198
+     ],
+     [
+      "GB",
+      3637
+     ],
+     [
+      "CZ",
+      3052
+     ],
+     [
+      "UA",
+      2321
+     ],
+     [
+      "FI",
+      1859
+     ],
+     [
+      "NO",
+      840
+     ],
+     [
+      "EE",
+      609
+     ],
+     [
+      "SI",
+      540
+     ],
+     [
+      "BY",
+      477
+     ],
+     [
+      "DK",
+      341
+     ],
+     [
+      "HU",
+      286
+     ],
+     [
+      "LI",
+      267
+     ],
+     [
+      "RO",
+      247
+     ],
+     [
+      "PT",
+      204
+     ],
+     [
+      "HR",
+      198
+     ],
+     [
+      "BG",
+      157
+     ],
+     [
+      "NL",
+      157
+     ],
+     [
+      "ME",
+      114
+     ],
+     [
+      "ZZ",
+      110
+     ],
+     [
+      "GR",
+      106
+     ],
+     [
+      "BE",
+      98
+     ],
+     [
+      "BA",
+      83
+     ],
+     [
+      "MN",
+      71
+     ],
+     [
+      "RS",
+      66
+     ],
+     [
+      "LT",
+      62
+     ],
+     [
+      "AD",
+      59
+     ],
+     [
+      "CA",
+      46
+     ],
+     [
+      "TR",
+      39
+     ],
+     [
+      "KZ",
+      38
+     ],
+     [
+      "AL",
+      33
+     ],
+     [
+      "AX",
+      33
+     ],
+     [
+      "CN",
+      28
+     ],
+     [
+      "MK",
+      24
+     ],
+     [
+      "IM",
+      21
+     ],
+     [
+      "LV",
+      20
+     ],
+     [
+      "XK",
+      17
+     ],
+     [
+      "US",
+      16
+     ],
+     [
+      "MD",
+      10
+     ],
+     [
+      "LR",
+      8
+     ],
+     [
+      "KR",
+      4
+     ],
+     [
+      "AU",
+      3
+     ],
+     [
+      "GE",
+      3
+     ],
+     [
+      "LU",
+      3
+     ],
+     [
+      "IE",
+      2
+     ],
+     [
+      "CO",
+      1
+     ],
+     [
+      "DZ",
+      1
+     ],
+     [
+      "GY",
+      1
+     ],
+     [
+      "JP",
+      1
+     ],
+     [
+      "NZ",
+      1
+     ]
+    ]
+   }
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:29.420Z",
+   "dado": "NE"
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:29.717Z",
+   "dado": {
+    "come": [
+     [
+      "Lasioglossum euboeense",
+      ""
+     ],
+     [
+      "Ferdinandea cuprea",
+      ""
+     ],
+     [
+      "Papilio machaon",
+      ""
+     ],
+     [
+      "Stictocephala bisonia",
+      ""
+     ],
+     [
+      "Polygonia c-album",
+      ""
+     ],
+     [
+      "Erebia euryale",
+      ""
+     ]
+    ],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:30.131Z",
+   "dado": [
+    "Lilium versicolor"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:30.141Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:29.662Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:30.063Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:30.316Z",
+   "dado": [
+    "Petrosaviidae",
+    "Mesangiospermae",
+    "Magnoliopsida",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  }
+ },
+ "85367": {
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 85367,
+    "cientifico": "Swainsona formosa",
+    "nome": "Sturt’s Desert Pea",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Fabales"
+     ],
+     [
+      "Family",
+      "Fabaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347600180/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/347600180/medium.jpg",
+     "autor": "Kym Nicolson",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/197368156",
+     "razao": 1.5,
+     "pos": [
+      55,
+      50
+     ]
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727341034/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/727341034/medium.jpg",
+     "autor": "Em Lamond",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/396617443",
+     "razao": 1.333
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488557951/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/488557951/medium.jpeg",
+     "autor": "Borja Fierro-Leva",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/photos/488557951",
+     "razao": 1.333
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "Grows in the dry heart of Australia and is the floral emblem of South Australia.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Sturt’s Desert Pea",
+    "wikipedia": "https://en.wikipedia.org/wiki/Swainsona_formosa",
+    "col": "53J6F",
+    "eol": "643786",
+    "commons": "Swainsona formosa"
+   }
+  },
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 2943491
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 2449,
+    "meses": [
+     46,
+     21,
+     41,
+     84,
+     122,
+     162,
+     245,
+     521,
+     548,
+     314,
+     89,
+     20
+    ],
+    "paises": [
+     [
+      "AU",
+      2378
+     ]
+    ]
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "AU"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "4": 2,
+    "7": 1,
+    "8": 6,
+    "12": 13,
+    "13": 78
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:59:08.174Z",
+   "dado": null
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-26T16:59:08.300Z",
+   "dado": [
+    "Clianthus dampieri",
+    "Clianthus formosus",
+    "Donia formosa",
+    "Willdampia formosa",
+    "Clianthus oxleyi",
+    "Colutea novae-hollandiae",
+    "Donia speciosa",
+    "Kennedia speciosa"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-26T16:59:08.432Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:59:08.921Z",
+   "dado": [
+    {
+     "pagina": 28138253,
+     "livro": "Bonplandia",
+     "ano": 1861
+    },
+    {
+     "pagina": 49072266,
+     "livro": "[H. Cannell & Sons materials]",
+     "ano": 1883
+    },
+    {
+     "pagina": 57003477,
+     "livro": "Rural New Yorker",
+     "ano": 1872
+    }
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-26T16:59:07.809Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:59:08.216Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-26T16:59:08.763Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-26T16:59:08.913Z",
+   "dado": [
+    "Galegeae",
+    "Hologalegina",
+    "Papilionoideae",
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:59:09.312Z",
+   "dado": null
+  }
+ },
+ "124825": {
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 124825,
+    "cientifico": "Dracaena cinnabari",
+    "nome": "Socotra Dragon Tree",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Liliopsida"
+     ],
+     [
+      "Order",
+      "Asparagales"
+     ],
+     [
+      "Family",
+      "Asparagaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111803110/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/111803110/medium.jpeg",
+     "autor": "Manuel Schwarz",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/68966536",
+     "razao": 1.5,
+     "pos": [
+      50,
+      35
+     ]
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181436443/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/181436443/medium.jpg",
+     "autor": "Morten Ross",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/photos/181436443",
+     "razao": 1.503
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255802419/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/255802419/medium.jpg",
+     "autor": "Morten Ross",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/148536008",
+     "razao": 1.5
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "Found only on the Socotra islands, in Yemen. Its red sap is known as dragon’s blood.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Socotra Dragon Tree",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dracaena_cinnabari",
+    "col": "6DJGG",
+    "eol": "1087616",
+    "commons": "Dracaena cinnabari"
+   }
+  },
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5304574
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "VU"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 328,
+    "meses": [
+     18,
+     99,
+     41,
+     20,
+     5,
+     2,
+     2,
+     0,
+     2,
+     27,
+     18,
+     31
+    ],
+    "paises": [
+     [
+      "YE",
+      295
+     ]
+    ]
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "YE"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "7": 17,
+    "13": 83
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:53.434Z",
+   "dado": null
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-26T16:58:53.934Z",
+   "dado": [
+    "Draco cinnabari"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-26T16:58:54.072Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:53.372Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-26T16:58:53.420Z",
+   "dado": null
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:53.540Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-26T16:58:54.384Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-26T16:58:54.458Z",
+   "dado": [
+    "Nolinoideae",
+    "Petrosaviidae",
+    "Mesangiospermae",
+    "Magnoliopsida",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:58:54.835Z",
+   "dado": null
+  }
+ },
+ "126577": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:35:59.792Z",
+   "dado": 2759896
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:01.568Z",
+   "dado": {
+    "registros": 5080,
+    "meses": [
+     356,
+     357,
+     430,
+     474,
+     537,
+     535,
+     467,
+     345,
+     340,
+     350,
+     370,
+     313
+    ],
+    "paises": [
+     [
+      "CR",
+      1064
+     ],
+     [
+      "US",
+      629
+     ],
+     [
+      "CO",
+      304
+     ],
+     [
+      "EC",
+      292
+     ],
+     [
+      "BR",
+      267
+     ],
+     [
+      "ID",
+      263
+     ],
+     [
+      "MY",
+      259
+     ],
+     [
+      "PE",
+      173
+     ],
+     [
+      "PR",
+      156
+     ],
+     [
+      "PA",
+      141
+     ],
+     [
+      "TH",
+      140
+     ],
+     [
+      "SG",
+      119
+     ],
+     [
+      "PH",
+      116
+     ],
+     [
+      "TT",
+      91
+     ],
+     [
+      "IN",
+      84
+     ],
+     [
+      "HN",
+      76
+     ],
+     [
+      "GP",
+      64
+     ],
+     [
+      "GT",
+      51
+     ],
+     [
+      "MX",
+      43
+     ],
+     [
+      "CN",
+      41
+     ],
+     [
+      "PF",
+      41
+     ],
+     [
+      "LA",
+      38
+     ],
+     [
+      "SC",
+      36
+     ],
+     [
+      "LC",
+      26
+     ],
+     [
+      "CM",
+      23
+     ],
+     [
+      "LK",
+      22
+     ],
+     [
+      "MQ",
+      22
+     ],
+     [
+      "DO",
+      21
+     ],
+     [
+      "RE",
+      20
+     ],
+     [
+      "JM",
+      19
+     ],
+     [
+      "BZ",
+      18
+     ],
+     [
+      "GF",
+      18
+     ],
+     [
+      "FJ",
+      17
+     ],
+     [
+      "NI",
+      16
+     ],
+     [
+      "AU",
+      15
+     ],
+     [
+      "DM",
+      14
+     ],
+     [
+      "SV",
+      14
+     ],
+     [
+      "MG",
+      13
+     ],
+     [
+      "MU",
+      13
+     ],
+     [
+      "VN",
+      12
+     ],
+     [
+      "BB",
+      11
+     ],
+     [
+      "CU",
+      11
+     ],
+     [
+      "PG",
+      10
+     ],
+     [
+      "AO",
+      9
+     ],
+     [
+      "GA",
+      9
+     ],
+     [
+      "UG",
+      9
+     ],
+     [
+      "VE",
+      9
+     ],
+     [
+      "YT",
+      9
+     ],
+     [
+      "BO",
+      8
+     ],
+     [
+      "CD",
+      7
+     ],
+     [
+      "GD",
+      6
+     ],
+     [
+      "GQ",
+      6
+     ],
+     [
+      "NC",
+      6
+     ],
+     [
+      "ST",
+      6
+     ],
+     [
+      "TZ",
+      6
+     ],
+     [
+      "VU",
+      6
+     ],
+     [
+      "ZZ",
+      6
+     ],
+     [
+      "KE",
+      4
+     ],
+     [
+      "TO",
+      4
+     ],
+     [
+      "WF",
+      4
+     ],
+     [
+      "RW",
+      3
+     ],
+     [
+      "SR",
+      3
+     ],
+     [
+      "BE",
+      2
+     ],
+     [
+      "BN",
+      2
+     ],
+     [
+      "GN",
+      2
+     ],
+     [
+      "HT",
+      2
+     ],
+     [
+      "KH",
+      2
+     ],
+     [
+      "PW",
+      2
+     ],
+     [
+      "TW",
+      2
+     ],
+     [
+      "VC",
+      2
+     ],
+     [
+      "WS",
+      2
+     ],
+     [
+      "AR",
+      1
+     ],
+     [
+      "BD",
+      1
+     ],
+     [
+      "BI",
+      1
+     ],
+     [
+      "CF",
+      1
+     ],
+     [
+      "DE",
+      1
+     ],
+     [
+      "ES",
+      1
+     ],
+     [
+      "NG",
+      1
+     ],
+     [
+      "PT",
+      1
+     ],
+     [
+      "SB",
+      1
+     ],
+     [
+      "SH",
+      1
+     ],
+     [
+      "TG",
+      1
+     ],
+     [
+      "VI",
+      1
+     ],
+     [
+      "ZA",
+      1
+     ]
+    ]
+   }
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:01.660Z",
+   "dado": "DD"
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:01.996Z",
+   "dado": null
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:02.390Z",
+   "dado": null
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:02.420Z",
+   "dado": [
+    "Alpinia elatior",
+    "Nicolaia elatior",
+    "Alpinia acrostachya",
+    "Alpinia diracodes",
+    "Alpinia magnifica",
+    "Amomum magnificum",
+    "Amomum tridentatum",
+    "Bojeria magnifica"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:02.179Z",
+   "dado": 1
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:02.527Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:02.558Z",
+   "dado": [
+    "Petrosaviidae",
+    "Mesangiospermae",
+    "Magnoliopsida",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  }
+ },
+ "131669": {
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 131669,
+    "cientifico": "Cyathea dealbata",
+    "nome": "Silver Fern",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Polypodiopsida"
+     ],
+     [
+      "Order",
+      "Cyatheales"
+     ],
+     [
+      "Family",
+      "Cyatheaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181138/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181138/medium.jpg",
+     "autor": "Jon Sullivan",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/943789",
+     "razao": 1.494,
+     "pos": [
+      50,
+      45
+     ]
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285431887/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/285431887/medium.jpeg",
+     "autor": "Joey Santore",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/164928630",
+     "razao": 1.5
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2032368/large.JPG",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/2032368/medium.JPG",
+     "autor": "Ian Armitage",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/photos/2032368",
+     "razao": 1.333
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "The underside of its fronds is silvery white. A national symbol of New Zealand.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Silver Fern",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alsophila_dealbata",
+    "col": "KZ425",
+    "eol": null,
+    "commons": "Alsophila dealbata"
+   }
+  },
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5529608
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 16346,
+    "meses": [
+     2449,
+     2033,
+     1244,
+     1642,
+     935,
+     530,
+     579,
+     544,
+     787,
+     1195,
+     1900,
+     1802
+    ],
+    "paises": [
+     [
+      "NZ",
+      16106
+     ]
+    ]
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "NZ"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "4": 81,
+    "8": 12,
+    "10": 7
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:59:09.568Z",
+   "dado": null
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-26T16:59:09.587Z",
+   "dado": [
+    "Cyathea dealbata",
+    "Polypodium dealbatum",
+    "Alsophila tricolor",
+    "Cyathea falciloba",
+    "Cyathea tricolor",
+    "Hemitelia falciloba",
+    "Alsophila dealbata var. tricolor"
+   ]
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:59:09.507Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-26T16:59:09.745Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-26T16:59:09.746Z",
+   "dado": {
+    "de": "genero",
+    "nome": "Cyathea",
+    "min": 174.7,
+    "max": 201.4
+   }
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-26T16:59:09.834Z",
+   "dado": [
+    "Polypodiidae",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:59:10.103Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:59:11.610Z",
+   "dado": [
+    {
+     "pagina": 47794706,
+     "livro": "[Siebrecht & Wadley materials]",
+     "ano": 1889
+    },
+    {
+     "pagina": 744681,
+     "livro": "Voyage de la corvette l'Astrolabe",
+     "ano": 1833
+    },
+    {
+     "pagina": 49009795,
+     "livro": "[William Bull (Firm) materials]",
+     "ano": 1876
+    }
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-26T17:01:46.511Z",
+   "dado": null
+  }
+ },
+ "132848": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5637947
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 8355,
+    "meses": [
+     503,
+     511,
+     713,
+     1480,
+     799,
+     387,
+     444,
+     536,
+     652,
+     940,
+     758,
+     476
+    ],
+    "paises": [
+     [
+      "ZA",
+      8248
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:55:50.617Z",
+   "dado": [
+    "Leucadendron cynaroides",
+    "Scolymocephalus cynaroides",
+    "Erodendrum cynariflorum",
+    "Protea cyclophylla",
+    "Protea eriolepis",
+    "Protea petiolata",
+    "Protea woodwardii",
+    "Protea cynaroides f. cyclophylla"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T22:55:51.201Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:55:50.774Z",
+   "dado": 1
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:55:51.172Z",
+   "dado": {
+    "de": "genero",
+    "nome": "Protea",
+    "min": 0,
+    "max": 2.58
+   }
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:55:51.710Z",
+   "dado": [
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:43.295Z",
+   "dado": [
+    {
+     "pagina": 25894296,
+     "livro": "The Gardeners' chronicle",
+     "ano": 1891
+    },
+    {
+     "pagina": 29960969,
+     "livro": "Histoire des plantes",
+     "ano": 1867
+    }
+   ]
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 132848,
+    "cientifico": "Protea cynaroides",
+    "nome": "King Protea",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Proteales"
+     ],
+     [
+      "Family",
+      "Proteaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "/fotos/protea-0.webp",
+     "mini": "/fotos/protea-p.webp",
+     "autor": "anneleen_kool",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/346198316",
+     "pos": [
+      48,
+      50
+     ],
+     "razao": 1.333
+    },
+    {
+     "url": "/fotos/protea-1.webp",
+     "mini": "/fotos/protea-1.webp",
+     "autor": "Ren Hoekstra",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/125807302",
+     "razao": 1.333
+    },
+    {
+     "url": "/fotos/protea-2.webp",
+     "mini": "/fotos/protea-2.webp",
+     "autor": "lallen",
+     "licenca": "CC0",
+     "link": "https://www.inaturalist.org/observations/417087122",
+     "razao": 1.333
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "The national flower of South Africa. It sprouts again after a fire.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "King Protea",
+    "wikipedia": "https://en.wikipedia.org/wiki/Protea_cynaroides",
+    "col": "4N2PR",
+    "eol": "5512832",
+    "commons": "Protea cynaroides"
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "ZA"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "1": 6,
+    "7": 3,
+    "12": 75,
+    "13": 15
+   }
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:52.783Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:53.015Z",
+   "dado": null
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:53.073Z",
+   "dado": null
+  }
+ },
+ "154502": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:02.683Z",
+   "dado": 2753284
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:04.337Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:04.454Z",
+   "dado": {
+    "registros": 3247,
+    "meses": [
+     18,
+     9,
+     7,
+     8,
+     5,
+     35,
+     212,
+     810,
+     945,
+     540,
+     159,
+     44
+    ],
+    "paises": [
+     [
+      "US",
+      3132
+     ],
+     [
+      "RU",
+      4
+     ],
+     [
+      "ZZ",
+      3
+     ],
+     [
+      "HR",
+      2
+     ],
+     [
+      "CA",
+      1
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:04.674Z",
+   "dado": null
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:04.724Z",
+   "dado": [
+    "Lilium spectabile",
+    "Lilium carolinianum",
+    "Lilium catesbaei subsp. typicum",
+    "Lilium catesbaei subsp. asprellum",
+    "Lilium catesbaei subsp. longii",
+    "Lilium catesbaei var. asprellum",
+    "Lilium catesbaei var. longii"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:04.755Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:04.869Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:04.869Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:04.901Z",
+   "dado": [
+    "Petrosaviidae",
+    "Mesangiospermae",
+    "Magnoliopsida",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  }
+ },
+ "179027": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5553148
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 1020,
+    "meses": [
+     92,
+     63,
+     77,
+     56,
+     66,
+     64,
+     109,
+     71,
+     67,
+     60,
+     53,
+     90
+    ],
+    "paises": [
+     [
+      "BR",
+      448
+     ],
+     [
+      "PE",
+      207
+     ],
+     [
+      "CO",
+      93
+     ],
+     [
+      "GY",
+      87
+     ],
+     [
+      "BO",
+      16
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:54:23.589Z",
+   "dado": [
+    "Anneslea amazonica",
+    "Euryale amazonica",
+    "Victoria amazonica",
+    "Anneslea brasiliana",
+    "Euryale brasiliana",
+    "Nymphaea nelumbo",
+    "Nymphaea regina",
+    "Nymphaea victoria"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:54:23.515Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:54:23.768Z",
+   "dado": {
+    "de": "genero",
+    "nome": "Victoria",
+    "min": 48.07,
+    "max": 56
+   }
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:54:24.649Z",
+   "dado": [
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T23:01:42.897Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:14:54.741Z",
+   "dado": [
+    {
+     "pagina": 26063408,
+     "livro": "Loudon's encyclopaedia of plants",
+     "ano": 1866
+    },
+    {
+     "pagina": 40706281,
+     "livro": "La Semaine horticole",
+     "ano": 1898
+    }
+   ]
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 179027,
+    "cientifico": "Victoria amazonica",
+    "nome": "Amazon Water Lily",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Nymphaeales"
+     ],
+     [
+      "Family",
+      "Nymphaeaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "/fotos/vitoria-0.webp",
+     "mini": "/fotos/vitoria-p.webp",
+     "autor": "Rosângela Souza",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/60707379",
+     "pos": [
+      45,
+      60
+     ],
+     "razao": 1.778
+    },
+    {
+     "url": "/fotos/vitoria-1.webp",
+     "mini": "/fotos/vitoria-1.webp",
+     "autor": "Bonnie Semmling",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/132357141",
+     "razao": 1.501
+    },
+    {
+     "url": "/fotos/vitoria-2.webp",
+     "mini": "/fotos/vitoria-2.webp",
+     "autor": "Martin Klippel",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/315843827",
+     "razao": 0.8
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "The flower opens white one night and opens again, pink, the next.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Amazon Water Lily",
+    "wikipedia": "https://en.wikipedia.org/wiki/Victoria_amazonica",
+    "col": "7FSHC",
+    "eol": "2865660",
+    "commons": "Victoria amazonica"
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "BR",
+    "PE",
+    "CO",
+    "GY",
+    "BO"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "1": 87,
+    "2": 3,
+    "7": 3,
+    "9": 6
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:48.576Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:48.598Z",
+   "dado": null
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:49.260Z",
+   "dado": null
+  }
+ },
+ "188952": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 5663154
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "EN"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 408,
+    "meses": [
+     35,
+     4,
+     4,
+     6,
+     26,
+     36,
+     47,
+     16,
+     18,
+     66,
+     66,
+     31
+    ],
+    "paises": [
+     [
+      "MG",
+      394
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:55:03.791Z",
+   "dado": []
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:55:03.720Z",
+   "dado": 1
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:55:04.369Z",
+   "dado": {
+    "de": "genero",
+    "nome": "Adansonia",
+    "min": 0.774,
+    "max": 1.8
+   }
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:55:04.884Z",
+   "dado": [
+    "Bombacoideae",
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T23:11:58.715Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:10.584Z",
+   "dado": null
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "id": 188952,
+    "cientifico": "Adansonia grandidieri",
+    "nome": "Grandidier’s Baobab",
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Malvales"
+     ],
+     [
+      "Family",
+      "Malvaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    {
+     "url": "/fotos/baoba-0.webp",
+     "mini": "/fotos/baoba-p.webp",
+     "autor": "Ioannis Magouras",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/226999567",
+     "pos": [
+      45,
+      45
+     ],
+     "razao": 1.333
+    },
+    {
+     "url": "/fotos/baoba-1.webp",
+     "mini": "/fotos/baoba-1.webp",
+     "autor": "Guilherme Siniciato Terra Garbino",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/303045760",
+     "razao": 0.75
+    },
+    {
+     "url": "/fotos/baoba-2.webp",
+     "mini": "/fotos/baoba-2.webp",
+     "autor": "Valentin Moser",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/413853346",
+     "razao": 1.333
+    }
+   ]
+  },
+  "resumo": {
+   "fonte": "Site text",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "texto": "The largest of Madagascar’s baobabs. It stores water in its trunk.",
+    "url": null
+   }
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Grandidier’s Baobab",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adansonia_grandidieri",
+    "col": "9X66",
+    "eol": "5406372",
+    "commons": "Adansonia grandidieri"
+   }
+  },
+  "nativaDe": {
+   "fonte": "Reviewed by hand",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": [
+    "MG"
+   ]
+  },
+  "biomas": {
+   "fonte": "RESOLVE Ecoregions",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "1": 16,
+    "2": 6,
+    "13": 77,
+    "14": 1
+   }
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T16:58:48.571Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T16:58:48.595Z",
+   "dado": null
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T16:58:49.268Z",
+   "dado": null
+  }
+ },
+ "190294": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T23:10:32.967Z",
+   "dado": 3083036
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T23:10:33.259Z",
+   "dado": {
+    "registros": 1147,
+    "meses": [
+     125,
+     123,
+     125,
+     59,
+     62,
+     60,
+     55,
+     86,
+     70,
+     66,
+     50,
+     23
+    ],
+    "paises": [
+     [
+      "BR",
+      1096
+     ],
+     [
+      "ZZ",
+      5
+     ]
+    ]
+   }
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T23:10:33.655Z",
+   "dado": "EN"
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T23:10:34.620Z",
+   "dado": [
+    "Couratari legalis",
+    "Cariniana brasiliensis"
+   ]
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T23:10:34.660Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T23:10:34.319Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T23:10:34.402Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T23:20:19.075Z",
+   "dado": [
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:57:29.848Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:20:33.068Z",
+   "dado": null
+  }
+ },
+ "244745": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:07.152Z",
+   "dado": 3033261
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:09.309Z",
+   "dado": "NE"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:09.574Z",
+   "dado": {
+    "registros": 27464,
+    "meses": [
+     3282,
+     5690,
+     9013,
+     4191,
+     946,
+     299,
+     150,
+     75,
+     60,
+     70,
+     187,
+     773
+    ],
+    "paises": [
+     [
+      "IL",
+      9326
+     ],
+     [
+      "FR",
+      7818
+     ],
+     [
+      "IT",
+      2260
+     ],
+     [
+      "GR",
+      1999
+     ],
+     [
+      "TR",
+      1040
+     ],
+     [
+      "CY",
+      619
+     ],
+     [
+      "ES",
+      449
+     ],
+     [
+      "GB",
+      229
+     ],
+     [
+      "PS",
+      217
+     ],
+     [
+      "NL",
+      189
+     ],
+     [
+      "LB",
+      145
+     ],
+     [
+      "IQ",
+      143
+     ],
+     [
+      "US",
+      128
+     ],
+     [
+      "BE",
+      122
+     ],
+     [
+      "SY",
+      111
+     ],
+     [
+      "JO",
+      103
+     ],
+     [
+      "PT",
+      87
+     ],
+     [
+      "ZZ",
+      86
+     ],
+     [
+      "CH",
+      83
+     ],
+     [
+      "DE",
+      79
+     ],
+     [
+      "DZ",
+      45
+     ],
+     [
+      "TJ",
+      40
+     ],
+     [
+      "HR",
+      37
+     ],
+     [
+      "IR",
+      33
+     ],
+     [
+      "BG",
+      24
+     ],
+     [
+      "MT",
+      24
+     ],
+     [
+      "DK",
+      18
+     ],
+     [
+      "EG",
+      18
+     ],
+     [
+      "SE",
+      16
+     ],
+     [
+      "IE",
+      11
+     ],
+     [
+      "TN",
+      11
+     ],
+     [
+      "JP",
+      8
+     ],
+     [
+      "KR",
+      8
+     ],
+     [
+      "TW",
+      8
+     ],
+     [
+      "AU",
+      7
+     ],
+     [
+      "CA",
+      7
+     ],
+     [
+      "LY",
+      7
+     ],
+     [
+      "NZ",
+      7
+     ],
+     [
+      "RU",
+      7
+     ],
+     [
+      "AT",
+      4
+     ],
+     [
+      "PL",
+      4
+     ],
+     [
+      "CN",
+      3
+     ],
+     [
+      "IN",
+      3
+     ],
+     [
+      "LU",
+      3
+     ],
+     [
+      "MA",
+      3
+     ],
+     [
+      "NO",
+      3
+     ],
+     [
+      "RE",
+      3
+     ],
+     [
+      "RO",
+      3
+     ],
+     [
+      "ZA",
+      3
+     ],
+     [
+      "AF",
+      2
+     ],
+     [
+      "AZ",
+      2
+     ],
+     [
+      "CO",
+      2
+     ],
+     [
+      "FI",
+      2
+     ],
+     [
+      "HU",
+      2
+     ],
+     [
+      "IS",
+      2
+     ],
+     [
+      "KZ",
+      2
+     ],
+     [
+      "MK",
+      2
+     ],
+     [
+      "SI",
+      2
+     ],
+     [
+      "SM",
+      2
+     ],
+     [
+      "UZ",
+      2
+     ],
+     [
+      "AL",
+      1
+     ],
+     [
+      "AR",
+      1
+     ],
+     [
+      "CL",
+      1
+     ],
+     [
+      "CZ",
+      1
+     ],
+     [
+      "EC",
+      1
+     ],
+     [
+      "KE",
+      1
+     ],
+     [
+      "KP",
+      1
+     ],
+     [
+      "MC",
+      1
+     ],
+     [
+      "MX",
+      1
+     ],
+     [
+      "UA",
+      1
+     ]
+    ]
+   }
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:10.127Z",
+   "dado": null
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:10.206Z",
+   "dado": {
+    "come": [
+     [
+      "Pygopleurus apicalis",
+      ""
+     ],
+     [
+      "Scaeva pyrastri",
+      ""
+     ],
+     [
+      "Andrena optata",
+      ""
+     ],
+     [
+      "Eucera seminuda",
+      ""
+     ],
+     [
+      "Eupeodes corollae",
+      ""
+     ],
+     [
+      "Pygopleurus distinctus",
+      ""
+     ]
+    ],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:10.630Z",
+   "dado": [
+    "Pulsatilla coronaria",
+    "Anemone albiflora",
+    "Anemone coccinea",
+    "Anemone coronarioides",
+    "Anemone grassensis",
+    "Anemone kusnetzowii",
+    "Anemone messarensis",
+    "Anemone nobilis"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:10.063Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:10.481Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:10.781Z",
+   "dado": [
+    "Anemoneae",
+    "Ranunculoideae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  }
+ },
+ "418237": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 7282182
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 3308,
+    "meses": [
+     289,
+     276,
+     295,
+     343,
+     197,
+     260,
+     266,
+     229,
+     259,
+     257,
+     269,
+     183
+    ],
+    "paises": [
+     [
+      "BR",
+      2011
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:54:35.664Z",
+   "dado": [
+    "Cactus jamacaru",
+    "Piptanthocereus jamacaru",
+    "Cereus goiasensis",
+    "Cereus lividus",
+    "Cereus perrottetii",
+    "Piptanthocereus goiasensis",
+    "Cereus laetevirens",
+    "Cereus jamacaru subsp. goiasensis"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:54:35.592Z",
+   "dado": 1
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:54:35.847Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:54:36.695Z",
+   "dado": [
+    "Cereeae",
+    "Cactoideae",
+    "Cactineae",
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T22:57:00.949Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:01.514Z",
+   "dado": null
+  }
+ },
+ "437100": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:06.632Z",
+   "dado": 5299588
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:06.910Z",
+   "dado": "EN"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-25T11:36:06.952Z",
+   "dado": {
+    "registros": 56,
+    "meses": [
+     0,
+     0,
+     34,
+     11,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "paises": [
+     [
+      "CY",
+      49
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-25T11:36:07.195Z",
+   "dado": null
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-25T11:36:07.215Z",
+   "dado": []
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-25T11:36:07.223Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-25T11:36:07.372Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-25T11:36:07.401Z",
+   "dado": [
+    "Petrosaviidae",
+    "Mesangiospermae",
+    "Magnoliopsida",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-25T11:36:07.414Z",
+   "dado": null
+  }
+ },
+ "462038": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T23:10:16.735Z",
+   "dado": 3083020
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T23:10:18.460Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T23:10:18.635Z",
+   "dado": {
+    "registros": 2881,
+    "meses": [
+     140,
+     87,
+     121,
+     109,
+     153,
+     120,
+     171,
+     160,
+     184,
+     456,
+     319,
+     279
+    ],
+    "paises": [
+     [
+      "BR",
+      2390
+     ],
+     [
+      "BO",
+      241
+     ],
+     [
+      "PY",
+      56
+     ],
+     [
+      "PE",
+      50
+     ],
+     [
+      "ZZ",
+      5
+     ],
+     [
+      "AR",
+      1
+     ],
+     [
+      "IN",
+      1
+     ]
+    ]
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T23:10:18.837Z",
+   "dado": [
+    "Couratari estrellensis",
+    "Cariniana excelsa",
+    "Couratari glaziovii",
+    "Cariniana excelsa var. puberula"
+   ]
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T23:10:18.844Z",
+   "dado": null
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T23:10:18.793Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T23:10:18.861Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T23:10:18.880Z",
+   "dado": [
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": null,
+   "dado": null
+  }
+ },
+ "464113": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 3189663
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 1321,
+    "meses": [
+     70,
+     31,
+     30,
+     74,
+     47,
+     37,
+     57,
+     106,
+     182,
+     249,
+     147,
+     84
+    ],
+    "paises": [
+     [
+      "BR",
+      1207
+     ],
+     [
+      "BO",
+      48
+     ],
+     [
+      "PY",
+      35
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [
+     [
+      "Carollia perspicillata",
+      "Morcego-de-cauda-curta-comum"
+     ],
+     [
+      "Phaethornis pretrei",
+      "Rabo-branco-acanelado"
+     ],
+     [
+      "Thalurania glaucopis",
+      "Beija-flor-de-fronte-violeta"
+     ],
+     [
+      "Chlorostilbon lucidus",
+      "Besourinho-de-bico-vermelho"
+     ],
+     [
+      "Heliomaster squamosus",
+      "Bico-reto-de-banda-branca"
+     ],
+     [
+      "Hylocharis chrysura",
+      "Beija-flor-dourado"
+     ]
+    ],
+    "comido": [
+     [
+      "Florisuga fusca",
+      "Beija-flor-preto"
+     ],
+     [
+      "Thalurania glaucopis",
+      "Beija-flor-de-fronte-violeta"
+     ],
+     [
+      "Hylocharis chrysura",
+      "Beija-flor-dourado"
+     ],
+     [
+      "Phaethornis pretrei",
+      "Rabo-branco-acanelado"
+     ],
+     [
+      "Heliomaster squamosus",
+      "Bico-reto-de-banda-branca"
+     ]
+    ]
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:54:31.638Z",
+   "dado": []
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:54:31.804Z",
+   "dado": 1
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:54:31.818Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:54:32.677Z",
+   "dado": [
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T23:11:57.886Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:01.252Z",
+   "dado": [
+    {
+     "pagina": 31619441,
+     "livro": "Flora Brasiliae meridionalis",
+     "ano": 1833
+    },
+    {
+     "pagina": 13589113,
+     "livro": "Det Kongelige Danske videnskabernes selskabs skrifter",
+     "ano": 1892
+    },
+    {
+     "pagina": 35632156,
+     "livro": "Videnskabelige meddelelser fra den Naturhistoriske forening i Kjöbenhavn",
+     "ano": 1889
+    }
+   ]
+  }
+ },
+ "733298": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 4092630
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 1155,
+    "meses": [
+     52,
+     33,
+     13,
+     52,
+     33,
+     17,
+     45,
+     199,
+     189,
+     217,
+     124,
+     44
+    ],
+    "paises": [
+     [
+      "BR",
+      1092
+     ],
+     [
+      "AR",
+      31
+     ],
+     [
+      "PY",
+      13
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:54:27.616Z",
+   "dado": []
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:54:27.544Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:54:27.792Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:54:28.652Z",
+   "dado": [
+    "Crescentiina",
+    "Pentapetalae",
+    "Gunneridae",
+    "Mesangiospermae",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T23:11:57.647Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:14:53.833Z",
+   "dado": null
+  },
+  "taxon": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-26T17:16:16.963Z",
+   "dado": {
+    "id": 733298,
+    "cientifico": "Handroanthus albus",
+    "nome": null,
+    "posto": "species",
+    "ativo": true,
+    "trocadoPor": null,
+    "reino": "Plantae",
+    "grupo": "planta",
+    "linhagem": [
+     [
+      "Kingdom",
+      "Plantae"
+     ],
+     [
+      "Phylum",
+      "Tracheophyta"
+     ],
+     [
+      "Class",
+      "Magnoliopsida"
+     ],
+     [
+      "Order",
+      "Lamiales"
+     ],
+     [
+      "Family",
+      "Bignoniaceae"
+     ]
+    ],
+    "fotos": []
+   }
+  },
+  "fotos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-26T17:16:17.240Z",
+   "dado": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448286043/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/448286043/medium.jpeg",
+     "autor": "Fabrício Mil Homens Riella",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/250632020",
+     "razao": 1.333
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248472519/large.jpg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/248472519/medium.jpg",
+     "autor": "André Ambrozio",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/144733212",
+     "razao": 0.877
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351406107/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/351406107/medium.jpeg",
+     "autor": "Fabrício Mil Homens Riella",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/199276897",
+     "razao": 0.75
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442172715/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/442172715/medium.jpeg",
+     "autor": "Fabrício Mil Homens Riella",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/247561891",
+     "razao": 1.333
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251154293/large.jpeg",
+     "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/251154293/medium.jpeg",
+     "autor": "B. Phalan",
+     "licenca": "CC BY",
+     "link": "https://www.inaturalist.org/observations/146125838",
+     "razao": 1.333
+    }
+   ]
+  },
+  "ligacao": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-26T17:16:17.402Z",
+   "dado": {
+    "nome": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Handroanthus_albus",
+    "col": "99NTS",
+    "eol": null,
+    "commons": "Handroanthus albus"
+   }
+  },
+  "resumo": {
+   "fonte": "Wikipedia",
+   "lidoEm": "2026-12-26T17:16:19.659Z",
+   "dado": {
+    "texto": "Handroanthus albus, the golden trumpet tree, is a tree with yellow flowers native to Argentina, Paraguay, Bolivia and the Cerrado of Brazil, where it is known as ipê-amarelo-da-serra.",
+    "url": "https://en.wikipedia.org/wiki/Handroanthus_albus"
+   }
+  },
+  "nomes": {
+   "fonte": "Wikidata",
+   "lidoEm": "2026-12-26T17:16:19.687Z",
+   "dado": {}
+  },
+  "cultivo": {
+   "fonte": "Perenual",
+   "lidoEm": "2026-12-26T17:16:20.262Z",
+   "dado": null
+  },
+  "america": {
+   "fonte": "NatureServe",
+   "lidoEm": "2026-12-26T17:16:19.726Z",
+   "dado": null
+  },
+  "australia": {
+   "fonte": "Atlas of Living Australia",
+   "lidoEm": "2026-12-26T17:16:21.086Z",
+   "dado": null
+  }
+ },
+ "748681": {
+  "gbif": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": 2863569
+  },
+  "risco": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": "LC"
+  },
+  "numeros": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "registros": 1236,
+    "meses": [
+     55,
+     110,
+     158,
+     220,
+     126,
+     94,
+     55,
+     76,
+     60,
+     61,
+     61,
+     39
+    ],
+    "paises": [
+     [
+      "BR",
+      1225
+     ]
+    ]
+   }
+  },
+  "convivio": {
+   "fonte": "GloBI",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "come": [],
+    "comido": []
+   }
+  },
+  "antigos": {
+   "fonte": "Catalogue of Life",
+   "lidoEm": "2026-12-24T22:54:39.691Z",
+   "dado": [
+    "Vellozia flavicans"
+   ]
+  },
+  "genomas": {
+   "fonte": "NCBI Taxonomy",
+   "lidoEm": "2026-12-24T22:54:39.632Z",
+   "dado": null
+  },
+  "fossil": {
+   "fonte": "Paleobiology Database",
+   "lidoEm": "2026-12-24T22:54:39.864Z",
+   "dado": null
+  },
+  "grupos": {
+   "fonte": "Open Tree of Life",
+   "lidoEm": "2026-12-24T22:54:40.725Z",
+   "dado": [
+    "Petrosaviidae",
+    "Mesangiospermae",
+    "Magnoliopsida",
+    "Spermatophyta",
+    "Euphyllophyta",
+    "Embryophyta",
+    "Streptophyta",
+    "Eukaryota"
+   ]
+  },
+  "marinha": {
+   "fonte": "WoRMS",
+   "lidoEm": "2026-12-24T22:57:00.662Z",
+   "dado": null
+  },
+  "gravuras": {
+   "fonte": "Biodiversity Heritage Library",
+   "lidoEm": "2026-12-26T16:15:01.435Z",
+   "dado": null
+  }
+ }
+}

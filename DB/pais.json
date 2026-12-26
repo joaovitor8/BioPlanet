@@ -1,0 +1,7831 @@
+{
+ "US": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-25T04:48:54.990Z",
+   "dado": [
+    [
+     "inseto",
+     37796
+    ],
+    [
+     "planta",
+     25431
+    ],
+    [
+     "outro",
+     5287
+    ],
+    [
+     "molusco",
+     4041
+    ],
+    [
+     "peixe",
+     2710
+    ],
+    [
+     "aranha",
+     2546
+    ],
+    [
+     "ave",
+     1429
+    ],
+    [
+     "reptil",
+     519
+    ],
+    [
+     "mamifero",
+     516
+    ],
+    [
+     "anfibio",
+     355
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "United States",
+    "continente": "North America",
+    "x": -97.5,
+    "y": 39.5,
+    "caixa": [
+     -124.7,
+     25.1,
+     -67,
+     49.4
+    ],
+    "area": 9544365,
+    "fauna": 1143441451,
+    "flora": 57993314,
+    "biomas": {
+     "1": 0.1,
+     "3": 0.1,
+     "4": 20.2,
+     "5": 13.5,
+     "6": 5.3,
+     "7": 1,
+     "8": 32.9,
+     "9": 0.2,
+     "11": 10.2,
+     "12": 1.7,
+     "13": 14.6
+    },
+    "inat": 1
+   }
+  }
+ },
+ "SR": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-25T04:37:40.679Z",
+   "dado": [
+    [
+     "inseto",
+     2464
+    ],
+    [
+     "planta",
+     937
+    ],
+    [
+     "ave",
+     477
+    ],
+    [
+     "peixe",
+     147
+    ],
+    [
+     "reptil",
+     137
+    ],
+    [
+     "aranha",
+     127
+    ],
+    [
+     "mamifero",
+     90
+    ],
+    [
+     "anfibio",
+     79
+    ],
+    [
+     "outro",
+     26
+    ],
+    [
+     "molusco",
+     13
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Suriname",
+    "continente": "South America",
+    "x": -55.9,
+    "y": 4.1,
+    "caixa": [
+     -58.1,
+     1.8,
+     -54,
+     6
+    ],
+    "area": 140959,
+    "fauna": 645054,
+    "flora": 160189,
+    "biomas": {
+     "1": 96.4,
+     "7": 0.2,
+     "14": 3.4
+    },
+    "inat": 7827
+   }
+  }
+ },
+ "PT": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-25T17:31:50.064Z",
+   "dado": [
+    [
+     "inseto",
+     6536
+    ],
+    [
+     "planta",
+     4315
+    ],
+    [
+     "outro",
+     830
+    ],
+    [
+     "molusco",
+     633
+    ],
+    [
+     "ave",
+     617
+    ],
+    [
+     "aranha",
+     535
+    ],
+    [
+     "peixe",
+     324
+    ],
+    [
+     "mamifero",
+     111
+    ],
+    [
+     "reptil",
+     56
+    ],
+    [
+     "anfibio",
+     23
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Portugal",
+    "continente": "Europe",
+    "x": -8.3,
+    "y": 39.6,
+    "caixa": [
+     -9.5,
+     37,
+     -6.2,
+     42.1
+    ],
+    "area": 100947,
+    "fauna": 16884908,
+    "flora": 5820635,
+    "biomas": {
+     "4": 20,
+     "12": 80
+    },
+    "inat": 7122
+   }
+  }
+ },
+ "PY": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-25T04:48:52.192Z",
+   "dado": [
+    [
+     "planta",
+     1570
+    ],
+    [
+     "inseto",
+     1539
+    ],
+    [
+     "ave",
+     572
+    ],
+    [
+     "peixe",
+     165
+    ],
+    [
+     "reptil",
+     149
+    ],
+    [
+     "aranha",
+     139
+    ],
+    [
+     "mamifero",
+     96
+    ],
+    [
+     "anfibio",
+     62
+    ],
+    [
+     "outro",
+     18
+    ],
+    [
+     "molusco",
+     18
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Paraguay",
+    "continente": "South America",
+    "x": -60.1,
+    "y": -21.7,
+    "caixa": [
+     -62.7,
+     -27.6,
+     -54.2,
+     -19.3
+    ],
+    "area": 388780,
+    "fauna": 1155785,
+    "flora": 434969,
+    "biomas": {
+     "1": 20.4,
+     "7": 78.9,
+     "9": 0.7
+    },
+    "inat": 7254
+   }
+  }
+ },
+ "MG": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-25T05:10:02.630Z",
+   "dado": [
+    [
+     "planta",
+     4973
+    ],
+    [
+     "inseto",
+     2230
+    ],
+    [
+     "peixe",
+     461
+    ],
+    [
+     "outro",
+     452
+    ],
+    [
+     "molusco",
+     371
+    ],
+    [
+     "reptil",
+     341
+    ],
+    [
+     "anfibio",
+     260
+    ],
+    [
+     "ave",
+     238
+    ],
+    [
+     "mamifero",
+     165
+    ],
+    [
+     "aranha",
+     146
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Madagascar",
+    "continente": "Africa",
+    "x": 46.7,
+    "y": -18.6,
+    "caixa": [
+     43.3,
+     -25.6,
+     50.5,
+     -12.1
+    ],
+    "area": 612453,
+    "fauna": 2386058,
+    "flora": 1213094,
+    "biomas": {
+     "1": 53.7,
+     "2": 23.5,
+     "13": 21.5,
+     "14": 1.2
+    },
+    "inat": 7783
+   }
+  },
+  "especies": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-26T17:22:22.099Z",
+   "dado": {
+    "itens": [
+     {
+      "id": 33010,
+      "slug": "oustalets-giant-chameleon",
+      "nome": "Oustalet's Giant Chameleon",
+      "cientifico": "Furcifer oustaleti",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250777358/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/250777358/medium.jpg",
+       "autor": "Ioannis Magouras",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/250777358",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 34042,
+      "slug": "striped-day-gecko",
+      "nome": "Striped Day Gecko",
+      "cientifico": "Phelsuma lineata",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53216285/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/53216285/medium.jpeg",
+       "autor": "Lennart Hudel",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/53216285",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 8353,
+      "slug": "malagasy-paradise-flycatcher",
+      "nome": "Malagasy Paradise-Flycatcher",
+      "cientifico": "Terpsiphone mutata",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689775018/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/689775018/medium.jpg",
+       "autor": "Jack Forrester",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/377228181",
+       "razao": 1.499
+      },
+      "destaque": false
+     },
+     {
+      "id": 904339,
+      "slug": "redleg-orbweaver",
+      "nome": "Redleg Orbweaver",
+      "cientifico": "Trichonephila inaurata",
+      "grupo": "aranha",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426368463/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/426368463/medium.jpeg",
+       "autor": "Matteo Bellucci",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/426368463",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 43600,
+      "slug": "indri",
+      "nome": "Indri",
+      "cientifico": "Indri indri",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26934379/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/26934379/medium.jpg",
+       "autor": "Lennart Hudel",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/26934379",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 13163,
+      "slug": "madagascar-magpie-robin",
+      "nome": "Madagascar Magpie-Robin",
+      "cientifico": "Copsychus albospecularis",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3864316/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/3864316/medium.jpg",
+       "autor": "Nigel Voaden",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/3864316",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 32892,
+      "slug": "parsons-chameleon",
+      "nome": "Parson's Chameleon",
+      "cientifico": "Calumma parsonii",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189472707/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/189472707/medium.jpg",
+       "autor": "Marius Burger",
+       "licenca": "CC0",
+       "link": "https://www.inaturalist.org/observations/112183876",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 13876,
+      "slug": "red-fody",
+      "nome": "Red Fody",
+      "cientifico": "Foudia madagascariensis",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530367875/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/530367875/medium.jpg",
+       "autor": "Attila Oláh",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/294652249",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 43603,
+      "slug": "verreauxs-sifaka",
+      "nome": "Verreaux's Sifaka",
+      "cientifico": "Propithecus verreauxi",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64427551/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/64427551/medium.jpg",
+       "autor": "William Stephens",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/64427551",
+       "razao": 1.506
+      },
+      "destaque": false
+     },
+     {
+      "id": 8269,
+      "slug": "crested-drongo",
+      "nome": "Crested Drongo",
+      "cientifico": "Dicrurus forficatus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/960997/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/960997/medium.jpg",
+       "autor": "Frank Vassen",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/960997",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 558549,
+      "slug": "souimanga-sunbird",
+      "nome": "Souimanga Sunbird",
+      "cientifico": "Cinnyris sovimanga",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254874409/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/254874409/medium.jpg",
+       "autor": "Piotr Lukasik, bazı hakları saklıdır (CC BY), yükleyen: Piotr Lukasik",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/254874409",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 144652,
+      "slug": "malagasy-kingfisher",
+      "nome": "Malagasy Kingfisher",
+      "cientifico": "Corythornis vintsioides",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90859/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/90859/medium.jpg",
+       "autor": "Frank Vassen",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/90859",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 43613,
+      "slug": "common-brown-lemur",
+      "nome": "Common Brown Lemur",
+      "cientifico": "Eulemur fulvus",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58992986/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/58992986/medium.jpg",
+       "autor": "Kai Squires",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/58992986",
+       "razao": 1.332
+      },
+      "destaque": false
+     },
+     {
+      "id": 14637,
+      "slug": "malagasy-bulbul",
+      "nome": "Malagasy Bulbul",
+      "cientifico": "Hypsipetes madagascariensis",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1421962/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/1421962/medium.jpg",
+       "autor": "Brian Gratwicke",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/1421962",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 74325,
+      "slug": "red-fronted-brown-lemur",
+      "nome": "Red-fronted Brown Lemur",
+      "cientifico": "Eulemur rufifrons",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2039891/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/2039891/medium.jpg",
+       "autor": "Rafael Medina",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/2039891",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 43604,
+      "slug": "diademed-sifaka",
+      "nome": "Diademed Sifaka",
+      "cientifico": "Propithecus diadema",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689224262/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/689224262/medium.jpg",
+       "autor": "Jack Forrester",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/376931256",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 34041,
+      "slug": "madagascar-giant-day-gecko",
+      "nome": "Madagascar Giant Day Gecko",
+      "cientifico": "Phelsuma grandis",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263884311/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/263884311/medium.jpg",
+       "autor": "Bernard Spragg. NZ, no known copyright restrictions (public domain)",
+       "licenca": "public domain",
+       "link": "https://www.inaturalist.org/photos/263884311",
+       "razao": 1.549
+      },
+      "destaque": false
+     },
+     {
+      "id": 107726,
+      "slug": "cuviers-madagascar-swift",
+      "nome": "Cuvier's Madagascar Swift",
+      "cientifico": "Oplurus cuvieri",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184541807/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/184541807/medium.jpg",
+       "autor": "Marius Burger",
+       "licenca": "CC0",
+       "link": "https://www.inaturalist.org/observations/109489234",
+       "razao": 1.503
+      },
+      "destaque": false
+     },
+     {
+      "id": 485722,
+      "slug": "madagascar-hermit-spider",
+      "nome": "Madagascar Hermit Spider",
+      "cientifico": "Nephilingis livida",
+      "grupo": "aranha",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388110154/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/388110154/medium.jpeg",
+       "autor": "Louis Aureglia",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/219278603",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 4658,
+      "slug": "malagasy-kestrel",
+      "nome": "Malagasy Kestrel",
+      "cientifico": "Falco newtoni",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2088954/large.JPG",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/2088954/medium.JPG",
+       "autor": "Paul Prior",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/2088954",
+       "razao": 1.354
+      },
+      "destaque": false
+     },
+     {
+      "id": 68372,
+      "slug": "giraffe-weevil",
+      "nome": "Giraffe Weevil",
+      "cientifico": "Trachelophorus giraffa",
+      "grupo": "inseto",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442016837/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/442016837/medium.jpeg",
+       "autor": "Chris D Thomas",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/247482733",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 36065,
+      "slug": "madagascar-iguana",
+      "nome": "Madagascar Iguana",
+      "cientifico": "Chalarodon madagascariensis",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25692/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/25692/medium.jpg",
+       "autor": "Frank Vassen",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/25692",
+       "razao": 1.333
+      },
+      "destaque": false
+     }
+    ],
+    "proxima": 2,
+    "inteira": true
+   }
+  }
+ },
+ "KE": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T23:04:22.659Z",
+   "dado": [
+    [
+     "planta",
+     2380
+    ],
+    [
+     "inseto",
+     2151
+    ],
+    [
+     "ave",
+     959
+    ],
+    [
+     "peixe",
+     681
+    ],
+    [
+     "outro",
+     472
+    ],
+    [
+     "molusco",
+     440
+    ],
+    [
+     "mamifero",
+     242
+    ],
+    [
+     "reptil",
+     232
+    ],
+    [
+     "aranha",
+     155
+    ],
+    [
+     "anfibio",
+     90
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Kenya",
+    "continente": "Africa",
+    "x": 37.9,
+    "y": 0.5,
+    "caixa": [
+     33.9,
+     -4.7,
+     41.9,
+     5.5
+    ],
+    "area": 604568,
+    "fauna": 5482390,
+    "flora": 368240,
+    "biomas": {
+     "1": 10,
+     "7": 88.9,
+     "10": 1.1
+    },
+    "inat": 7042
+   }
+  },
+  "especies": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-26T17:05:28.833Z",
+   "dado": {
+    "itens": [
+     {
+      "id": 43335,
+      "slug": "plains-zebra",
+      "nome": "Plains Zebra",
+      "cientifico": "Equus quagga",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473246789/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/473246789/medium.jpg",
+       "autor": "Francis",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/263431074",
+       "razao": 1.498
+      },
+      "destaque": false
+     },
+     {
+      "id": 41964,
+      "slug": "lion",
+      "nome": "Lion",
+      "cientifico": "Panthera leo",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12610319/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/12610319/medium.jpg",
+       "autor": "Luis G. Restrepo",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/9300136",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 1510574,
+      "slug": "maasai-giraffe",
+      "nome": "Maasai Giraffe",
+      "cientifico": "Giraffa tippelskirchi",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12238621/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/12238621/medium.jpeg",
+       "autor": "Simon Tonge",
+       "licenca": "CC0",
+       "link": "https://www.inaturalist.org/observations/9063880",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 42278,
+      "slug": "impala",
+      "nome": "Impala",
+      "cientifico": "Aepyceros melampus",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64268875/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/64268875/medium.jpg",
+       "autor": "Diogo Luiz",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/64268875",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 42405,
+      "slug": "african-buffalo",
+      "nome": "African Buffalo",
+      "cientifico": "Syncerus caffer",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11874669/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/11874669/medium.jpeg",
+       "autor": "Simon Tonge",
+       "licenca": "CC0",
+       "link": "https://www.inaturalist.org/observations/8838319",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 42149,
+      "slug": "common-hippopotamus",
+      "nome": "Common Hippopotamus",
+      "cientifico": "Hippopotamus amphibius",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258049259/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/258049259/medium.jpeg",
+       "autor": "Tommy Andriollo",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/258049259",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 14939,
+      "slug": "superb-starling",
+      "nome": "Superb Starling",
+      "cientifico": "Lamprotornis superbus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250625495/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/250625495/medium.jpg",
+       "autor": "Pål A. Olsvik",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/145855897",
+       "razao": 0.915
+      },
+      "destaque": false
+     },
+     {
+      "id": 68137,
+      "slug": "vervet-monkey",
+      "nome": "Vervet Monkey",
+      "cientifico": "Chlorocebus pygerythrus",
+      "grupo": "mamifero",
+      "foto": null,
+      "destaque": false
+     },
+     {
+      "id": 42328,
+      "slug": "waterbuck",
+      "nome": "Waterbuck",
+      "cientifico": "Kobus ellipsiprymnus",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75483847/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/75483847/medium.jpeg",
+       "autor": "Rafael Tosi",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/75483847",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 74832,
+      "slug": "olive-baboon",
+      "nome": "Olive Baboon",
+      "cientifico": "Papio anubis",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33125/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/33125/medium.jpg",
+       "autor": "116916927065934112165",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/33125",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 41886,
+      "slug": "spotted-hyena",
+      "nome": "Spotted Hyena",
+      "cientifico": "Crocuta crocuta",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261238778/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/261238778/medium.jpeg",
+       "autor": "Darren Obbard",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/261238778",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 32854,
+      "slug": "flap-necked-chameleon",
+      "nome": "Flap-necked Chameleon",
+      "cientifico": "Chamaeleo dilepis",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59887749/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/59887749/medium.jpg",
+       "autor": "Christoph Moning",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/59887749",
+       "razao": 1.551
+      },
+      "destaque": false
+     },
+     {
+      "id": 42280,
+      "slug": "common-wildebeest",
+      "nome": "Common Wildebeest",
+      "cientifico": "Connochaetes taurinus",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292306115/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/292306115/medium.jpg",
+       "autor": "Dirk Froebel",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/168649114",
+       "razao": 1.503
+      },
+      "destaque": false
+     },
+     {
+      "id": 42122,
+      "slug": "common-warthog",
+      "nome": "Common Warthog",
+      "cientifico": "Phacochoerus africanus",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420815823/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/420815823/medium.jpeg",
+       "autor": "Nico",
+       "licenca": "CC0",
+       "link": "https://www.inaturalist.org/observations/236535409",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 43486,
+      "slug": "blue-monkey",
+      "nome": "Blue Monkey",
+      "cientifico": "Cercopithecus mitis",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219658643/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/219658643/medium.jpg",
+       "autor": "Elliot Greiner",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/129268311",
+       "razao": 0.75
+      },
+      "destaque": false
+     },
+     {
+      "id": 201031,
+      "slug": "marabou-stork",
+      "nome": "Marabou Stork",
+      "cientifico": "Leptoptilos crumenifer",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208442745/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/208442745/medium.jpg",
+       "autor": "Manuel Schwarz",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/123066162",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 74724,
+      "slug": "grants-gazelle",
+      "nome": "Grant's Gazelle",
+      "cientifico": "Nanger granti",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105533817/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/105533817/medium.jpeg",
+       "autor": "Brooke Smith",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/105533817",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 20526,
+      "slug": "common-ostrich",
+      "nome": "Common Ostrich",
+      "cientifico": "Struthio camelus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55506762/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/55506762/medium.jpg",
+       "autor": "Andrew Allen",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/35215841",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 72486,
+      "slug": "egyptian-goose",
+      "nome": "Egyptian Goose",
+      "cientifico": "Alopochen aegyptiaca",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487078347/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/487078347/medium.jpeg",
+       "autor": "Alex Press",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/487078347",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 41955,
+      "slug": "cheetah",
+      "nome": "Cheetah",
+      "cientifico": "Acinonyx jubatus",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58544633/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/58544633/medium.jpg",
+       "autor": "Karim Haddad",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/58544633",
+       "razao": 1.489
+      },
+      "destaque": false
+     },
+     {
+      "id": 1505670,
+      "slug": "african-fish-eagle",
+      "nome": "African Fish-Eagle",
+      "cientifico": "Icthyophaga vocifer",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660124280/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/660124280/medium.jpg",
+       "autor": "Barry Stewart",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/361698717",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 74321,
+      "slug": "thomsons-gazelle",
+      "nome": "Thomson's Gazelle",
+      "cientifico": "Eudorcas thomsonii",
+      "grupo": "mamifero",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70540735/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/70540735/medium.jpg",
+       "autor": "Bob",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/70540735",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 53,
+      "slug": "gray-crowned-crane",
+      "nome": "Gray Crowned-Crane",
+      "cientifico": "Balearica regulorum",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130851540/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/130851540/medium.jpg",
+       "autor": "Ronald van der Graaf",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/130851540",
+       "razao": 1.5
+      },
+      "destaque": false
+     }
+    ],
+    "proxima": 2,
+    "inteira": true
+   }
+  }
+ },
+ "GY": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-25T04:37:33.768Z",
+   "dado": [
+    [
+     "inseto",
+     1243
+    ],
+    [
+     "planta",
+     813
+    ],
+    [
+     "ave",
+     559
+    ],
+    [
+     "reptil",
+     134
+    ],
+    [
+     "peixe",
+     107
+    ],
+    [
+     "anfibio",
+     90
+    ],
+    [
+     "aranha",
+     89
+    ],
+    [
+     "mamifero",
+     75
+    ],
+    [
+     "outro",
+     22
+    ],
+    [
+     "molusco",
+     12
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Guyana",
+    "continente": "South America",
+    "x": -58.9,
+    "y": 5.1,
+    "caixa": [
+     -61.4,
+     1.2,
+     -56.5,
+     8.5
+    ],
+    "area": 214681,
+    "fauna": 657562,
+    "flora": 283610,
+    "biomas": {
+     "1": 91,
+     "7": 8.7,
+     "14": 0.3
+    },
+    "inat": 8142
+   }
+  }
+ },
+ "FR": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-25T04:37:45.012Z",
+   "dado": [
+    [
+     "inseto",
+     13638
+    ],
+    [
+     "planta",
+     7495
+    ],
+    [
+     "outro",
+     2055
+    ],
+    [
+     "aranha",
+     1278
+    ],
+    [
+     "molusco",
+     1176
+    ],
+    [
+     "ave",
+     674
+    ],
+    [
+     "peixe",
+     408
+    ],
+    [
+     "mamifero",
+     135
+    ],
+    [
+     "reptil",
+     62
+    ],
+    [
+     "anfibio",
+     43
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "France",
+    "continente": "Europe",
+    "x": 2.6,
+    "y": 46.7,
+    "caixa": [
+     -4.8,
+     42.3,
+     8.1,
+     51.1
+    ],
+    "area": 655512,
+    "fauna": 106911764,
+    "flora": 95827215,
+    "biomas": {
+     "1": 13.6,
+     "4": 72.8,
+     "5": 2.5,
+     "12": 10.4,
+     "13": 0.2,
+     "14": 0.4
+    },
+    "inat": 6753
+   }
+  }
+ },
+ "BR": {
+  "grupos": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-24T23:10:58.225Z",
+   "dado": [
+    [
+     "inseto",
+     16688
+    ],
+    [
+     "planta",
+     14958
+    ],
+    [
+     "ave",
+     1787
+    ],
+    [
+     "aranha",
+     1689
+    ],
+    [
+     "peixe",
+     1338
+    ],
+    [
+     "anfibio",
+     942
+    ],
+    [
+     "outro",
+     873
+    ],
+    [
+     "molusco",
+     757
+    ],
+    [
+     "reptil",
+     731
+    ],
+    [
+     "mamifero",
+     597
+    ]
+   ]
+  },
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Brazil",
+    "continente": "South America",
+    "x": -49.6,
+    "y": -12.1,
+    "caixa": [
+     -74,
+     -33.7,
+     -34.8,
+     5.3
+    ],
+    "area": 8565473,
+    "fauna": 29394797,
+    "flora": 13059751,
+    "biomas": {
+     "1": 59.6,
+     "2": 12.5,
+     "7": 25.9,
+     "9": 1.7,
+     "14": 0.4
+    },
+    "inat": 6878
+   }
+  },
+  "especies": {
+   "fonte": "iNaturalist",
+   "lidoEm": "2026-12-26T17:07:21.201Z",
+   "dado": {
+    "itens": [
+     {
+      "id": 9864,
+      "slug": "saffron-finch",
+      "nome": "Saffron Finch",
+      "cientifico": "Sicalis flaveola",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1465116/large.JPG",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/1465116/medium.JPG",
+       "autor": "Nicolas Olejnik",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/1465116",
+       "razao": 1.33
+      },
+      "destaque": false
+     },
+     {
+      "id": 16956,
+      "slug": "great-kiskadee",
+      "nome": "Great Kiskadee",
+      "cientifico": "Pitangus sulphuratus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138182686/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/138182686/medium.jpeg",
+       "autor": "Luis Mora",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/84098084",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 67706,
+      "slug": "silver-garden-orbweaver",
+      "nome": "Silver Garden Orbweaver",
+      "cientifico": "Argiope argentata",
+      "grupo": "aranha",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2416203/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/2416203/medium.jpeg",
+       "autor": "Manuel Vicente Miranda del Solar",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/2416203",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 4867,
+      "slug": "southern-lapwing",
+      "nome": "Southern Lapwing",
+      "cientifico": "Vanellus chilensis",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48106310/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/48106310/medium.jpg",
+       "autor": "RAP",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/30779290",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 4715,
+      "slug": "crested-caracara",
+      "nome": "Crested Caracara",
+      "cientifico": "Caracara plancus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/medium.jpeg",
+       "autor": "Juan Cruzado Cortés",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/344678876",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 11275,
+      "slug": "rufous-hornero",
+      "nome": "Rufous Hornero",
+      "cientifico": "Furnarius rufus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182076045/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/182076045/medium.jpg",
+       "autor": "Ron Knight",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/182076045",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 19975,
+      "slug": "burrowing-owl",
+      "nome": "Burrowing Owl",
+      "cientifico": "Athene cunicularia",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105784586/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/105784586/medium.jpeg",
+       "autor": "Bill Levine",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/105784586",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 4765,
+      "slug": "black-vulture",
+      "nome": "Black Vulture",
+      "cientifico": "Coragyps atratus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342659116/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/342659116/medium.jpeg",
+       "autor": "Cricket Raspet",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/194868533",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 12738,
+      "slug": "rufous-bellied-thrush",
+      "nome": "Rufous-bellied Thrush",
+      "cientifico": "Turdus rufiventris",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507197/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507197/medium.jpg",
+       "autor": "Nigel Voaden",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/1507197",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 144455,
+      "slug": "great-egret",
+      "nome": "Great Egret",
+      "cientifico": "Ardea alba",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525481634/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/525481634/medium.jpg",
+       "autor": "William Harland",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/525481634",
+       "razao": 1.923
+      },
+      "destaque": false
+     },
+     {
+      "id": 14878,
+      "slug": "chalk-browed-mockingbird",
+      "nome": "Chalk-browed Mockingbird",
+      "cientifico": "Mimus saturninus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4336761/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/4336761/medium.jpeg",
+       "autor": "Nicolas Olejnik",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/4336761",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 904336,
+      "slug": "golden-silk-spider",
+      "nome": "Golden Silk Spider",
+      "cientifico": "Trichonephila clavipes",
+      "grupo": "aranha",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349009753/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/349009753/medium.jpg",
+       "autor": "Néri Andrades",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/198066945",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 17278,
+      "slug": "masked-water-tyrant",
+      "nome": "Masked Water-Tyrant",
+      "cientifico": "Fluvicola nengeta",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878791/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878791/medium.jpg",
+       "autor": "Peter Chen 2.0",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/76878791",
+       "razao": 1.333
+      },
+      "destaque": false
+     },
+     {
+      "id": 10293,
+      "slug": "sayaca-tanager",
+      "nome": "Sayaca Tanager",
+      "cientifico": "Thraupis sayaca",
+      "grupo": "ave",
+      "foto": null,
+      "destaque": false
+     },
+     {
+      "id": 16787,
+      "slug": "tropical-kingbird",
+      "nome": "Tropical Kingbird",
+      "cientifico": "Tyrannus melancholicus",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121584504/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/121584504/medium.jpeg",
+       "autor": "Esteban Poveda",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/121584504",
+       "razao": 1.335
+      },
+      "destaque": false
+     },
+     {
+      "id": 12737,
+      "slug": "pale-breasted-thrush",
+      "nome": "Pale-breasted Thrush",
+      "cientifico": "Turdus leucomelas",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445697745/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/445697745/medium.jpeg",
+       "autor": "Christoph Moning",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/445697745",
+       "razao": 1.6
+      },
+      "destaque": false
+     },
+     {
+      "id": 148742,
+      "slug": "gray-cracker",
+      "nome": "Gray Cracker",
+      "cientifico": "Hamadryas februa",
+      "grupo": "inseto",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114804454/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/114804454/medium.jpeg",
+       "autor": "Douglas",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/114804454",
+       "razao": 1.502
+      },
+      "destaque": false
+     },
+     {
+      "id": 49761,
+      "slug": "white-peacock",
+      "nome": "White Peacock",
+      "cientifico": "Anartia jatrophae",
+      "grupo": "inseto",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365173985/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/365173985/medium.jpeg",
+       "autor": "Carlos Alexandre Mattos Raposo",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/365173985",
+       "razao": 1.5
+      },
+      "destaque": false
+     },
+     {
+      "id": 3580,
+      "slug": "ruddy-ground-dove",
+      "nome": "Ruddy Ground Dove",
+      "cientifico": "Columbina talpacoti",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4973791/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/4973791/medium.jpg",
+       "autor": "dunelark",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/4973791",
+       "razao": 1.591
+      },
+      "destaque": false
+     },
+     {
+      "id": 318758,
+      "slug": "argentine-black-and-white-tegu",
+      "nome": "Argentine Black-and-white Tegu",
+      "cientifico": "Salvator merianae",
+      "grupo": "reptil",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108613356/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/108613356/medium.jpeg",
+       "autor": "Bruno Henrique Aranda",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/108613356",
+       "razao": 1.778
+      },
+      "destaque": false
+     },
+     {
+      "id": 201041,
+      "slug": "roadside-hawk",
+      "nome": "Roadside Hawk",
+      "cientifico": "Rupornis magnirostris",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114352888/large.jpeg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/114352888/medium.jpeg",
+       "autor": "Esteban Poveda",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/observations/70353203",
+       "razao": 1.332
+      },
+      "destaque": false
+     },
+     {
+      "id": 49150,
+      "slug": "gulf-fritillary",
+      "nome": "Gulf Fritillary",
+      "cientifico": "Dione vanillae",
+      "grupo": "inseto",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407895811/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/407895811/medium.jpg",
+       "autor": "José Roberto Peruca",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/407895811",
+       "razao": 1.499
+      },
+      "destaque": false
+     },
+     {
+      "id": 1289601,
+      "slug": "neotropic-cormorant",
+      "nome": "Neotropic Cormorant",
+      "cientifico": "Nannopterum brasilianum",
+      "grupo": "ave",
+      "foto": {
+       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13246373/large.jpg",
+       "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/13246373/medium.jpg",
+       "autor": "Vladimir Rebellón Palmezano",
+       "licenca": "CC BY",
+       "link": "https://www.inaturalist.org/photos/13246373",
+       "razao": 1.333
+      },
+      "destaque": false
+     }
+    ],
+    "proxima": 2,
+    "inteira": true
+   }
+  }
+ },
+ "ZW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Zimbabwe",
+    "continente": "Africa",
+    "x": 29.9,
+    "y": -18.9,
+    "caixa": [
+     25.2,
+     -22.4,
+     33,
+     -15.6
+    ],
+    "area": 380665,
+    "fauna": 1696390,
+    "flora": 201528,
+    "biomas": {
+     "7": 99.1,
+     "10": 0.7,
+     "13": 0.2
+    },
+    "inat": 7146
+   }
+  }
+ },
+ "ZM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Zambia",
+    "continente": "Africa",
+    "x": 26.4,
+    "y": -14.7,
+    "caixa": [
+     22,
+     -18,
+     33.7,
+     -8.2
+    ],
+    "area": 738427,
+    "fauna": 1242115,
+    "flora": 201001,
+    "biomas": {
+     "2": 5.1,
+     "7": 79.2,
+     "9": 15.7
+    },
+    "inat": 7145
+   }
+  }
+ },
+ "YE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Yemen",
+    "continente": "Asia",
+    "x": 45.9,
+    "y": 15.3,
+    "caixa": [
+     42.7,
+     12.6,
+     53.1,
+     19
+    ],
+    "area": 456854,
+    "fauna": 83241,
+    "flora": 76707,
+    "biomas": {
+     "7": 17.4,
+     "13": 82,
+     "14": 0.5
+    },
+    "inat": 7837
+   }
+  }
+ },
+ "VN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Vietnam",
+    "continente": "Asia",
+    "x": 105.4,
+    "y": 21.7,
+    "caixa": [
+     102.1,
+     8.6,
+     109.4,
+     23.3
+    ],
+    "area": 327611,
+    "fauna": 1117149,
+    "flora": 268782,
+    "biomas": {
+     "1": 66.1,
+     "2": 29.1,
+     "14": 4.9
+    },
+    "inat": 6847
+   }
+  }
+ },
+ "VE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Venezuela",
+    "continente": "South America",
+    "x": -64.6,
+    "y": 7.2,
+    "caixa": [
+     -73.4,
+     0.7,
+     -59.8,
+     12.2
+    ],
+    "area": 910899,
+    "fauna": 4253368,
+    "flora": 713102,
+    "biomas": {
+     "1": 49.4,
+     "2": 9.8,
+     "7": 26.4,
+     "9": 1,
+     "10": 0.7,
+     "13": 11.6,
+     "14": 1
+    },
+    "inat": 1303
+   }
+  }
+ },
+ "VA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Vatican City",
+    "continente": "Europe",
+    "x": 12.5,
+    "y": 41.9,
+    "caixa": [
+     12.4,
+     41.9,
+     12.4,
+     41.9
+    ],
+    "area": 71,
+    "fauna": 5978,
+    "flora": 115,
+    "biomas": {
+     "12": 100
+    },
+    "inat": 9213
+   }
+  }
+ },
+ "VU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Vanuatu",
+    "continente": "Oceania",
+    "x": 166.9,
+    "y": -15.4,
+    "caixa": [
+     166.5,
+     -15.6,
+     167.2,
+     -14.6
+    ],
+    "area": 19798,
+    "fauna": 153194,
+    "flora": 58305,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7082
+   }
+  }
+ },
+ "UZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Uzbekistan",
+    "continente": "Asia",
+    "x": 64,
+    "y": 41.7,
+    "caixa": [
+     56,
+     37.2,
+     73.1,
+     45.6
+    ],
+    "area": 430228,
+    "fauna": 137836,
+    "flora": 110175,
+    "biomas": {
+     "8": 24.1,
+     "10": 0.1,
+     "13": 75.8
+    },
+    "inat": 7352
+   }
+  }
+ },
+ "UY": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Uruguay",
+    "continente": "South America",
+    "x": -56,
+    "y": -33,
+    "caixa": [
+     -58.4,
+     -34.9,
+     -53.1,
+     -30.1
+    ],
+    "area": 175610,
+    "fauna": 1649621,
+    "flora": 161733,
+    "biomas": {
+     "7": 99.9
+    },
+    "inat": 7259
+   }
+  }
+ },
+ "FM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Micronesia",
+    "continente": "Oceania",
+    "x": 158.2,
+    "y": 6.9,
+    "caixa": [
+     158.1,
+     6.8,
+     158.3,
+     7
+    ],
+    "area": 2082,
+    "fauna": 122114,
+    "flora": 54226,
+    "biomas": {
+     "1": 79.1,
+     "2": 20.9
+    },
+    "inat": 10322
+   }
+  }
+ },
+ "MH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Marshall Islands",
+    "continente": "Oceania",
+    "x": 171.2,
+    "y": 7.1,
+    "caixa": [
+     171,
+     7.1,
+     171.4,
+     7.2
+    ],
+    "area": 2084,
+    "fauna": 113215,
+    "flora": 20084,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10324
+   }
+  }
+ },
+ "MP": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Northern Mariana Islands",
+    "continente": "Oceania",
+    "x": 145.7,
+    "y": 15.2,
+    "caixa": [
+     145.7,
+     15.1,
+     145.8,
+     15.3
+    ],
+    "area": 2022,
+    "fauna": 246408,
+    "flora": 24002,
+    "biomas": {
+     "2": 100
+    },
+    "inat": 8355
+   }
+  }
+ },
+ "VI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "U.S. Virgin Islands",
+    "continente": "North America",
+    "x": -64.8,
+    "y": 17.7,
+    "caixa": [
+     -64.9,
+     17.7,
+     -64.6,
+     17.8
+    ],
+    "area": 1271,
+    "fauna": 450355,
+    "flora": 52031,
+    "biomas": {
+     "1": 72.7,
+     "13": 27.3
+    },
+    "inat": 10319
+   }
+  }
+ },
+ "GU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Guam",
+    "continente": "Oceania",
+    "x": 144.7,
+    "y": 13.4,
+    "caixa": [
+     144.6,
+     13.3,
+     144.9,
+     13.6
+    ],
+    "area": 1021,
+    "fauna": 146474,
+    "flora": 20065,
+    "biomas": {
+     "2": 100
+    },
+    "inat": 7316
+   }
+  }
+ },
+ "AS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "American Samoa",
+    "continente": "Oceania",
+    "x": -170.7,
+    "y": -14.3,
+    "caixa": [
+     -170.8,
+     -14.4,
+     -170.6,
+     -14.3
+    ],
+    "area": 462,
+    "fauna": 323933,
+    "flora": 18753,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 8548
+   }
+  }
+ },
+ "PR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Puerto Rico",
+    "continente": "North America",
+    "x": -66.5,
+    "y": 18.2,
+    "caixa": [
+     -67.3,
+     17.9,
+     -65.6,
+     18.5
+    ],
+    "area": 11883,
+    "fauna": 2429222,
+    "flora": 317582,
+    "biomas": {
+     "1": 79.5,
+     "2": 18.9,
+     "14": 1.6
+    },
+    "inat": 6848
+   }
+  }
+ },
+ "GS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "South Georgia and South Sandwich Islands",
+    "continente": "Oceans",
+    "x": -31.1,
+    "y": -55.7,
+    "caixa": [
+     -38,
+     -54.9,
+     -35.8,
+     -54
+    ],
+    "area": 5375,
+    "fauna": 405439,
+    "flora": 17476,
+    "biomas": {
+     "11": 100
+    },
+    "inat": 7985
+   }
+  }
+ },
+ "IO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "British Indian Ocean Territory",
+    "continente": "Oceans",
+    "x": 71.3,
+    "y": -6.2,
+    "caixa": [
+     72.3,
+     -7.4,
+     72.5,
+     -7.2
+    ],
+    "area": 473,
+    "fauna": 29058,
+    "flora": 3399,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10295
+   }
+  }
+ },
+ "SH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saint Helena",
+    "continente": "Oceans",
+    "x": -5.7,
+    "y": -16,
+    "caixa": [
+     -5.8,
+     -16,
+     -5.7,
+     -15.9
+    ],
+    "area": 837,
+    "fauna": 36866,
+    "flora": 14501,
+    "biomas": {
+     "7": 100
+    },
+    "inat": 6685
+   }
+  }
+ },
+ "PN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Pitcairn Islands",
+    "continente": "Oceania",
+    "x": -128.3,
+    "y": -24.4,
+    "caixa": [
+     -128.4,
+     -24.4,
+     -128.3,
+     -24.3
+    ],
+    "area": 348,
+    "fauna": 11265,
+    "flora": 4745,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10309
+   }
+  }
+ },
+ "AI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Anguilla",
+    "continente": "North America",
+    "x": -63,
+    "y": 18.2,
+    "caixa": [
+     -63.2,
+     18.2,
+     -63,
+     18.3
+    ],
+    "area": 362,
+    "fauna": 232221,
+    "flora": 2164,
+    "biomas": {
+     "2": 33.3,
+     "13": 66.7
+    },
+    "inat": 10281
+   }
+  }
+ },
+ "FK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Falkland Islands",
+    "continente": "South America",
+    "x": -58.7,
+    "y": -51.6,
+    "caixa": [
+     -59.6,
+     -52.3,
+     -57.8,
+     -51.3
+    ],
+    "area": 15378,
+    "fauna": 261456,
+    "flora": 14958,
+    "biomas": {
+     "8": 100
+    },
+    "inat": 7690
+   }
+  }
+ },
+ "KY": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Cayman Islands",
+    "continente": "North America",
+    "x": -81.2,
+    "y": 19.3,
+    "caixa": [
+     -81.4,
+     19.3,
+     -81.1,
+     19.4
+    ],
+    "area": 1350,
+    "fauna": 389887,
+    "flora": 11762,
+    "biomas": {
+     "2": 73.3,
+     "14": 26.7
+    },
+    "inat": 7488
+   }
+  }
+ },
+ "BM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bermuda",
+    "continente": "North America",
+    "x": -64.8,
+    "y": 32.3,
+    "caixa": [
+     -64.9,
+     32.3,
+     -64.7,
+     32.4
+    ],
+    "area": 322,
+    "fauna": 585817,
+    "flora": 36504,
+    "biomas": {
+     "3": 100
+    },
+    "inat": 8638
+   }
+  }
+ },
+ "VG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "British Virgin Islands",
+    "continente": "North America",
+    "x": -64.6,
+    "y": 18.4,
+    "caixa": [
+     -64.7,
+     18.4,
+     -64.5,
+     18.4
+    ],
+    "area": 814,
+    "fauna": 68989,
+    "flora": 8932,
+    "biomas": {
+     "1": 25,
+     "13": 75
+    },
+    "inat": 10318
+   }
+  }
+ },
+ "TC": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Turks and Caicos Islands",
+    "continente": "North America",
+    "x": -71.8,
+    "y": 21.8,
+    "caixa": [
+     -71.8,
+     21.8,
+     -71.6,
+     21.9
+    ],
+    "area": 1330,
+    "fauna": 101900,
+    "flora": 6676,
+    "biomas": {
+     "3": 76.9,
+     "14": 23.1
+    },
+    "inat": 7315
+   }
+  }
+ },
+ "MS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Montserrat",
+    "continente": "North America",
+    "x": -62.2,
+    "y": 16.7,
+    "caixa": [
+     -62.2,
+     16.7,
+     -62.1,
+     16.8
+    ],
+    "area": 274,
+    "fauna": 54274,
+    "flora": 7386,
+    "biomas": {
+     "2": 100
+    },
+    "inat": 10304
+   }
+  }
+ },
+ "JE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Jersey",
+    "continente": "Europe",
+    "x": -2.1,
+    "y": 49.2,
+    "caixa": [
+     -2.2,
+     49.2,
+     -2,
+     49.3
+    ],
+    "area": 499,
+    "fauna": 218062,
+    "flora": 16717,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 10296
+   }
+  }
+ },
+ "GG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Guernsey",
+    "continente": "Europe",
+    "x": -2.6,
+    "y": 49.5,
+    "caixa": [
+     -2.6,
+     49.4,
+     -2.5,
+     49.5
+    ],
+    "area": 248,
+    "fauna": 326897,
+    "flora": 13002,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 10291
+   }
+  }
+ },
+ "IM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Isle of Man",
+    "continente": "Europe",
+    "x": -4.5,
+    "y": 54.2,
+    "caixa": [
+     -4.8,
+     54.1,
+     -4.3,
+     54.4
+    ],
+    "area": 893,
+    "fauna": 1329004,
+    "flora": 578221,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 10294
+   }
+  }
+ },
+ "GB": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "United Kingdom",
+    "continente": "Europe",
+    "x": -2.1,
+    "y": 54.4,
+    "caixa": [
+     -6.1,
+     50,
+     1.7,
+     58.6
+    ],
+    "area": 259726,
+    "fauna": 170486138,
+    "flora": 91601158,
+    "biomas": {
+     "4": 92.1,
+     "5": 7.9
+    },
+    "inat": 6857
+   }
+  }
+ },
+ "AE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "United Arab Emirates",
+    "continente": "Asia",
+    "x": 54.5,
+    "y": 23.5,
+    "caixa": [
+     51.6,
+     22.6,
+     56.4,
+     26.1
+    ],
+    "area": 69917,
+    "fauna": 1994077,
+    "flora": 16077,
+    "biomas": {
+     "8": 5.2,
+     "13": 94.8
+    },
+    "inat": 7359
+   }
+  }
+ },
+ "UA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Ukraine",
+    "continente": "Europe",
+    "x": 32.1,
+    "y": 49.7,
+    "caixa": [
+     22.1,
+     45.2,
+     40.1,
+     52.4
+    ],
+    "area": 559339,
+    "fauna": 3008679,
+    "flora": 2136699,
+    "biomas": {
+     "4": 54.3,
+     "5": 5.5,
+     "8": 40.3
+    },
+    "inat": 8860
+   }
+  }
+ },
+ "UG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Uganda",
+    "continente": "Africa",
+    "x": 32.9,
+    "y": 2,
+    "caixa": [
+     29.6,
+     -1.5,
+     35,
+     4.2
+    ],
+    "area": 233495,
+    "fauna": 2493286,
+    "flora": 158675,
+    "biomas": {
+     "1": 10.3,
+     "7": 89.3,
+     "10": 0.4
+    },
+    "inat": 6968
+   }
+  }
+ },
+ "TM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Turkmenistan",
+    "continente": "Asia",
+    "x": 58.7,
+    "y": 39.9,
+    "caixa": [
+     52.5,
+     35.2,
+     66.6,
+     42.8
+    ],
+    "area": 473932,
+    "fauna": 24815,
+    "flora": 37038,
+    "biomas": {
+     "8": 0.8,
+     "10": 7.6,
+     "13": 91.6
+    },
+    "inat": 7351
+   }
+  }
+ },
+ "TR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Türkiye",
+    "continente": "Asia",
+    "x": 34.5,
+    "y": 39.3,
+    "caixa": [
+     26.1,
+     35.8,
+     44.8,
+     42.1
+    ],
+    "area": 784734,
+    "fauna": 3841505,
+    "flora": 662073,
+    "biomas": {
+     "4": 34.8,
+     "5": 15.6,
+     "8": 13.9,
+     "12": 35.7
+    },
+    "inat": 7183
+   }
+  }
+ },
+ "TN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Tunisia",
+    "continente": "Africa",
+    "x": 9,
+    "y": 33.7,
+    "caixa": [
+     7.5,
+     30.2,
+     11.5,
+     37.3
+    ],
+    "area": 156254,
+    "fauna": 213205,
+    "flora": 75841,
+    "biomas": {
+     "9": 8.2,
+     "12": 52.1,
+     "13": 39.7
+    },
+    "inat": 7312
+   }
+  }
+ },
+ "TT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Trinidad and Tobago",
+    "continente": "North America",
+    "x": -60.9,
+    "y": 11,
+    "caixa": [
+     -61.9,
+     10.1,
+     -60.9,
+     10.8
+    ],
+    "area": 6668,
+    "fauna": 1153940,
+    "flora": 93030,
+    "biomas": {
+     "1": 84.1,
+     "2": 11.6,
+     "14": 4.3
+    },
+    "inat": 7375
+   }
+  }
+ },
+ "TO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Tonga",
+    "continente": "Oceania",
+    "x": -175.2,
+    "y": -21.2,
+    "caixa": [
+     -175.4,
+     -21.3,
+     -175.1,
+     -21.1
+    ],
+    "area": 1252,
+    "fauna": 136611,
+    "flora": 25218,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7841
+   }
+  }
+ },
+ "TG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Togo",
+    "continente": "Africa",
+    "x": 1.1,
+    "y": 8.8,
+    "caixa": [
+     -0.1,
+     6.1,
+     1.8,
+     11.1
+    ],
+    "area": 50528,
+    "fauna": 62235,
+    "flora": 71630,
+    "biomas": {
+     "1": 7.3,
+     "7": 92.7
+    },
+    "inat": 8516
+   }
+  }
+ },
+ "TL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Timor-Leste",
+    "continente": "Asia",
+    "x": 125.9,
+    "y": -8.8,
+    "caixa": [
+     124.9,
+     -9.5,
+     127.3,
+     -8.3
+    ],
+    "area": 16801,
+    "fauna": 102900,
+    "flora": 9348,
+    "biomas": {
+     "2": 100
+    },
+    "inat": 10314
+   }
+  }
+ },
+ "TH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Thailand",
+    "continente": "Asia",
+    "x": 101.1,
+    "y": 15.5,
+    "caixa": [
+     97.4,
+     5.6,
+     105.6,
+     20.4
+    ],
+    "area": 509674,
+    "fauna": 7218596,
+    "flora": 471767,
+    "biomas": {
+     "1": 57.5,
+     "2": 40,
+     "14": 2.5
+    },
+    "inat": 6967
+   }
+  }
+ },
+ "TZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Tanzania",
+    "continente": "Africa",
+    "x": 35,
+    "y": -6.1,
+    "caixa": [
+     29.3,
+     -11.7,
+     40.5,
+     -1
+    ],
+    "area": 944010,
+    "fauna": 2606999,
+    "flora": 700291,
+    "biomas": {
+     "1": 8.2,
+     "7": 81.6,
+     "9": 6.7,
+     "10": 3.3
+    },
+    "inat": 7144
+   }
+  }
+ },
+ "TJ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Tajikistan",
+    "continente": "Asia",
+    "x": 72.6,
+    "y": 38.2,
+    "caixa": [
+     67.3,
+     36.7,
+     75.1,
+     41
+    ],
+    "area": 138500,
+    "fauna": 81377,
+    "flora": 64878,
+    "biomas": {
+     "8": 46.1,
+     "10": 50.6,
+     "11": 1,
+     "13": 2.3
+    },
+    "inat": 8435
+   }
+  }
+ },
+ "TW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Taiwan",
+    "continente": "Asia",
+    "x": 120.9,
+    "y": 23.7,
+    "caixa": [
+     120.1,
+     21.9,
+     121.9,
+     25.3
+    ],
+    "area": 40294,
+    "fauna": 21425504,
+    "flora": 2291929,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7887
+   }
+  }
+ },
+ "SY": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Syria",
+    "continente": "Asia",
+    "x": 38.3,
+    "y": 35,
+    "caixa": [
+     35.8,
+     32.3,
+     42.4,
+     37.3
+    ],
+    "area": 185006,
+    "fauna": 41628,
+    "flora": 119849,
+    "biomas": {
+     "8": 51,
+     "12": 24.9,
+     "13": 24.2
+    },
+    "inat": 8207
+   }
+  }
+ },
+ "CH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Switzerland",
+    "continente": "Europe",
+    "x": 7.5,
+    "y": 46.7,
+    "caixa": [
+     6,
+     45.8,
+     10.5,
+     47.8
+    ],
+    "area": 36280,
+    "fauna": 35440887,
+    "flora": 18153903,
+    "biomas": {
+     "4": 45.1,
+     "5": 54.9
+    },
+    "inat": 7236
+   }
+  }
+ },
+ "SE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Sweden",
+    "continente": "Europe",
+    "x": 19,
+    "y": 65.9,
+    "caixa": [
+     11.1,
+     55.3,
+     24.2,
+     69
+    ],
+    "area": 447723,
+    "fauna": 122692907,
+    "flora": 27185172,
+    "biomas": {
+     "4": 30.7,
+     "6": 57.6,
+     "11": 11.7
+    },
+    "inat": 7599
+   }
+  }
+ },
+ "SZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Eswatini",
+    "continente": "Africa",
+    "x": 31.5,
+    "y": -26.5,
+    "caixa": [
+     30.8,
+     -27.3,
+     32.1,
+     -25.7
+    ],
+    "area": 14694,
+    "fauna": 408439,
+    "flora": 56703,
+    "biomas": {
+     "1": 15.7,
+     "7": 71.5,
+     "10": 12.8
+    },
+    "inat": 7143
+   }
+  }
+ },
+ "SS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "South Sudan",
+    "continente": "Africa",
+    "x": 30.4,
+    "y": 7.2,
+    "caixa": [
+     24.1,
+     3.5,
+     35.3,
+     12.2
+    ],
+    "area": 611905,
+    "fauna": 33363,
+    "flora": 4207,
+    "biomas": {
+     "1": 0.3,
+     "7": 69.9,
+     "9": 29.8
+    },
+    "inat": 51754
+   }
+  }
+ },
+ "SD": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Sudan",
+    "continente": "Africa",
+    "x": 29.3,
+    "y": 16.3,
+    "caixa": [
+     21.8,
+     8.7,
+     38.6,
+     22.2
+    ],
+    "area": 1855022,
+    "fauna": 113042,
+    "flora": 80233,
+    "biomas": {
+     "7": 70.9,
+     "13": 28.9
+    },
+    "inat": 7064
+   }
+  }
+ },
+ "LK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Sri Lanka",
+    "continente": "Asia",
+    "x": 80.7,
+    "y": 7.6,
+    "caixa": [
+     79.7,
+     5.9,
+     81.9,
+     9.8
+    ],
+    "area": 71078,
+    "fauna": 2763234,
+    "flora": 233205,
+    "biomas": {
+     "1": 25.5,
+     "2": 70.6,
+     "13": 3.9
+    },
+    "inat": 7077
+   }
+  }
+ },
+ "ES": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Spain",
+    "continente": "Europe",
+    "x": -3.5,
+    "y": 40.1,
+    "caixa": [
+     -9.2,
+     36,
+     3.3,
+     43.8
+    ],
+    "area": 512810,
+    "fauna": 63625974,
+    "flora": 21640597,
+    "biomas": {
+     "4": 14.6,
+     "12": 85.4
+    },
+    "inat": 6774
+   }
+  }
+ },
+ "KR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "South Korea",
+    "continente": "Asia",
+    "x": 128.1,
+    "y": 36.4,
+    "caixa": [
+     126.2,
+     34.3,
+     129.6,
+     38.6
+    ],
+    "area": 104962,
+    "fauna": 5995860,
+    "flora": 2277522,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 6891
+   }
+  }
+ },
+ "ZA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "South Africa",
+    "continente": "Africa",
+    "x": 23.7,
+    "y": -29.7,
+    "caixa": [
+     16.4,
+     -34.8,
+     32.9,
+     -22.1
+    ],
+    "area": 1217365,
+    "fauna": 44232988,
+    "flora": 4538663,
+    "biomas": {
+     "1": 2.3,
+     "7": 25.4,
+     "10": 18.5,
+     "12": 7.7,
+     "13": 45.9,
+     "14": 0.1
+    },
+    "inat": 6986
+   }
+  }
+ },
+ "SO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Somalia",
+    "continente": "Africa",
+    "x": 45.2,
+    "y": 3.6,
+    "caixa": [
+     41,
+     -1.7,
+     51.4,
+     12
+    ],
+    "area": 474825,
+    "fauna": 49503,
+    "flora": 47849,
+    "biomas": {
+     "1": 12.6,
+     "7": 74.5,
+     "13": 12.6,
+     "14": 0.3
+    },
+    "inat": 7218
+   }
+  }
+ },
+ "SB": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Solomon Islands",
+    "continente": "Oceania",
+    "x": 159.2,
+    "y": -8,
+    "caixa": [
+     159.6,
+     -9.9,
+     160.8,
+     -9.3
+    ],
+    "area": 40277,
+    "fauna": 274902,
+    "flora": 158345,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7081
+   }
+  }
+ },
+ "SK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Slovakia",
+    "continente": "Europe",
+    "x": 19,
+    "y": 48.7,
+    "caixa": [
+     16.9,
+     47.8,
+     22.5,
+     49.6
+    ],
+    "area": 45006,
+    "fauna": 885650,
+    "flora": 3825549,
+    "biomas": {
+     "4": 70.1,
+     "5": 29.9
+    },
+    "inat": 8267
+   }
+  }
+ },
+ "SI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Slovenia",
+    "continente": "Europe",
+    "x": 14.9,
+    "y": 46.1,
+    "caixa": [
+     13.4,
+     45.4,
+     16.5,
+     46.9
+    ],
+    "area": 16951,
+    "fauna": 665664,
+    "flora": 321473,
+    "biomas": {
+     "4": 73.8,
+     "5": 17.1,
+     "12": 9.1
+    },
+    "inat": 8228
+   }
+  }
+ },
+ "SG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Singapore",
+    "continente": "Asia",
+    "x": 103.8,
+    "y": 1.4,
+    "caixa": [
+     103.7,
+     1.3,
+     104,
+     1.4
+    ],
+    "area": 572,
+    "fauna": 2293988,
+    "flora": 77223,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 6734
+   }
+  }
+ },
+ "SL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Sierra Leone",
+    "continente": "Africa",
+    "x": -11.8,
+    "y": 8.6,
+    "caixa": [
+     -13.3,
+     6.9,
+     -10.3,
+     10
+    ],
+    "area": 69986,
+    "fauna": 95497,
+    "flora": 62705,
+    "biomas": {
+     "1": 67.4,
+     "7": 23.5,
+     "14": 9
+    },
+    "inat": 7487
+   }
+  }
+ },
+ "SC": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Seychelles",
+    "continente": "Oceans",
+    "x": 55.5,
+    "y": -4.7,
+    "caixa": [
+     55.4,
+     -4.8,
+     55.5,
+     -4.6
+    ],
+    "area": 380,
+    "fauna": 290961,
+    "flora": 111320,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 8358
+   }
+  }
+ },
+ "RS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Serbia",
+    "continente": "Europe",
+    "x": 20.8,
+    "y": 44.2,
+    "caixa": [
+     18.8,
+     42.2,
+     23,
+     46.2
+    ],
+    "area": 71588,
+    "fauna": 1955793,
+    "flora": 58723,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 7147
+   }
+  }
+ },
+ "SN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Senegal",
+    "continente": "Africa",
+    "x": -14.8,
+    "y": 15.1,
+    "caixa": [
+     -17.5,
+     12.3,
+     -11.4,
+     16.7
+    ],
+    "area": 189156,
+    "fauna": 710230,
+    "flora": 150394,
+    "biomas": {
+     "7": 99.1,
+     "14": 0.9
+    },
+    "inat": 6845
+   }
+  }
+ },
+ "SA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saudi Arabia",
+    "continente": "Asia",
+    "x": 44.7,
+    "y": 23.8,
+    "caixa": [
+     34.6,
+     16.4,
+     55.6,
+     32.1
+    ],
+    "area": 1934340,
+    "fauna": 463977,
+    "flora": 57777,
+    "biomas": {
+     "7": 1.2,
+     "13": 98.5,
+     "14": 0.4
+    },
+    "inat": 7358
+   }
+  }
+ },
+ "ST": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "São Tomé and Príncipe",
+    "continente": "Africa",
+    "x": 7,
+    "y": 1,
+    "caixa": [
+     6.5,
+     0,
+     6.8,
+     0.4
+    ],
+    "area": 1814,
+    "fauna": 146377,
+    "flora": 31937,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 9173
+   }
+  }
+ },
+ "SM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "San Marino",
+    "continente": "Europe",
+    "x": 12.4,
+    "y": 43.9,
+    "caixa": [
+     12.4,
+     43.9,
+     12.5,
+     44
+    ],
+    "area": 275,
+    "fauna": 4596,
+    "flora": 1169,
+    "biomas": {
+     "12": 100
+    },
+    "inat": 10310
+   }
+  }
+ },
+ "WS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Samoa",
+    "continente": "Oceania",
+    "x": -172.4,
+    "y": -13.6,
+    "caixa": [
+     -172.8,
+     -13.8,
+     -172.2,
+     -13.5
+    ],
+    "area": 4267,
+    "fauna": 56044,
+    "flora": 47309,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 8504
+   }
+  }
+ },
+ "VC": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saint Vincent and Grenadines",
+    "continente": "North America",
+    "x": -61.3,
+    "y": 13.1,
+    "caixa": [
+     -61.3,
+     13.1,
+     -61.1,
+     13.4
+    ],
+    "area": 1116,
+    "fauna": 69340,
+    "flora": 12426,
+    "biomas": {
+     "1": 18.2,
+     "2": 36.3,
+     "13": 9.1,
+     "14": 36.4
+    },
+    "inat": 10317
+   }
+  }
+ },
+ "LC": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saint Lucia",
+    "continente": "North America",
+    "x": -61,
+    "y": 13.9,
+    "caixa": [
+     -61.1,
+     13.7,
+     -60.9,
+     14.1
+    ],
+    "area": 1205,
+    "fauna": 119855,
+    "flora": 8947,
+    "biomas": {
+     "2": 88.9,
+     "13": 11.1
+    },
+    "inat": 10300
+   }
+  }
+ },
+ "KN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saint Kitts and Nevis",
+    "continente": "North America",
+    "x": -62.8,
+    "y": 17.3,
+    "caixa": [
+     -62.8,
+     17.2,
+     -62.6,
+     17.4
+    ],
+    "area": 912,
+    "fauna": 50361,
+    "flora": 10052,
+    "biomas": {
+     "1": 62.5,
+     "13": 12.5,
+     "14": 25
+    },
+    "inat": 10297
+   }
+  }
+ },
+ "RW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Rwanda",
+    "continente": "Africa",
+    "x": 30.1,
+    "y": -1.9,
+    "caixa": [
+     28.9,
+     -2.8,
+     30.9,
+     -1.1
+    ],
+    "area": 24627,
+    "fauna": 433187,
+    "flora": 70298,
+    "biomas": {
+     "1": 40.3,
+     "7": 58.5,
+     "10": 1.2
+    },
+    "inat": 7142
+   }
+  }
+ },
+ "RU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Russia",
+    "continente": "Europe",
+    "x": 44.7,
+    "y": 58.2,
+    "caixa": [
+     27.4,
+     41.2,
+     180,
+     77.7
+    ],
+    "area": 16969869,
+    "fauna": 9863693,
+    "flora": 10043852,
+    "biomas": {
+     "4": 10.2,
+     "5": 2.8,
+     "6": 56.2,
+     "8": 8.8,
+     "9": 0.2,
+     "10": 0.4,
+     "11": 20.7,
+     "13": 0.6
+    },
+    "inat": 7161
+   }
+  }
+ },
+ "RO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Romania",
+    "continente": "Europe",
+    "x": 25,
+    "y": 45.7,
+    "caixa": [
+     20.2,
+     43.7,
+     29.7,
+     48.3
+    ],
+    "area": 236091,
+    "fauna": 1422437,
+    "flora": 398154,
+    "biomas": {
+     "4": 68,
+     "5": 20.9,
+     "8": 11.2
+    },
+    "inat": 8858
+   }
+  }
+ },
+ "QA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Qatar",
+    "continente": "Asia",
+    "x": 51.1,
+    "y": 25.2,
+    "caixa": [
+     50.8,
+     24.6,
+     51.6,
+     26.2
+    ],
+    "area": 12781,
+    "fauna": 122450,
+    "flora": 10483,
+    "biomas": {},
+    "inat": 7357
+   }
+  }
+ },
+ "PL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Poland",
+    "continente": "Europe",
+    "x": 19.5,
+    "y": 52,
+    "caixa": [
+     14.1,
+     49,
+     24.1,
+     54.8
+    ],
+    "area": 313170,
+    "fauna": 11939335,
+    "flora": 7093497,
+    "biomas": {
+     "4": 93.7,
+     "5": 6.3
+    },
+    "inat": 7800
+   }
+  }
+ },
+ "PH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Philippines",
+    "continente": "Asia",
+    "x": 122.5,
+    "y": 11.2,
+    "caixa": [
+     119.8,
+     12.6,
+     124.1,
+     18.6
+    ],
+    "area": 350282,
+    "fauna": 2800143,
+    "flora": 743715,
+    "biomas": {
+     "1": 97.3,
+     "3": 2.7
+    },
+    "inat": 6873
+   }
+  }
+ },
+ "PE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Peru",
+    "continente": "South America",
+    "x": -72.9,
+    "y": -13,
+    "caixa": [
+     -81.3,
+     -18.3,
+     -68.7,
+     0
+    ],
+    "area": 1281347,
+    "fauna": 8839987,
+    "flora": 1888434,
+    "biomas": {
+     "1": 70.1,
+     "2": 3.4,
+     "10": 11,
+     "13": 15.5
+    },
+    "inat": 7513
+   }
+  }
+ },
+ "PG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Papua New Guinea",
+    "continente": "Oceania",
+    "x": 143.9,
+    "y": -5.7,
+    "caixa": [
+     140.9,
+     -10.7,
+     150.8,
+     -2.6
+    ],
+    "area": 497969,
+    "fauna": 1456002,
+    "flora": 901826,
+    "biomas": {
+     "1": 92.8,
+     "7": 4.3,
+     "10": 1.9,
+     "14": 1.1
+    },
+    "inat": 7013
+   }
+  }
+ },
+ "PA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Panama",
+    "continente": "North America",
+    "x": -80.4,
+    "y": 8.7,
+    "caixa": [
+     -83,
+     7.2,
+     -77.2,
+     9.6
+    ],
+    "area": 80381,
+    "fauna": 7462942,
+    "flora": 509275,
+    "biomas": {
+     "1": 77.5,
+     "2": 6.9,
+     "14": 15.6
+    },
+    "inat": 7003
+   }
+  }
+ },
+ "PW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Palau",
+    "continente": "Oceania",
+    "x": 134.6,
+    "y": 7.5,
+    "caixa": [
+     134.5,
+     7.4,
+     134.7,
+     7.7
+    ],
+    "area": 947,
+    "fauna": 252938,
+    "flora": 26870,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7320
+   }
+  }
+ },
+ "PK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Pakistan",
+    "continente": "Asia",
+    "x": 68.5,
+    "y": 29.3,
+    "caixa": [
+     60.8,
+     23.8,
+     77,
+     37
+    ],
+    "area": 855169,
+    "fauna": 795373,
+    "flora": 229328,
+    "biomas": {
+     "3": 1.3,
+     "4": 0.6,
+     "5": 4.2,
+     "9": 0.4,
+     "10": 13.1,
+     "13": 80.3
+    },
+    "inat": 7076
+   }
+  }
+ },
+ "OM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Oman",
+    "continente": "Asia",
+    "x": 57.3,
+    "y": 22.1,
+    "caixa": [
+     52,
+     16.6,
+     59.8,
+     25
+    ],
+    "area": 324794,
+    "fauna": 607685,
+    "flora": 35547,
+    "biomas": {
+     "7": 5.5,
+     "8": 35.9,
+     "13": 58.6
+    },
+    "inat": 7356
+   }
+  }
+ },
+ "NO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Norway",
+    "continente": "Europe",
+    "x": 9.7,
+    "y": 61.4,
+    "caixa": [
+     4.9,
+     58,
+     31,
+     71.1
+    ],
+    "area": 417901,
+    "fauna": 51838923,
+    "flora": 10550990,
+    "biomas": {
+     "4": 2,
+     "5": 5.7,
+     "6": 22.4,
+     "11": 69.9
+    },
+    "inat": 7016
+   }
+  }
+ },
+ "KP": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "North Korea",
+    "continente": "Asia",
+    "x": 126.4,
+    "y": 39.9,
+    "caixa": [
+     124.3,
+     37.7,
+     130.7,
+     43
+    ],
+    "area": 124889,
+    "fauna": 19406,
+    "flora": 62771,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 8432
+   }
+  }
+ },
+ "NG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Nigeria",
+    "continente": "Africa",
+    "x": 7.5,
+    "y": 9.4,
+    "caixa": [
+     2.7,
+     4.3,
+     14.6,
+     13.9
+    ],
+    "area": 903733,
+    "fauna": 1002904,
+    "flora": 252313,
+    "biomas": {
+     "1": 13.7,
+     "7": 83,
+     "10": 1.4,
+     "14": 1.9
+    },
+    "inat": 7141
+   }
+  }
+ },
+ "NE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Niger",
+    "continente": "Africa",
+    "x": 9.5,
+    "y": 17.4,
+    "caixa": [
+     0.2,
+     11.7,
+     16,
+     23.5
+    ],
+    "area": 1177172,
+    "fauna": 36079,
+    "flora": 76290,
+    "biomas": {
+     "7": 55.3,
+     "13": 44.7
+    },
+    "inat": 8515
+   }
+  }
+ },
+ "NI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Nicaragua",
+    "continente": "North America",
+    "x": -85.1,
+    "y": 12.7,
+    "caixa": [
+     -87.7,
+     10.7,
+     -83.2,
+     15
+    ],
+    "area": 129334,
+    "fauna": 1592110,
+    "flora": 323509,
+    "biomas": {
+     "1": 53.3,
+     "2": 18,
+     "3": 10,
+     "7": 12.3,
+     "14": 6.4
+    },
+    "inat": 6925
+   }
+  }
+ },
+ "NZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "New Zealand",
+    "continente": "Oceania",
+    "x": 172.8,
+    "y": -39.8,
+    "caixa": [
+     166.5,
+     -46.6,
+     174.4,
+     -40.5
+    ],
+    "area": 289980,
+    "fauna": 12673228,
+    "flora": 4834520,
+    "biomas": {
+     "4": 65.6,
+     "8": 18.5,
+     "10": 15.4,
+     "11": 0.4
+    },
+    "inat": 6803
+   }
+  }
+ },
+ "NU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Niue",
+    "continente": "Oceania",
+    "x": -169.9,
+    "y": -19,
+    "caixa": [
+     -169.9,
+     -19.1,
+     -169.8,
+     -19
+    ],
+    "area": 631,
+    "fauna": 20253,
+    "flora": 8945,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10307
+   }
+  }
+ },
+ "CK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Cook Islands",
+    "continente": "Oceania",
+    "x": -159.8,
+    "y": -21.2,
+    "caixa": [
+     -159.8,
+     -21.2,
+     -159.7,
+     -21.2
+    ],
+    "area": 178,
+    "fauna": 58184,
+    "flora": 23947,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10288
+   }
+  }
+ },
+ "NL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Netherlands",
+    "continente": "Europe",
+    "x": 5.6,
+    "y": 52.4,
+    "caixa": [
+     3.4,
+     50.8,
+     7.2,
+     53.4
+    ],
+    "area": 37992,
+    "fauna": 111740817,
+    "flora": 35314140,
+    "biomas": {
+     "2": 0.5,
+     "4": 97.8,
+     "13": 1.2,
+     "14": 0.5
+    },
+    "inat": 7506
+   }
+  }
+ },
+ "AW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Aruba",
+    "continente": "North America",
+    "x": -70,
+    "y": 12.5,
+    "caixa": [
+     -70.1,
+     12.4,
+     -69.9,
+     12.6
+    ],
+    "area": 559,
+    "fauna": 282432,
+    "flora": 9755,
+    "biomas": {
+     "13": 50,
+     "14": 50
+    },
+    "inat": 8359
+   }
+  }
+ },
+ "CW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Curaçao",
+    "continente": "North America",
+    "x": -68.9,
+    "y": 12.1,
+    "caixa": [
+     -69.2,
+     12,
+     -68.8,
+     12.4
+    ],
+    "area": 746,
+    "fauna": 345424,
+    "flora": 45426,
+    "biomas": {
+     "13": 85.7,
+     "14": 14.3
+    },
+    "inat": 10408
+   }
+  }
+ },
+ "NP": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Nepal",
+    "continente": "Asia",
+    "x": 83.6,
+    "y": 28.3,
+    "caixa": [
+     80.1,
+     26.4,
+     88.2,
+     30.4
+    ],
+    "area": 138631,
+    "fauna": 1870656,
+    "flora": 278300,
+    "biomas": {
+     "1": 13,
+     "3": 22.6,
+     "4": 6.9,
+     "5": 24.6,
+     "7": 17.6,
+     "10": 14.6,
+     "11": 0.7
+    },
+    "inat": 7335
+   }
+  }
+ },
+ "NR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Nauru",
+    "continente": "Oceania",
+    "x": 166.9,
+    "y": -0.5,
+    "caixa": [
+     166.9,
+     -0.6,
+     167,
+     -0.5
+    ],
+    "area": 191,
+    "fauna": 4543,
+    "flora": 898,
+    "biomas": {},
+    "inat": 10308
+   }
+  }
+ },
+ "NA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Namibia",
+    "continente": "Africa",
+    "x": 17.1,
+    "y": -20.6,
+    "caixa": [
+     11.7,
+     -28.9,
+     25.3,
+     -17
+    ],
+    "area": 826936,
+    "fauna": 2427724,
+    "flora": 221120,
+    "biomas": {
+     "7": 35.2,
+     "9": 2,
+     "13": 62.8
+    },
+    "inat": 7140
+   }
+  }
+ },
+ "MZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Mozambique",
+    "continente": "Africa",
+    "x": 37.8,
+    "y": -13.9,
+    "caixa": [
+     30.2,
+     -26.9,
+     40.8,
+     -10.5
+    ],
+    "area": 804641,
+    "fauna": 852672,
+    "flora": 150648,
+    "biomas": {
+     "1": 18.7,
+     "7": 78.4,
+     "9": 2.9
+    },
+    "inat": 7134
+   }
+  }
+ },
+ "MA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Morocco",
+    "continente": "Africa",
+    "x": -7.2,
+    "y": 31.7,
+    "caixa": [
+     -17,
+     21.4,
+     -1.1,
+     35.9
+    ],
+    "area": 578543,
+    "fauna": 1693554,
+    "flora": 344186,
+    "biomas": {
+     "12": 56,
+     "13": 44
+    },
+    "inat": 7306
+   }
+  }
+ },
+ "EH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Western Sahara",
+    "continente": "Africa",
+    "x": -12.6,
+    "y": 24,
+    "caixa": [
+     -17.1,
+     20.8,
+     -8.7,
+     27.7
+    ],
+    "area": 93100,
+    "fauna": 265693,
+    "flora": 1624,
+    "biomas": {
+     "13": 100
+    },
+    "inat": 10321
+   }
+  }
+ },
+ "ME": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Montenegro",
+    "continente": "Europe",
+    "x": 19.1,
+    "y": 42.8,
+    "caixa": [
+     18.4,
+     41.9,
+     20.3,
+     43.5
+    ],
+    "area": 12825,
+    "fauna": 179702,
+    "flora": 49764,
+    "biomas": {
+     "4": 66.3,
+     "12": 33.7
+    },
+    "inat": 8859
+   }
+  }
+ },
+ "MN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Mongolia",
+    "continente": "Asia",
+    "x": 104.2,
+    "y": 46,
+    "caixa": [
+     87.7,
+     41.6,
+     119.9,
+     52.1
+    ],
+    "area": 1556139,
+    "fauna": 708642,
+    "flora": 119697,
+    "biomas": {
+     "5": 8.8,
+     "6": 2.7,
+     "8": 41.4,
+     "10": 2.2,
+     "13": 44.9
+    },
+    "inat": 7347
+   }
+  }
+ },
+ "MD": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Moldova",
+    "continente": "Europe",
+    "x": 28.5,
+    "y": 47.4,
+    "caixa": [
+     26.6,
+     45.5,
+     30.1,
+     48.5
+    ],
+    "area": 36998,
+    "fauna": 104516,
+    "flora": 24497,
+    "biomas": {
+     "4": 71.4,
+     "8": 28.6
+    },
+    "inat": 10302
+   }
+  }
+ },
+ "MC": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Monaco",
+    "continente": "Europe",
+    "x": 7.4,
+    "y": 43.7,
+    "caixa": [
+     7.4,
+     43.7,
+     7.4,
+     43.8
+    ],
+    "area": 0,
+    "fauna": 12956,
+    "flora": 2264,
+    "biomas": {},
+    "inat": 8227
+   }
+  }
+ },
+ "MX": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Mexico",
+    "continente": "North America",
+    "x": -102.3,
+    "y": 23.9,
+    "caixa": [
+     -117.1,
+     14.5,
+     -86.8,
+     32.7
+    ],
+    "area": 2005682,
+    "fauna": 26789294,
+    "flora": 6990387,
+    "biomas": {
+     "1": 14.4,
+     "2": 18.7,
+     "3": 26.4,
+     "7": 0.9,
+     "12": 0.8,
+     "13": 37.5,
+     "14": 1.3
+    },
+    "inat": 6793
+   }
+  }
+ },
+ "MU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Mauritius",
+    "continente": "Oceans",
+    "x": 57.6,
+    "y": -20.3,
+    "caixa": [
+     57.3,
+     -20.5,
+     57.8,
+     -20
+    ],
+    "area": 2777,
+    "fauna": 134602,
+    "flora": 44040,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 8357
+   }
+  }
+ },
+ "MR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Mauritania",
+    "continente": "Africa",
+    "x": -9.7,
+    "y": 19.6,
+    "caixa": [
+     -17.1,
+     14.7,
+     -4.8,
+     27.3
+    ],
+    "area": 1037194,
+    "fauna": 309693,
+    "flora": 24817,
+    "biomas": {
+     "7": 45.2,
+     "9": 0.4,
+     "13": 54.4
+    },
+    "inat": 7133
+   }
+  }
+ },
+ "MT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Malta",
+    "continente": "Europe",
+    "x": 14.4,
+    "y": 35.9,
+    "caixa": [
+     14.4,
+     35.8,
+     14.6,
+     36
+    ],
+    "area": 773,
+    "fauna": 106097,
+    "flora": 28231,
+    "biomas": {
+     "12": 100
+    },
+    "inat": 8240
+   }
+  }
+ },
+ "ML": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Mali",
+    "continente": "Africa",
+    "x": -2,
+    "y": 18.7,
+    "caixa": [
+     -12.3,
+     10.1,
+     4.2,
+     25
+    ],
+    "area": 1259628,
+    "fauna": 130418,
+    "flora": 84199,
+    "biomas": {
+     "7": 62.1,
+     "9": 3.2,
+     "13": 34.7
+    },
+    "inat": 7846
+   }
+  }
+ },
+ "MV": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Maldives",
+    "continente": "Oceans",
+    "x": 73.5,
+    "y": 4.2,
+    "caixa": [
+     73.5,
+     4.2,
+     73.5,
+     4.2
+    ],
+    "area": 667,
+    "fauna": 82979,
+    "flora": 10260,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 8425
+   }
+  }
+ },
+ "MY": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Malaysia",
+    "continente": "Asia",
+    "x": 113.8,
+    "y": 2.5,
+    "caixa": [
+     109.5,
+     0.9,
+     119.3,
+     7
+    ],
+    "area": 337424,
+    "fauna": 3721583,
+    "flora": 854689,
+    "biomas": {
+     "1": 93.9,
+     "10": 0.3,
+     "14": 5.7
+    },
+    "inat": 7155
+   }
+  }
+ },
+ "MW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Malawi",
+    "continente": "Africa",
+    "x": 33.6,
+    "y": -13.4,
+    "caixa": [
+     32.7,
+     -17.1,
+     35.9,
+     -9.4
+    ],
+    "area": 130202,
+    "fauna": 379419,
+    "flora": 184813,
+    "biomas": {
+     "7": 88,
+     "9": 4.7,
+     "10": 7.3
+    },
+    "inat": 7113
+   }
+  }
+ },
+ "MK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "North Macedonia",
+    "continente": "Europe",
+    "x": 21.6,
+    "y": 41.6,
+    "caixa": [
+     20.4,
+     40.8,
+     23,
+     42.4
+    ],
+    "area": 23209,
+    "fauna": 178222,
+    "flora": 34415,
+    "biomas": {
+     "4": 80.2,
+     "12": 19.8
+    },
+    "inat": 10303
+   }
+  }
+ },
+ "LU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Luxembourg",
+    "continente": "Europe",
+    "x": 6.1,
+    "y": 49.7,
+    "caixa": [
+     5.7,
+     49.4,
+     6.5,
+     50.2
+    ],
+    "area": 1726,
+    "fauna": 2446734,
+    "flora": 1667313,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 8147
+   }
+  }
+ },
+ "LT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Lithuania",
+    "continente": "Europe",
+    "x": 24.1,
+    "y": 55.1,
+    "caixa": [
+     21,
+     53.9,
+     26.8,
+     56.4
+    ],
+    "area": 63148,
+    "fauna": 1419128,
+    "flora": 175987,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 8266
+   }
+  }
+ },
+ "LI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Liechtenstein",
+    "continente": "Europe",
+    "x": 9.6,
+    "y": 47.1,
+    "caixa": [
+     9.5,
+     47.1,
+     9.6,
+     47.3
+    ],
+    "area": 195,
+    "fauna": 94615,
+    "flora": 56804,
+    "biomas": {
+     "4": 66.6,
+     "5": 33.4
+    },
+    "inat": 8263
+   }
+  }
+ },
+ "LY": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Libya",
+    "continente": "Africa",
+    "x": 18,
+    "y": 26.6,
+    "caixa": [
+     9.3,
+     19.5,
+     25.2,
+     33.2
+    ],
+    "area": 1627162,
+    "fauna": 44386,
+    "flora": 45604,
+    "biomas": {
+     "9": 0.2,
+     "12": 3.9,
+     "13": 95.9
+    },
+    "inat": 7305
+   }
+  }
+ },
+ "LR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Liberia",
+    "continente": "Africa",
+    "x": -9.5,
+    "y": 6.4,
+    "caixa": [
+     -11.5,
+     4.4,
+     -7.4,
+     8.5
+    ],
+    "area": 93091,
+    "fauna": 141000,
+    "flora": 104443,
+    "biomas": {
+     "1": 99.2,
+     "14": 0.8
+    },
+    "inat": 8514
+   }
+  }
+ },
+ "LS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Lesotho",
+    "continente": "Africa",
+    "x": 28.2,
+    "y": -29.5,
+    "caixa": [
+     27.1,
+     -30.6,
+     29.4,
+     -28.6
+    ],
+    "area": 32971,
+    "fauna": 111753,
+    "flora": 36751,
+    "biomas": {
+     "7": 48.7,
+     "10": 51.3
+    },
+    "inat": 8489
+   }
+  }
+ },
+ "LB": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Lebanon",
+    "continente": "Asia",
+    "x": 36,
+    "y": 34.1,
+    "caixa": [
+     35.1,
+     33.1,
+     36.6,
+     34.7
+    ],
+    "area": 10931,
+    "fauna": 185890,
+    "flora": 65318,
+    "biomas": {
+     "12": 100
+    },
+    "inat": 10299
+   }
+  }
+ },
+ "LV": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Latvia",
+    "continente": "Europe",
+    "x": 25.5,
+    "y": 57.1,
+    "caixa": [
+     21,
+     55.7,
+     28.2,
+     58.1
+    ],
+    "area": 66446,
+    "fauna": 641773,
+    "flora": 184012,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 8050
+   }
+  }
+ },
+ "LA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Laos",
+    "continente": "Asia",
+    "x": 102.5,
+    "y": 19.4,
+    "caixa": [
+     100.1,
+     13.9,
+     107.7,
+     22.5
+    ],
+    "area": 236446,
+    "fauna": 265886,
+    "flora": 90699,
+    "biomas": {
+     "1": 84.2,
+     "2": 15.8
+    },
+    "inat": 7001
+   }
+  }
+ },
+ "KG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Kyrgyzstan",
+    "continente": "Asia",
+    "x": 74.5,
+    "y": 41.7,
+    "caixa": [
+     69.2,
+     39.2,
+     80.2,
+     43.2
+    ],
+    "area": 197483,
+    "fauna": 222174,
+    "flora": 68167,
+    "biomas": {
+     "5": 5.8,
+     "8": 47.3,
+     "10": 45.6,
+     "13": 1.4
+    },
+    "inat": 7346
+   }
+  }
+ },
+ "KW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Kuwait",
+    "continente": "Asia",
+    "x": 47.3,
+    "y": 29.4,
+    "caixa": [
+     46.5,
+     28.5,
+     48.4,
+     30.1
+    ],
+    "area": 19158,
+    "fauna": 280184,
+    "flora": 9140,
+    "biomas": {
+     "13": 100
+    },
+    "inat": 7355
+   }
+  }
+ },
+ "XK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Kosovo",
+    "continente": "Europe",
+    "x": 20.9,
+    "y": 42.6,
+    "caixa": [
+     20,
+     41.9,
+     21.8,
+     43.3
+    ],
+    "area": 12165,
+    "fauna": 41733,
+    "flora": 4637,
+    "biomas": {
+     "4": 97.7,
+     "12": 2.3
+    },
+    "inat": 10298
+   }
+  }
+ },
+ "KI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Kiribati",
+    "continente": "Oceania",
+    "x": -157.4,
+    "y": 1.8,
+    "caixa": [
+     -157.6,
+     1.7,
+     -157.2,
+     2
+    ],
+    "area": 5909,
+    "fauna": 57998,
+    "flora": 14050,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10323
+   }
+  }
+ },
+ "KZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Kazakhstan",
+    "continente": "Asia",
+    "x": 68.7,
+    "y": 49.1,
+    "caixa": [
+     46.6,
+     40.6,
+     87.3,
+     55.4
+    ],
+    "area": 2741272,
+    "fauna": 507611,
+    "flora": 308653,
+    "biomas": {
+     "5": 0.6,
+     "8": 41.1,
+     "10": 1.5,
+     "13": 56.8
+    },
+    "inat": 7342
+   }
+  }
+ },
+ "JO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Jordan",
+    "continente": "Asia",
+    "x": 36.4,
+    "y": 30.8,
+    "caixa": [
+     35,
+     29.2,
+     39.3,
+     33.4
+    ],
+    "area": 89998,
+    "fauna": 162545,
+    "flora": 57267,
+    "biomas": {
+     "8": 25.2,
+     "12": 3.8,
+     "13": 71
+    },
+    "inat": 7833
+   }
+  }
+ },
+ "JP": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Japan",
+    "continente": "Asia",
+    "x": 138.4,
+    "y": 36.1,
+    "caixa": [
+     130.9,
+     33.5,
+     142,
+     41.5
+    ],
+    "area": 411363,
+    "fauna": 10505032,
+    "flora": 5276288,
+    "biomas": {
+     "1": 1.7,
+     "4": 85.5,
+     "5": 12.8
+    },
+    "inat": 6737
+   }
+  }
+ },
+ "JM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Jamaica",
+    "continente": "North America",
+    "x": -77.3,
+    "y": 18.1,
+    "caixa": [
+     -78.3,
+     17.7,
+     -76.2,
+     18.5
+    ],
+    "area": 13068,
+    "fauna": 641094,
+    "flora": 224407,
+    "biomas": {
+     "1": 74.8,
+     "2": 23,
+     "14": 2.2
+    },
+    "inat": 8748
+   }
+  }
+ },
+ "IT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Italy",
+    "continente": "Europe",
+    "x": 11.1,
+    "y": 44.7,
+    "caixa": [
+     6.6,
+     37.9,
+     18.5,
+     47.1
+    ],
+    "area": 317102,
+    "fauna": 9585758,
+    "flora": 4616905,
+    "biomas": {
+     "4": 22,
+     "5": 15.7,
+     "12": 62.3
+    },
+    "inat": 6973
+   }
+  }
+ },
+ "IL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Israel",
+    "continente": "Asia",
+    "x": 34.8,
+    "y": 30.9,
+    "caixa": [
+     34.2,
+     29.5,
+     35.9,
+     33.4
+    ],
+    "area": 22059,
+    "fauna": 7671243,
+    "flora": 1770116,
+    "biomas": {
+     "8": 2.2,
+     "12": 38.7,
+     "13": 59.1
+    },
+    "inat": 6815
+   }
+  }
+ },
+ "PS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Palestinian Territories",
+    "continente": "Asia",
+    "x": 35.3,
+    "y": 32,
+    "caixa": [
+     34.9,
+     31.4,
+     35.6,
+     32.5
+    ],
+    "area": 8189,
+    "fauna": 378732,
+    "flora": 63544,
+    "biomas": {
+     "8": 1,
+     "12": 67.2,
+     "13": 31.8
+    },
+    "inat": 9753
+   }
+  }
+ },
+ "IE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Ireland",
+    "continente": "Europe",
+    "x": -7.8,
+    "y": 53.1,
+    "caixa": [
+     -10.4,
+     51.5,
+     -6,
+     55.4
+    ],
+    "area": 76432,
+    "fauna": 6756186,
+    "flora": 1028867,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 6718
+   }
+  }
+ },
+ "IQ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Iraq",
+    "continente": "Asia",
+    "x": 43.3,
+    "y": 33.1,
+    "caixa": [
+     38.8,
+     29.1,
+     48.5,
+     37.4
+    ],
+    "area": 439401,
+    "fauna": 92796,
+    "flora": 88664,
+    "biomas": {
+     "4": 6.8,
+     "8": 8.8,
+     "9": 6.3,
+     "12": 0.3,
+     "13": 77.9
+    },
+    "inat": 8206
+   }
+  }
+ },
+ "IR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Iran",
+    "continente": "Asia",
+    "x": 54.9,
+    "y": 32.2,
+    "caixa": [
+     44,
+     25.1,
+     63.3,
+     39.8
+    ],
+    "area": 1638803,
+    "fauna": 749893,
+    "flora": 289995,
+    "biomas": {
+     "4": 25.7,
+     "5": 4.4,
+     "8": 4.1,
+     "9": 0.5,
+     "10": 9.4,
+     "13": 56
+    },
+    "inat": 6818
+   }
+  }
+ },
+ "ID": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Indonesia",
+    "continente": "Asia",
+    "x": 101.9,
+    "y": -1,
+    "caixa": [
+     108.9,
+     -4.2,
+     119,
+     4.4
+    ],
+    "area": 2043961,
+    "fauna": 3842118,
+    "flora": 1305923,
+    "biomas": {
+     "1": 90.8,
+     "2": 4,
+     "3": 0.2,
+     "7": 0.4,
+     "10": 0.7,
+     "14": 3.8
+    },
+    "inat": 6966
+   }
+  }
+ },
+ "IN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "India",
+    "continente": "Asia",
+    "x": 79.4,
+    "y": 22.7,
+    "caixa": [
+     68.2,
+     8.1,
+     97.3,
+     35.5
+    ],
+    "area": 3177642,
+    "fauna": 54315236,
+    "flora": 2474118,
+    "biomas": {
+     "1": 35.3,
+     "2": 30.1,
+     "3": 1.4,
+     "4": 3.1,
+     "5": 1.3,
+     "7": 0.4,
+     "9": 0.9,
+     "10": 3.2,
+     "11": 0.2,
+     "13": 24.1,
+     "14": 0.2
+    },
+    "inat": 6681
+   }
+  }
+ },
+ "IS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Iceland",
+    "continente": "Europe",
+    "x": -18.7,
+    "y": 64.8,
+    "caixa": [
+     -24.5,
+     63.4,
+     -13.6,
+     66.5
+    ],
+    "area": 109851,
+    "fauna": 1870077,
+    "flora": 554136,
+    "biomas": {
+     "6": 100
+    },
+    "inat": 7278
+   }
+  }
+ },
+ "HU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Hungary",
+    "continente": "Europe",
+    "x": 19.4,
+    "y": 47.1,
+    "caixa": [
+     16.1,
+     45.8,
+     22.9,
+     48.6
+    ],
+    "area": 94707,
+    "fauna": 2288216,
+    "flora": 420883,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 7399
+   }
+  }
+ },
+ "HN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Honduras",
+    "continente": "North America",
+    "x": -86.9,
+    "y": 14.8,
+    "caixa": [
+     -89.4,
+     13,
+     -83.2,
+     16
+    ],
+    "area": 118260,
+    "fauna": 2659777,
+    "flora": 175954,
+    "biomas": {
+     "1": 24.2,
+     "2": 10.8,
+     "3": 52.4,
+     "7": 8.7,
+     "14": 3.9
+    },
+    "inat": 6929
+   }
+  }
+ },
+ "HT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Haiti",
+    "continente": "North America",
+    "x": -72.2,
+    "y": 19.3,
+    "caixa": [
+     -74.5,
+     18,
+     -71.6,
+     19.9
+    ],
+    "area": 30080,
+    "fauna": 195853,
+    "flora": 75296,
+    "biomas": {
+     "1": 63.8,
+     "2": 20.6,
+     "3": 14.3,
+     "14": 1.3
+    },
+    "inat": 7526
+   }
+  }
+ },
+ "GW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Guinea-Bissau",
+    "continente": "Africa",
+    "x": -14.5,
+    "y": 12.2,
+    "caixa": [
+     -16.7,
+     10.9,
+     -13.7,
+     12.7
+    ],
+    "area": 36805,
+    "fauna": 89137,
+    "flora": 17473,
+    "biomas": {
+     "7": 67.9,
+     "14": 32.1
+    },
+    "inat": 8513
+   }
+  }
+ },
+ "GN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Guinea",
+    "continente": "Africa",
+    "x": -10,
+    "y": 10.6,
+    "caixa": [
+     -15.1,
+     7.2,
+     -7.7,
+     12.7
+    ],
+    "area": 255140,
+    "fauna": 304473,
+    "flora": 157268,
+    "biomas": {
+     "1": 23.5,
+     "7": 74.7,
+     "14": 1.8
+    },
+    "inat": 8512
+   }
+  }
+ },
+ "GT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Guatemala",
+    "continente": "North America",
+    "x": -90.5,
+    "y": 15,
+    "caixa": [
+     -92.2,
+     13.7,
+     -88.2,
+     17.8
+    ],
+    "area": 110956,
+    "fauna": 3959280,
+    "flora": 315400,
+    "biomas": {
+     "1": 62.4,
+     "2": 5.2,
+     "3": 26.2,
+     "13": 3.1,
+     "14": 3.1
+    },
+    "inat": 6940
+   }
+  }
+ },
+ "GD": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Grenada",
+    "continente": "North America",
+    "x": -61.7,
+    "y": 12.1,
+    "caixa": [
+     -61.8,
+     12,
+     -61.6,
+     12.2
+    ],
+    "area": 653,
+    "fauna": 146367,
+    "flora": 11570,
+    "biomas": {
+     "2": 100
+    },
+    "inat": 9992
+   }
+  }
+ },
+ "GR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Greece",
+    "continente": "Europe",
+    "x": 21.7,
+    "y": 39.5,
+    "caixa": [
+     20,
+     36.4,
+     26.6,
+     41.7
+    ],
+    "area": 155742,
+    "fauna": 3597313,
+    "flora": 977236,
+    "biomas": {
+     "4": 8.6,
+     "12": 91.4
+    },
+    "inat": 7094
+   }
+  }
+ },
+ "GH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Ghana",
+    "continente": "Africa",
+    "x": -1,
+    "y": 7.7,
+    "caixa": [
+     -3.2,
+     4.8,
+     1.2,
+     11.2
+    ],
+    "area": 239690,
+    "fauna": 1350298,
+    "flora": 218974,
+    "biomas": {
+     "1": 31.8,
+     "7": 67.6,
+     "14": 0.6
+    },
+    "inat": 7228
+   }
+  }
+ },
+ "DE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Germany",
+    "continente": "Europe",
+    "x": 9.7,
+    "y": 51,
+    "caixa": [
+     5.9,
+     47.3,
+     15,
+     54.9
+    ],
+    "area": 357387,
+    "fauna": 46050255,
+    "flora": 36668017,
+    "biomas": {
+     "4": 99.7,
+     "5": 0.3
+    },
+    "inat": 7207
+   }
+  }
+ },
+ "GE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Georgia",
+    "continente": "Asia",
+    "x": 43.7,
+    "y": 41.9,
+    "caixa": [
+     40,
+     41.1,
+     46.7,
+     43.6
+    ],
+    "area": 71586,
+    "fauna": 1143384,
+    "flora": 177942,
+    "biomas": {
+     "4": 83.6,
+     "8": 8.5,
+     "13": 7.9
+    },
+    "inat": 8857
+   }
+  }
+ },
+ "GM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Gambia",
+    "continente": "Africa",
+    "x": -15,
+    "y": 13.6,
+    "caixa": [
+     -16.8,
+     13.1,
+     -13.8,
+     13.8
+    ],
+    "area": 14398,
+    "fauna": 857509,
+    "flora": 12168,
+    "biomas": {
+     "7": 86.4,
+     "14": 13.6
+    },
+    "inat": 7063
+   }
+  }
+ },
+ "GA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Gabon",
+    "continente": "Africa",
+    "x": 11.8,
+    "y": -0.4,
+    "caixa": [
+     8.7,
+     -3.9,
+     14.5,
+     2.3
+    ],
+    "area": 257318,
+    "fauna": 300930,
+    "flora": 659058,
+    "biomas": {
+     "1": 79.1,
+     "7": 18.2,
+     "14": 2.8
+    },
+    "inat": 7112
+   }
+  }
+ },
+ "PM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saint Pierre and Miquelon",
+    "continente": "North America",
+    "x": -56.3,
+    "y": 47,
+    "caixa": [
+     -56.4,
+     46.8,
+     -56.3,
+     47.1
+    ],
+    "area": 652,
+    "fauna": 88461,
+    "flora": 6442,
+    "biomas": {
+     "6": 100
+    },
+    "inat": 10311
+   }
+  }
+ },
+ "WF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Wallis and Futuna",
+    "continente": "Oceania",
+    "x": -178.1,
+    "y": -14.3,
+    "caixa": [
+     -178.2,
+     -14.3,
+     -178,
+     -14.2
+    ],
+    "area": 649,
+    "fauna": 45312,
+    "flora": 9884,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7334
+   }
+  }
+ },
+ "MF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saint Martin",
+    "continente": "North America",
+    "x": -63,
+    "y": 18.1,
+    "caixa": [
+     -63.1,
+     18.1,
+     -63,
+     18.1
+    ],
+    "area": 90,
+    "fauna": 76012,
+    "flora": 8059,
+    "biomas": {
+     "13": 100
+    },
+    "inat": 51360
+   }
+  }
+ },
+ "BL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Saint Barthélemy",
+    "continente": "North America",
+    "x": -62.8,
+    "y": 17.9,
+    "caixa": [
+     -62.9,
+     17.9,
+     -62.8,
+     17.9
+    ],
+    "area": 181,
+    "fauna": 28114,
+    "flora": 11893,
+    "biomas": {
+     "14": 100
+    },
+    "inat": 51356
+   }
+  }
+ },
+ "PF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "French Polynesia",
+    "continente": "Oceania",
+    "x": -149.5,
+    "y": -17.6,
+    "caixa": [
+     -149.6,
+     -17.9,
+     -149.2,
+     -17.5
+    ],
+    "area": 8458,
+    "fauna": 524059,
+    "flora": 151086,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 6748
+   }
+  }
+ },
+ "NC": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "New Caledonia",
+    "continente": "Oceania",
+    "x": 165.1,
+    "y": -21.1,
+    "caixa": [
+     164,
+     -22.4,
+     167,
+     -20.1
+    ],
+    "area": 23762,
+    "fauna": 780253,
+    "flora": 459656,
+    "biomas": {
+     "1": 86,
+     "2": 14
+    },
+    "inat": 7083
+   }
+  }
+ },
+ "TF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "French Southern Territories",
+    "continente": "Oceans",
+    "x": 69.1,
+    "y": -49.3,
+    "caixa": [
+     68.8,
+     -49.7,
+     70.6,
+     -48.7
+    ],
+    "area": 9424,
+    "fauna": 283310,
+    "flora": 17582,
+    "biomas": {
+     "11": 100
+    },
+    "inat": 9319
+   }
+  }
+ },
+ "AX": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Åland Islands",
+    "continente": "Europe",
+    "x": 19.9,
+    "y": 60.2,
+    "caixa": [
+     19.7,
+     60.1,
+     20.3,
+     60.4
+    ],
+    "area": 1566,
+    "fauna": 1426387,
+    "flora": 364928,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 10282
+   }
+  }
+ },
+ "FI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Finland",
+    "continente": "Europe",
+    "x": 27.3,
+    "y": 63.3,
+    "caixa": [
+     20.6,
+     59.8,
+     31.5,
+     70.1
+    ],
+    "area": 340275,
+    "fauna": 41251857,
+    "flora": 10851915,
+    "biomas": {
+     "4": 1.3,
+     "6": 97.2,
+     "11": 1.5
+    },
+    "inat": 7020
+   }
+  }
+ },
+ "FJ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Fiji",
+    "continente": "Oceania",
+    "x": 178,
+    "y": -17.8,
+    "caixa": [
+     177.3,
+     -18.3,
+     178.7,
+     -17.3
+    ],
+    "area": 27970,
+    "fauna": 367912,
+    "flora": 137397,
+    "biomas": {
+     "1": 71.2,
+     "2": 28.8
+    },
+    "inat": 7332
+   }
+  }
+ },
+ "ET": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Ethiopia",
+    "continente": "Africa",
+    "x": 39.1,
+    "y": 8,
+    "caixa": [
+     33,
+     3.5,
+     48,
+     14.9
+    ],
+    "area": 1140055,
+    "fauna": 801708,
+    "flora": 410958,
+    "biomas": {
+     "1": 6.7,
+     "7": 59.2,
+     "9": 1.1,
+     "10": 20.5,
+     "13": 12.5
+    },
+    "inat": 6846
+   }
+  }
+ },
+ "EE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Estonia",
+    "continente": "Europe",
+    "x": 25.9,
+    "y": 58.7,
+    "caixa": [
+     23.4,
+     57.5,
+     28.2,
+     59.6
+    ],
+    "area": 50251,
+    "fauna": 6121112,
+    "flora": 1803038,
+    "biomas": {
+     "4": 99.9
+    },
+    "inat": 8265
+   }
+  }
+ },
+ "ER": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Eritrea",
+    "continente": "Africa",
+    "x": 38.3,
+    "y": 15.8,
+    "caixa": [
+     36.4,
+     12.4,
+     43.1,
+     18
+    ],
+    "area": 133140,
+    "fauna": 21114,
+    "flora": 17973,
+    "biomas": {
+     "7": 44.5,
+     "10": 16.4,
+     "13": 39.1
+    },
+    "inat": 8208
+   }
+  }
+ },
+ "GQ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Equatorial Guinea",
+    "continente": "Africa",
+    "x": 9,
+    "y": 2.3,
+    "caixa": [
+     9.4,
+     1,
+     11.3,
+     2.3
+    ],
+    "area": 27874,
+    "fauna": 67231,
+    "flora": 78413,
+    "biomas": {
+     "1": 94.7,
+     "14": 5.3
+    },
+    "inat": 9240
+   }
+  }
+ },
+ "SV": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "El Salvador",
+    "continente": "North America",
+    "x": -88.9,
+    "y": 13.7,
+    "caixa": [
+     -90.1,
+     13.2,
+     -87.7,
+     14.4
+    ],
+    "area": 23378,
+    "fauna": 1116698,
+    "flora": 173588,
+    "biomas": {
+     "1": 2.4,
+     "2": 26.2,
+     "3": 64.1,
+     "14": 7.3
+    },
+    "inat": 7563
+   }
+  }
+ },
+ "EG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Egypt",
+    "continente": "Africa",
+    "x": 29.4,
+    "y": 26.2,
+    "caixa": [
+     24.7,
+     22,
+     36.9,
+     31.7
+    ],
+    "area": 1018839,
+    "fauna": 697809,
+    "flora": 109275,
+    "biomas": {
+     "9": 7.2,
+     "12": 0.3,
+     "13": 92.5
+    },
+    "inat": 7055
+   }
+  }
+ },
+ "EC": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Ecuador",
+    "continente": "South America",
+    "x": -78.2,
+    "y": -1.3,
+    "caixa": [
+     -81,
+     -5,
+     -75.2,
+     1.5
+    ],
+    "area": 267266,
+    "fauna": 10767700,
+    "flora": 1758027,
+    "biomas": {
+     "1": 75.9,
+     "2": 9.4,
+     "9": 0.8,
+     "10": 7.4,
+     "13": 3.8,
+     "14": 2.7
+    },
+    "inat": 7512
+   }
+  }
+ },
+ "DO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Dominican Republic",
+    "continente": "North America",
+    "x": -70.7,
+    "y": 19.1,
+    "caixa": [
+     -72,
+     17.6,
+     -68.3,
+     19.9
+    ],
+    "area": 54037,
+    "fauna": 824537,
+    "flora": 198907,
+    "biomas": {
+     "1": 59.2,
+     "2": 17.4,
+     "3": 20.9,
+     "9": 0.2,
+     "14": 2.4
+    },
+    "inat": 6931
+   }
+  }
+ },
+ "DM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Dominica",
+    "continente": "North America",
+    "x": -61.3,
+    "y": 15.5,
+    "caixa": [
+     -61.5,
+     15.2,
+     -61.3,
+     15.6
+    ],
+    "area": 1196,
+    "fauna": 77094,
+    "flora": 41259,
+    "biomas": {
+     "1": 90.9,
+     "13": 9.1
+    },
+    "inat": 9184
+   }
+  }
+ },
+ "DJ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Djibouti",
+    "continente": "Africa",
+    "x": 42.5,
+    "y": 12,
+    "caixa": [
+     41.8,
+     10.9,
+     43.4,
+     12.7
+    ],
+    "area": 24405,
+    "fauna": 32636,
+    "flora": 4602,
+    "biomas": {
+     "7": 0.4,
+     "13": 96.2,
+     "14": 3.4
+    },
+    "inat": 8511
+   }
+  }
+ },
+ "GL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Greenland",
+    "continente": "North America",
+    "x": -39.3,
+    "y": 74.3,
+    "caixa": [
+     -72.8,
+     59.8,
+     -11.4,
+     83.6
+    ],
+    "area": 2198789,
+    "fauna": 551505,
+    "flora": 299210,
+    "biomas": {
+     "11": 100
+    },
+    "inat": 7704
+   }
+  }
+ },
+ "FO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Faroe Islands",
+    "continente": "Europe",
+    "x": -7.1,
+    "y": 62.2,
+    "caixa": [
+     -7.2,
+     62,
+     -6.6,
+     62.3
+    ],
+    "area": 2373,
+    "fauna": 293699,
+    "flora": 42807,
+    "biomas": {
+     "8": 100
+    },
+    "inat": 10290
+   }
+  }
+ },
+ "DK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Denmark",
+    "continente": "Europe",
+    "x": 9,
+    "y": 56,
+    "caixa": [
+     8.1,
+     54.8,
+     10.9,
+     57.7
+    ],
+    "area": 50863,
+    "fauna": 50310297,
+    "flora": 14244789,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 8051
+   }
+  }
+ },
+ "CZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Czechia",
+    "continente": "Europe",
+    "x": 15.4,
+    "y": 49.9,
+    "caixa": [
+     12.1,
+     48.6,
+     18.8,
+     51
+    ],
+    "area": 82040,
+    "fauna": 4580947,
+    "flora": 3776478,
+    "biomas": {
+     "4": 98.9,
+     "5": 1.1
+    },
+    "inat": 8264
+   }
+  }
+ },
+ "CY": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Cyprus",
+    "continente": "Asia",
+    "x": 33.1,
+    "y": 34.9,
+    "caixa": [
+     32.3,
+     34.6,
+     34.1,
+     35.2
+    ],
+    "area": 7674,
+    "fauna": 707048,
+    "flora": 111073,
+    "biomas": {
+     "12": 100
+    },
+    "inat": 10289
+   }
+  }
+ },
+ "CU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Cuba",
+    "continente": "North America",
+    "x": -78,
+    "y": 21.3,
+    "caixa": [
+     -84.9,
+     19.9,
+     -74.1,
+     23.2
+    ],
+    "area": 123485,
+    "fauna": 1611790,
+    "flora": 332430,
+    "biomas": {
+     "1": 25.6,
+     "2": 45.7,
+     "3": 9.5,
+     "9": 11.5,
+     "13": 3,
+     "14": 4.6
+    },
+    "inat": 6944
+   }
+  }
+ },
+ "HR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Croatia",
+    "continente": "Europe",
+    "x": 16.4,
+    "y": 45.8,
+    "caixa": [
+     13.5,
+     42.9,
+     19.4,
+     46.5
+    ],
+    "area": 61352,
+    "fauna": 1246450,
+    "flora": 342641,
+    "biomas": {
+     "4": 70,
+     "12": 30
+    },
+    "inat": 8196
+   }
+  }
+ },
+ "CI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Côte d’Ivoire",
+    "continente": "Africa",
+    "x": -5.6,
+    "y": 7.5,
+    "caixa": [
+     -8.6,
+     4.4,
+     -2.5,
+     10.7
+    ],
+    "area": 332464,
+    "fauna": 702412,
+    "flora": 241497,
+    "biomas": {
+     "1": 45.6,
+     "7": 54,
+     "14": 0.5
+    },
+    "inat": 8004
+   }
+  }
+ },
+ "CR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Costa Rica",
+    "continente": "North America",
+    "x": -84.1,
+    "y": 10.1,
+    "caixa": [
+     -85.9,
+     8.1,
+     -82.6,
+     11.2
+    ],
+    "area": 57943,
+    "fauna": 32779817,
+    "flora": 1388384,
+    "biomas": {
+     "1": 80.6,
+     "2": 7.8,
+     "14": 11.6
+    },
+    "inat": 6924
+   }
+  }
+ },
+ "CD": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "DR Congo",
+    "continente": "Africa",
+    "x": 23.5,
+    "y": -1.9,
+    "caixa": [
+     12.2,
+     -13.5,
+     31.3,
+     5.3
+    ],
+    "area": 2330429,
+    "fauna": 793457,
+    "flora": 705479,
+    "biomas": {
+     "1": 48.9,
+     "7": 50.9,
+     "9": 0.1
+    },
+    "inat": 7054
+   }
+  }
+ },
+ "CG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Republic of the Congo",
+    "continente": "Africa",
+    "x": 15.9,
+    "y": 0.1,
+    "caixa": [
+     11.1,
+     -5,
+     18.6,
+     3.7
+    ],
+    "area": 354016,
+    "fauna": 150688,
+    "flora": 46512,
+    "biomas": {
+     "1": 65.4,
+     "7": 34.6
+    },
+    "inat": 7046
+   }
+  }
+ },
+ "KM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Comoros",
+    "continente": "Africa",
+    "x": 43.3,
+    "y": -11.7,
+    "caixa": [
+     43.2,
+     -11.9,
+     43.5,
+     -11.4
+    ],
+    "area": 3176,
+    "fauna": 34178,
+    "flora": 22672,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 8421
+   }
+  }
+ },
+ "CO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Colombia",
+    "continente": "South America",
+    "x": -73.2,
+    "y": 3.4,
+    "caixa": [
+     -79,
+     -4.2,
+     -66.9,
+     12.4
+    ],
+    "area": 1157737,
+    "fauna": 26694047,
+    "flora": 6175292,
+    "biomas": {
+     "1": 74.2,
+     "2": 5.8,
+     "7": 13.5,
+     "10": 2.7,
+     "13": 2.5,
+     "14": 1.1
+    },
+    "inat": 7196
+   }
+  }
+ },
+ "CN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "China",
+    "continente": "Asia",
+    "x": 106.3,
+    "y": 32.5,
+    "caixa": [
+     73.6,
+     20.3,
+     134.8,
+     53.6
+    ],
+    "area": 9450044,
+    "fauna": 7201639,
+    "flora": 6189989,
+    "biomas": {
+     "1": 16.4,
+     "4": 24.7,
+     "5": 5,
+     "8": 6.8,
+     "9": 1.1,
+     "10": 27,
+     "11": 0.6,
+     "13": 18.3
+    },
+    "inat": 6903
+   }
+  }
+ },
+ "MO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Macao",
+    "continente": "Asia",
+    "x": 113.6,
+    "y": 22.1,
+    "caixa": [
+     113.5,
+     22.2,
+     113.5,
+     22.2
+    ],
+    "area": 176,
+    "fauna": 76632,
+    "flora": 20232,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10301
+   }
+  }
+ },
+ "HK": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Hong Kong",
+    "continente": "Asia",
+    "x": 114.1,
+    "y": 22.4,
+    "caixa": [
+     113.9,
+     22.3,
+     114.3,
+     22.6
+    ],
+    "area": 2296,
+    "fauna": 2266555,
+    "flora": 132405,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7613
+   }
+  }
+ },
+ "CL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Chile",
+    "continente": "South America",
+    "x": -72.3,
+    "y": -38.2,
+    "caixa": [
+     -75.7,
+     -53.9,
+     -67,
+     -17.5
+    ],
+    "area": 769619,
+    "fauna": 17784755,
+    "flora": 840467,
+    "biomas": {
+     "4": 47.9,
+     "8": 3.7,
+     "10": 13.6,
+     "11": 1.6,
+     "12": 19.4,
+     "13": 13.7
+    },
+    "inat": 7182
+   }
+  }
+ },
+ "TD": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Chad",
+    "continente": "Africa",
+    "x": 18.6,
+    "y": 15.1,
+    "caixa": [
+     13.4,
+     7.5,
+     24,
+     23.4
+    ],
+    "area": 1273803,
+    "fauna": 52718,
+    "flora": 48287,
+    "biomas": {
+     "7": 67.4,
+     "13": 32.6
+    },
+    "inat": 7074
+   }
+  }
+ },
+ "CF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Central African Republic",
+    "continente": "Africa",
+    "x": 20.9,
+    "y": 7,
+    "caixa": [
+     14.4,
+     2.3,
+     27.4,
+     11
+    ],
+    "area": 630613,
+    "fauna": 95986,
+    "flora": 53381,
+    "biomas": {
+     "1": 10.4,
+     "7": 89.6
+    },
+    "inat": 8356
+   }
+  }
+ },
+ "CV": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Cape Verde",
+    "continente": "Africa",
+    "x": -23.6,
+    "y": 15.1,
+    "caixa": [
+     -23.8,
+     14.9,
+     -23.4,
+     15.3
+    ],
+    "area": 7344,
+    "fauna": 141455,
+    "flora": 33016,
+    "biomas": {
+     "2": 100
+    },
+    "inat": 9445
+   }
+  }
+ },
+ "CA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Canada",
+    "continente": "North America",
+    "x": -101.9,
+    "y": 60.3,
+    "caixa": [
+     -141,
+     41.7,
+     -55.7,
+     72
+    ],
+    "area": 10115019,
+    "fauna": 197869091,
+    "flora": 9013764,
+    "biomas": {
+     "4": 7.4,
+     "5": 7.8,
+     "6": 49.3,
+     "8": 4.7,
+     "11": 30.7
+    },
+    "inat": 6712
+   }
+  }
+ },
+ "CM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Cameroon",
+    "continente": "Africa",
+    "x": 12.5,
+    "y": 4.6,
+    "caixa": [
+     8.5,
+     1.7,
+     16.2,
+     13.1
+    ],
+    "area": 483845,
+    "fauna": 433217,
+    "flora": 631276,
+    "biomas": {
+     "1": 52.7,
+     "7": 46.8,
+     "14": 0.5
+    },
+    "inat": 7546
+   }
+  }
+ },
+ "KH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Cambodia",
+    "continente": "Asia",
+    "x": 104.5,
+    "y": 12.6,
+    "caixa": [
+     102.3,
+     10.4,
+     107.6,
+     14.7
+    ],
+    "area": 191056,
+    "fauna": 1059157,
+    "flora": 42745,
+    "biomas": {
+     "1": 34.2,
+     "2": 64.1,
+     "14": 1.7
+    },
+    "inat": 7002
+   }
+  }
+ },
+ "MM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Myanmar",
+    "continente": "Asia",
+    "x": 95.8,
+    "y": 21.6,
+    "caixa": [
+     92.2,
+     10,
+     101.1,
+     28.5
+    ],
+    "area": 697106,
+    "fauna": 401497,
+    "flora": 100997,
+    "biomas": {
+     "1": 93,
+     "2": 0.1,
+     "3": 0.4,
+     "4": 2.1,
+     "5": 1,
+     "10": 0.6,
+     "14": 2.8
+    },
+    "inat": 6992
+   }
+  }
+ },
+ "BI": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Burundi",
+    "continente": "Africa",
+    "x": 29.9,
+    "y": -3.3,
+    "caixa": [
+     29,
+     -4.5,
+     30.8,
+     -2.3
+    ],
+    "area": 30987,
+    "fauna": 48590,
+    "flora": 91109,
+    "biomas": {
+     "1": 31.7,
+     "7": 67.7,
+     "9": 0.7
+    },
+    "inat": 7106
+   }
+  }
+ },
+ "BF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Burkina Faso",
+    "continente": "Africa",
+    "x": -1.4,
+    "y": 12.7,
+    "caixa": [
+     -5.5,
+     9.4,
+     2.4,
+     15.1
+    ],
+    "area": 282916,
+    "fauna": 119652,
+    "flora": 161720,
+    "biomas": {
+     "7": 100
+    },
+    "inat": 8510
+   }
+  }
+ },
+ "BG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bulgaria",
+    "continente": "Europe",
+    "x": 25.2,
+    "y": 42.5,
+    "caixa": [
+     22.3,
+     41.2,
+     28.6,
+     44.2
+    ],
+    "area": 118774,
+    "fauna": 2843867,
+    "flora": 199709,
+    "biomas": {
+     "4": 98.7,
+     "8": 1,
+     "12": 0.3
+    },
+    "inat": 8241
+   }
+  }
+ },
+ "BN": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Brunei",
+    "continente": "Asia",
+    "x": 114.6,
+    "y": 4.4,
+    "caixa": [
+     114.1,
+     4,
+     115,
+     5
+    ],
+    "area": 8378,
+    "fauna": 39058,
+    "flora": 56251,
+    "biomas": {
+     "1": 91.7,
+     "14": 8.3
+    },
+    "inat": 7838
+   }
+  }
+ },
+ "BW": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Botswana",
+    "continente": "Africa",
+    "x": 24.2,
+    "y": -22.1,
+    "caixa": [
+     20,
+     -26.9,
+     29.4,
+     -17.8
+    ],
+    "area": 594514,
+    "fauna": 1336272,
+    "flora": 86536,
+    "biomas": {
+     "7": 36.8,
+     "9": 6.4,
+     "13": 56.8
+    },
+    "inat": 7105
+   }
+  }
+ },
+ "BA": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bosnia and Herzegovina",
+    "continente": "Europe",
+    "x": 18.1,
+    "y": 44.1,
+    "caixa": [
+     15.7,
+     42.6,
+     19.6,
+     45.3
+    ],
+    "area": 55416,
+    "fauna": 108566,
+    "flora": 48091,
+    "biomas": {
+     "4": 88.1,
+     "12": 11.9
+    },
+    "inat": 8268
+   }
+  }
+ },
+ "BO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bolivia",
+    "continente": "South America",
+    "x": -64.6,
+    "y": -16.7,
+    "caixa": [
+     -69.6,
+     -22.9,
+     -57.5,
+     -9.7
+    ],
+    "area": 1107930,
+    "fauna": 1633567,
+    "flora": 1144154,
+    "biomas": {
+     "1": 36.3,
+     "2": 18.9,
+     "7": 19.4,
+     "9": 4,
+     "10": 21.4
+    },
+    "inat": 6783
+   }
+  }
+ },
+ "BT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bhutan",
+    "continente": "Asia",
+    "x": 90,
+    "y": 27.5,
+    "caixa": [
+     88.7,
+     26.7,
+     92.1,
+     28.3
+    ],
+    "area": 44258,
+    "fauna": 556395,
+    "flora": 54958,
+    "biomas": {
+     "1": 22.5,
+     "3": 5.2,
+     "4": 12.1,
+     "5": 42.6,
+     "7": 3.3,
+     "10": 11.8,
+     "11": 2.5
+    },
+    "inat": 7707
+   }
+  }
+ },
+ "BJ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Benin",
+    "continente": "Africa",
+    "x": 2.4,
+    "y": 10.3,
+    "caixa": [
+     0.8,
+     6.2,
+     3.8,
+     12.4
+    ],
+    "area": 124441,
+    "fauna": 275894,
+    "flora": 789263,
+    "biomas": {
+     "1": 0.9,
+     "7": 99.1
+    },
+    "inat": 8509
+   }
+  }
+ },
+ "BZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Belize",
+    "continente": "North America",
+    "x": -88.7,
+    "y": 17.2,
+    "caixa": [
+     -89.2,
+     15.9,
+     -88.1,
+     18.5
+    ],
+    "area": 27277,
+    "fauna": 5791501,
+    "flora": 151561,
+    "biomas": {
+     "1": 87.5,
+     "7": 0.3,
+     "14": 12.2
+    },
+    "inat": 6953
+   }
+  }
+ },
+ "BE": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Belgium",
+    "continente": "Europe",
+    "x": 4.8,
+    "y": 50.8,
+    "caixa": [
+     2.5,
+     49.5,
+     6.4,
+     51.5
+    ],
+    "area": 34704,
+    "fauna": 30770702,
+    "flora": 15207922,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 7008
+   }
+  }
+ },
+ "BY": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Belarus",
+    "continente": "Europe",
+    "x": 28.4,
+    "y": 53.8,
+    "caixa": [
+     23.2,
+     51.3,
+     32.7,
+     56.1
+    ],
+    "area": 215098,
+    "fauna": 555054,
+    "flora": 233796,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 7578
+   }
+  }
+ },
+ "BB": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Barbados",
+    "continente": "North America",
+    "x": -59.6,
+    "y": 13.2,
+    "caixa": [
+     -59.6,
+     13.1,
+     -59.4,
+     13.3
+    ],
+    "area": 836,
+    "fauna": 201648,
+    "flora": 11300,
+    "biomas": {
+     "13": 100
+    },
+    "inat": 10285
+   }
+  }
+ },
+ "BD": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bangladesh",
+    "continente": "Asia",
+    "x": 89.7,
+    "y": 24.2,
+    "caixa": [
+     88,
+     20.8,
+     92.6,
+     26.6
+    ],
+    "area": 151469,
+    "fauna": 861046,
+    "flora": 52385,
+    "biomas": {
+     "1": 86.9,
+     "7": 0.2,
+     "14": 13
+    },
+    "inat": 7154
+   }
+  }
+ },
+ "BH": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bahrain",
+    "continente": "Asia",
+    "x": 50.6,
+    "y": 26.1,
+    "caixa": [
+     50.5,
+     25.8,
+     50.6,
+     26.2
+    ],
+    "area": 858,
+    "fauna": 36620,
+    "flora": 2374,
+    "biomas": {},
+    "inat": 10284
+   }
+  }
+ },
+ "BS": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Bahamas",
+    "continente": "North America",
+    "x": -77.1,
+    "y": 26.4,
+    "caixa": [
+     -78.4,
+     24.3,
+     -77.7,
+     25.2
+    ],
+    "area": 23511,
+    "fauna": 921516,
+    "flora": 73136,
+    "biomas": {
+     "3": 71.1,
+     "14": 28.9
+    },
+    "inat": 7313
+   }
+  }
+ },
+ "AZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Azerbaijan",
+    "continente": "Asia",
+    "x": 47.2,
+    "y": 40.4,
+    "caixa": [
+     45,
+     38.4,
+     50.4,
+     41.9
+    ],
+    "area": 90463,
+    "fauna": 193466,
+    "flora": 88868,
+    "biomas": {
+     "4": 37,
+     "8": 5.7,
+     "13": 57.4
+    },
+    "inat": 8434
+   }
+  }
+ },
+ "AT": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Austria",
+    "continente": "Europe",
+    "x": 14.1,
+    "y": 47.5,
+    "caixa": [
+     9.5,
+     46.4,
+     17.1,
+     49
+    ],
+    "area": 90958,
+    "fauna": 9267346,
+    "flora": 9471367,
+    "biomas": {
+     "4": 45.8,
+     "5": 54.2
+    },
+    "inat": 8057
+   }
+  }
+ },
+ "AU": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Australia",
+    "continente": "Oceania",
+    "x": 134,
+    "y": -24.1,
+    "caixa": [
+     113.2,
+     -39.1,
+     153.6,
+     -10.7
+    ],
+    "area": 7790804,
+    "fauna": 139506887,
+    "flora": 29678979,
+    "biomas": {
+     "1": 0.6,
+     "4": 7.5,
+     "7": 28.6,
+     "8": 7.9,
+     "12": 9.9,
+     "13": 45.6
+    },
+    "inat": 6744
+   }
+  }
+ },
+ "HM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Heard and McDonald Islands",
+    "continente": "Oceans",
+    "x": 73.5,
+    "y": -53.1,
+    "caixa": [
+     73.3,
+     -53.2,
+     73.8,
+     -53
+    ],
+    "area": 917,
+    "fauna": 176533,
+    "flora": 2229,
+    "biomas": {
+     "11": 100
+    },
+    "inat": 10293
+   }
+  }
+ },
+ "NF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Norfolk Island",
+    "continente": "Oceania",
+    "x": 168,
+    "y": -29,
+    "caixa": [
+     167.9,
+     -29.1,
+     168,
+     -29
+    ],
+    "area": 250,
+    "fauna": 96446,
+    "flora": 13144,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 7333
+   }
+  }
+ },
+ "AM": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Armenia",
+    "continente": "Asia",
+    "x": 44.8,
+    "y": 40.5,
+    "caixa": [
+     43.4,
+     38.9,
+     46.6,
+     41.3
+    ],
+    "area": 33162,
+    "fauna": 393685,
+    "flora": 142981,
+    "biomas": {
+     "4": 44.6,
+     "8": 55.4
+    },
+    "inat": 8433
+   }
+  }
+ },
+ "AR": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Argentina",
+    "continente": "South America",
+    "x": -64.2,
+    "y": -33.5,
+    "caixa": [
+     -73.6,
+     -52.4,
+     -53.7,
+     -21.8
+    ],
+    "area": 2827546,
+    "fauna": 14562401,
+    "flora": 1373262,
+    "biomas": {
+     "1": 3.2,
+     "4": 3.1,
+     "7": 22.8,
+     "8": 56.3,
+     "9": 2.6,
+     "10": 12
+    },
+    "inat": 7190
+   }
+  }
+ },
+ "AG": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Antigua and Barbuda",
+    "continente": "North America",
+    "x": -61.8,
+    "y": 17.4,
+    "caixa": [
+     -61.9,
+     17,
+     -61.7,
+     17.2
+    ],
+    "area": 1185,
+    "fauna": 113529,
+    "flora": 9229,
+    "biomas": {
+     "1": 18.2,
+     "2": 45.5,
+     "13": 36.3
+    },
+    "inat": 10283
+   }
+  }
+ },
+ "AO": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Angola",
+    "continente": "Africa",
+    "x": 18,
+    "y": -12.2,
+    "caixa": [
+     11.7,
+     -18,
+     24,
+     -5.9
+    ],
+    "area": 1276011,
+    "fauna": 271054,
+    "flora": 174737,
+    "biomas": {
+     "1": 0.2,
+     "2": 0.8,
+     "7": 88,
+     "9": 5,
+     "10": 0.8,
+     "13": 5.1,
+     "14": 0.1
+    },
+    "inat": 7100
+   }
+  }
+ },
+ "AD": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Andorra",
+    "continente": "Europe",
+    "x": 1.5,
+    "y": 42.5,
+    "caixa": [
+     1.4,
+     42.4,
+     1.7,
+     42.6
+    ],
+    "area": 774,
+    "fauna": 95126,
+    "flora": 91257,
+    "biomas": {
+     "4": 100
+    },
+    "inat": 8226
+   }
+  }
+ },
+ "DZ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Algeria",
+    "continente": "Africa",
+    "x": 2.8,
+    "y": 27.4,
+    "caixa": [
+     -8.7,
+     19,
+     12,
+     37.1
+    ],
+    "area": 2343178,
+    "fauna": 359376,
+    "flora": 220396,
+    "biomas": {
+     "5": 0.2,
+     "7": 1.4,
+     "9": 0.6,
+     "12": 12.8,
+     "13": 85
+    },
+    "inat": 7300
+   }
+  }
+ },
+ "AL": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Albania",
+    "continente": "Europe",
+    "x": 20.1,
+    "y": 40.7,
+    "caixa": [
+     19.3,
+     39.7,
+     21,
+     42.6
+    ],
+    "area": 31788,
+    "fauna": 162824,
+    "flora": 58087,
+    "biomas": {
+     "4": 8.1,
+     "12": 91.9
+    },
+    "inat": 8505
+   }
+  }
+ },
+ "AF": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Afghanistan",
+    "continente": "Asia",
+    "x": 66.5,
+    "y": 34.2,
+    "caixa": [
+     60.5,
+     29.4,
+     74.9,
+     38.5
+    ],
+    "area": 659933,
+    "fauna": 52097,
+    "flora": 541004,
+    "biomas": {
+     "5": 2.4,
+     "8": 0.6,
+     "10": 19.4,
+     "13": 77.6
+    },
+    "inat": 7341
+   }
+  }
+ },
+ "AQ": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Antarctica",
+    "continente": "Antarctica",
+    "x": 35.9,
+    "y": -79.8,
+    "caixa": [
+     -180,
+     -90,
+     180,
+     -63.2
+    ],
+    "area": 12361887,
+    "fauna": 3021807,
+    "flora": 70334,
+    "biomas": {
+     "11": 100
+    },
+    "inat": null
+   }
+  }
+ },
+ "SX": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Sint Maarten",
+    "continente": "North America",
+    "x": -63.1,
+    "y": 18,
+    "caixa": [
+     -63.1,
+     18,
+     -63,
+     18.1
+    ],
+    "area": 272,
+    "fauna": 47374,
+    "flora": 5248,
+    "biomas": {
+     "13": 100
+    },
+    "inat": 10411
+   }
+  }
+ },
+ "TV": {
+  "ficha": {
+   "fonte": "GBIF",
+   "lidoEm": "2026-12-24T12:00:00.000Z",
+   "dado": {
+    "nome": "Tuvalu",
+    "continente": "Oceania",
+    "x": 179.2,
+    "y": -8.5,
+    "caixa": [
+     179.2,
+     -8.5,
+     179.2,
+     -8.5
+    ],
+    "area": 283,
+    "fauna": 11906,
+    "flora": 1043,
+    "biomas": {
+     "1": 100
+    },
+    "inat": 10315
+   }
+  }
+ }
+}

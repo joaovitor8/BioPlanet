@@ -1,0 +1,492 @@
+[
+ {
+  "id": 1,
+  "slug": "tropical-rainforest",
+  "nome": "Tropical rainforest",
+  "texto": "Hot and rainy all year round.",
+  "area": 20228280,
+  "porcento": 13.6,
+  "ecorregioes": 230,
+  "paises": [
+   [
+    "BR",
+    25.2
+   ],
+   [
+    "ID",
+    8.9
+   ],
+   [
+    "CN",
+    7.6
+   ],
+   [
+    "CD",
+    5.6
+   ],
+   [
+    "IN",
+    5.5
+   ],
+   [
+    "PE",
+    4.4
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "tropical-dry-forest",
+  "nome": "Tropical dry forest",
+  "texto": "Drops its leaves when the rain stops.",
+  "area": 3809241,
+  "porcento": 2.6,
+  "ecorregioes": 56,
+  "paises": [
+   [
+    "BR",
+    28
+   ],
+   [
+    "IN",
+    25
+   ],
+   [
+    "MX",
+    9.8
+   ],
+   [
+    "BO",
+    5.5
+   ],
+   [
+    "TH",
+    5.3
+   ],
+   [
+    "MG",
+    3.7
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "tropical-conifer-forest",
+  "nome": "Tropical conifer forest",
+  "texto": "Pine trees on warm mountains.",
+  "area": 809295,
+  "porcento": 0.5,
+  "ecorregioes": 15,
+  "paises": [
+   [
+    "MX",
+    65
+   ],
+   [
+    "HN",
+    7.5
+   ],
+   [
+    "IN",
+    5.3
+   ],
+   [
+    "NP",
+    3.9
+   ],
+   [
+    "GT",
+    3.6
+   ],
+   [
+    "BS",
+    1.9
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "temperate-forest",
+  "nome": "Temperate forest",
+  "texto": "Four clearly marked seasons.",
+  "area": 12965029,
+  "porcento": 8.7,
+  "ecorregioes": 83,
+  "paises": [
+   [
+    "CN",
+    18
+   ],
+   [
+    "US",
+    14.6
+   ],
+   [
+    "RU",
+    13.3
+   ],
+   [
+    "CA",
+    5.7
+   ],
+   [
+    "AU",
+    4.5
+   ],
+   [
+    "FR",
+    3.7
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "temperate-conifer-forest",
+  "nome": "Temperate conifer forest",
+  "texto": "Enormous trees and mild winters.",
+  "area": 3910469,
+  "porcento": 2.6,
+  "ecorregioes": 47,
+  "paises": [
+   [
+    "US",
+    32.5
+   ],
+   [
+    "CA",
+    20
+   ],
+   [
+    "RU",
+    12.2
+   ],
+   [
+    "CN",
+    12.1
+   ],
+   [
+    "MN",
+    3.5
+   ],
+   [
+    "TR",
+    3.1
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "taiga",
+  "nome": "Taiga",
+  "texto": "The forest of the cold, nearly all of it in Russia and Canada.",
+  "area": 15782246,
+  "porcento": 10.6,
+  "ecorregioes": 26,
+  "paises": [
+   [
+    "RU",
+    60
+   ],
+   [
+    "CA",
+    31.1
+   ],
+   [
+    "US",
+    3.2
+   ],
+   [
+    "FI",
+    2.1
+   ],
+   [
+    "SE",
+    1.6
+   ],
+   [
+    "IS",
+    0.7
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "slug": "tropical-savanna",
+  "nome": "Tropical savanna",
+  "texto": "Grass, scattered trees and fire.",
+  "area": 21542016,
+  "porcento": 14.5,
+  "ecorregioes": 58,
+  "paises": [
+   [
+    "AU",
+    10.3
+   ],
+   [
+    "BR",
+    10.3
+   ],
+   [
+    "SD",
+    6.1
+   ],
+   [
+    "CD",
+    5.5
+   ],
+   [
+    "AO",
+    5.2
+   ],
+   [
+    "TD",
+    4
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "slug": "temperate-grassland",
+  "nome": "Temperate grassland",
+  "texto": "Prairie, steppe and pampas.",
+  "area": 10717056,
+  "porcento": 7.2,
+  "ecorregioes": 48,
+  "paises": [
+   [
+    "US",
+    28.8
+   ],
+   [
+    "AR",
+    14.8
+   ],
+   [
+    "RU",
+    13.9
+   ],
+   [
+    "KZ",
+    10.4
+   ],
+   [
+    "CN",
+    6
+   ],
+   [
+    "MN",
+    6
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "slug": "flooded-grassland",
+  "nome": "Flooded grassland",
+  "texto": "Under water for half of the year.",
+  "area": 1197985,
+  "porcento": 0.8,
+  "ecorregioes": 25,
+  "paises": [
+   [
+    "SS",
+    15.2
+   ],
+   [
+    "BR",
+    12.1
+   ],
+   [
+    "ZM",
+    9.7
+   ],
+   [
+    "CN",
+    9
+   ],
+   [
+    "EG",
+    6.1
+   ],
+   [
+    "AR",
+    6
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "slug": "mountain-grassland",
+  "nome": "Mountain grassland",
+  "texto": "Above the line where trees can grow.",
+  "area": 4935551,
+  "porcento": 3.3,
+  "ecorregioes": 46,
+  "paises": [
+   [
+    "CN",
+    51.6
+   ],
+   [
+    "AR",
+    6.8
+   ],
+   [
+    "BO",
+    4.8
+   ],
+   [
+    "ET",
+    4.7
+   ],
+   [
+    "ZA",
+    4.6
+   ],
+   [
+    "IR",
+    3.1
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "tundra",
+  "nome": "Tundra",
+  "texto": "Frozen soil and short summers.",
+  "area": 22835858,
+  "porcento": 15.4,
+  "ecorregioes": 52,
+  "paises": [
+   [
+    "AQ",
+    53.2
+   ],
+   [
+    "RU",
+    15.3
+   ],
+   [
+    "CA",
+    13.4
+   ],
+   [
+    "GL",
+    9.5
+   ],
+   [
+    "US",
+    4.2
+   ],
+   [
+    "NO",
+    1.3
+   ]
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "mediterranean-woodland",
+  "nome": "Mediterranean woodland",
+  "texto": "Dry summers and rainy winters.",
+  "area": 3366159,
+  "porcento": 2.3,
+  "ecorregioes": 40,
+  "paises": [
+   [
+    "AU",
+    22.8
+   ],
+   [
+    "ES",
+    12.8
+   ],
+   [
+    "MA",
+    9.6
+   ],
+   [
+    "DZ",
+    8.9
+   ],
+   [
+    "TR",
+    8.3
+   ],
+   [
+    "IT",
+    5.7
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "slug": "desert-and-dry-scrub",
+  "nome": "Desert and dry scrub",
+  "texto": "Little rain and many inventive ways to live.",
+  "area": 25904213,
+  "porcento": 17.4,
+  "ecorregioes": 102,
+  "paises": [
+   [
+    "AU",
+    13.7
+   ],
+   [
+    "DZ",
+    7.7
+   ],
+   [
+    "SA",
+    7.1
+   ],
+   [
+    "CN",
+    6.7
+   ],
+   [
+    "LY",
+    6
+   ],
+   [
+    "KZ",
+    6
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "slug": "mangrove",
+  "nome": "Mangrove",
+  "texto": "Where the forest walks into the sea.",
+  "area": 513327,
+  "porcento": 0.3,
+  "ecorregioes": 19,
+  "paises": [
+   [
+    "ID",
+    14.7
+   ],
+   [
+    "BR",
+    6.4
+   ],
+   [
+    "MX",
+    5.1
+   ],
+   [
+    "BD",
+    3.8
+   ],
+   [
+    "MM",
+    3.7
+   ],
+   [
+    "MY",
+    3.7
+   ]
+  ]
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "mamifero": {
+  "autor": "Steven Traver",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/b36a215a-adb3-445d-b364-1e63dddd6950"
+ },
+ "ave": {
+  "autor": "Ferran Sayol",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/07a8ddc3-6440-4ca8-80e6-ccdaa988a968"
+ },
+ "reptil": {
+  "autor": "Natalie Claunch",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409"
+ },
+ "anfibio": {
+  "autor": "Jose Carlos Arenas-Monroy",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/2c4f717a-f5c2-4a90-9069-5bc5984c5506"
+ },
+ "peixe": {
+  "autor": "Carlos Cano-Barbacil",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f"
+ },
+ "inseto": {
+  "autor": "Andy Wilson",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/36f10669-595c-4d3c-b85d-f1054ea70a11"
+ },
+ "aranha": {
+  "autor": "Shyamal",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/16b94f15-3072-43ec-a6b0-39f200b16399"
+ },
+ "molusco": {
+  "autor": "Felix Vaux and Steven A. Trewick",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/4e939fd4-390f-441a-8c7a-a0e39b72fdee"
+ },
+ "outro": {
+  "autor": "Mario Quevedo",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/19f846e4-62f6-4081-9e52-b933792c5bcd"
+ },
+ "planta": {
+  "autor": "Ferran Sayol",
+  "licenca": "CC0",
+  "link": "https://www.phylopic.org/images/f95829c3-69b7-4781-bb10-b303722527f8"
+ }
+}

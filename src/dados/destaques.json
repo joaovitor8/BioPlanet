@@ -1,0 +1,5392 @@
+[
+ {
+  "id": 43694,
+  "slug": "african-bush-elephant",
+  "chave": "elefante",
+  "nome": "African Bush Elephant",
+  "cientifico": "Loxodonta africana",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "The largest land animal. The oldest female leads the herd.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/elefante-0.webp",
+    "mini": "/fotos/elefante-p.webp",
+    "autor": "Fábio Olmos",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/228569750",
+    "pos": [
+     40,
+     45
+    ],
+    "razao": 1.499
+   },
+   {
+    "url": "/fotos/elefante-1.webp",
+    "mini": "/fotos/elefante-1.webp",
+    "autor": "Wynand Uys",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/14133261",
+    "razao": 1.778
+   },
+   {
+    "url": "/fotos/elefante-2.webp",
+    "mini": "/fotos/elefante-2.webp",
+    "autor": "Jean-Paul Boerekamps",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/68149963",
+    "razao": 1.333
+   }
+  ],
+  "risco": "EN",
+  "gbif": 2435350,
+  "registros": 32871,
+  "meses": [
+   1948,
+   2067,
+   1772,
+   1389,
+   1943,
+   2180,
+   3048,
+   3728,
+   3334,
+   2379,
+   2637,
+   1716
+  ],
+  "paises": [
+   [
+    "ZA",
+    9974
+   ],
+   [
+    "BW",
+    5129
+   ],
+   [
+    "KE",
+    4636
+   ],
+   [
+    "TZ",
+    3107
+   ],
+   [
+    "NA",
+    2027
+   ],
+   [
+    "ZM",
+    1774
+   ],
+   [
+    "BJ",
+    1743
+   ],
+   [
+    "UG",
+    1395
+   ],
+   [
+    "ZW",
+    874
+   ],
+   [
+    "MW",
+    267
+   ],
+   [
+    "MZ",
+    135
+   ],
+   [
+    "RW",
+    120
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Proboscidea"
+   ],
+   [
+    "Family",
+    "Elephantidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "African Bush Elephant",
+   "wikipedia": "https://en.wikipedia.org/wiki/African_bush_elephant",
+   "col": "3W9KV",
+   "eol": "289808",
+   "commons": "Loxodonta africana"
+  },
+  "nativaDe": [
+   "ZA",
+   "BW",
+   "KE",
+   "TZ",
+   "NA",
+   "ZM",
+   "ZW",
+   "UG",
+   "MZ",
+   "AO",
+   "GH",
+   "BF",
+   "BJ",
+   "GA",
+   "CG",
+   "CM",
+   "CD",
+   "RW",
+   "MW",
+   "ET",
+   "ML",
+   "CI"
+  ],
+  "biomas": {
+   "1": 7,
+   "7": 72,
+   "9": 5,
+   "10": 2,
+   "12": 3,
+   "13": 11
+  },
+  "convivio": {
+   "come": [
+    [
+     "Vachellia tortilis",
+     "umbrella thorn"
+    ],
+    [
+     "Ficus thonningii",
+     "strangler fig"
+    ],
+    [
+     "Mangifera indica",
+     "mango"
+    ]
+   ],
+   "comido": [
+    [
+     "Crocuta crocuta",
+     "spotted hyena"
+    ],
+    [
+     "Gyps africanus",
+     "white-backed vulture"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 41967,
+  "slug": "tiger",
+  "chave": "tigre",
+  "nome": "Tiger",
+  "cientifico": "Panthera tigris",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Its stripes work like fingerprints: no two tigers are the same.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/tigre-0.webp",
+    "mini": "/fotos/tigre-p.webp",
+    "autor": "Morten Ross",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/130812220",
+    "pos": [
+     65,
+     40
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/tigre-1.webp",
+    "mini": "/fotos/tigre-1.webp",
+    "autor": "Morten Ross",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/68706928",
+    "razao": 1.546
+   },
+   {
+    "url": "/fotos/tigre-2.webp",
+    "mini": "/fotos/tigre-2.webp",
+    "autor": "timboucher",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/152599212",
+    "razao": 1.333
+   }
+  ],
+  "risco": "EN",
+  "gbif": 5219416,
+  "registros": 8455,
+  "meses": [
+   489,
+   791,
+   644,
+   807,
+   508,
+   419,
+   128,
+   107,
+   148,
+   282,
+   334,
+   561
+  ],
+  "paises": [
+   [
+    "IN",
+    5103
+   ],
+   [
+    "ID",
+    380
+   ],
+   [
+    "NP",
+    318
+   ],
+   [
+    "RU",
+    244
+   ],
+   [
+    "CN",
+    133
+   ],
+   [
+    "MY",
+    53
+   ],
+   [
+    "TH",
+    48
+   ],
+   [
+    "BD",
+    17
+   ],
+   [
+    "MM",
+    17
+   ],
+   [
+    "BT",
+    4
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Carnivora"
+   ],
+   [
+    "Family",
+    "Felidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Tiger",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tiger",
+   "col": "4CGXS",
+   "eol": "328674",
+   "commons": "Panthera tigris"
+  },
+  "nativaDe": [
+   "IN",
+   "ID",
+   "NP",
+   "BD",
+   "BT",
+   "RU",
+   "TH",
+   "MY",
+   "CN",
+   "MM"
+  ],
+  "biomas": {
+   "1": 49,
+   "2": 20,
+   "3": 3,
+   "4": 16,
+   "6": 3,
+   "7": 3,
+   "9": 2,
+   "13": 2,
+   "14": 2
+  },
+  "convivio": {
+   "come": [
+    [
+     "Sus scrofa",
+     "wild boar"
+    ],
+    [
+     "Rusa unicolor",
+     "sambar deer"
+    ],
+    [
+     "Axis axis",
+     "chital"
+    ],
+    [
+     "Bos javanicus",
+     "banteng"
+    ],
+    [
+     "Axis porcinus",
+     "hog deer"
+    ],
+    [
+     "Capreolus pygargus",
+     "Siberian roe deer"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 59567,
+  "slug": "giant-sequoia",
+  "chave": "sequoia",
+  "nome": "Giant Sequoia",
+  "cientifico": "Sequoiadendron giganteum",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "The largest tree in the world by volume of wood.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/sequoia-0.webp",
+    "mini": "/fotos/sequoia-p.webp",
+    "autor": "Dean Hester",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/259121220",
+    "pos": [
+     50,
+     40
+    ],
+    "razao": 0.75
+   },
+   {
+    "url": "/fotos/sequoia-1.webp",
+    "mini": "/fotos/sequoia-1.webp",
+    "autor": "Hank Raizen",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/407125763",
+    "razao": 0.753
+   },
+   {
+    "url": "/fotos/sequoia-2.webp",
+    "mini": "/fotos/sequoia-2.webp",
+    "autor": "Jeff Lahr",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/64273031",
+    "razao": 0.682
+   }
+  ],
+  "risco": "EN",
+  "gbif": 2684120,
+  "registros": 21433,
+  "meses": [
+   585,
+   624,
+   873,
+   1072,
+   1736,
+   1956,
+   2057,
+   2183,
+   1517,
+   1528,
+   814,
+   597
+  ],
+  "paises": [
+   [
+    "US",
+    7264
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Pinopsida"
+   ],
+   [
+    "Order",
+    "Pinales"
+   ],
+   [
+    "Family",
+    "Cupressaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Giant Sequoia",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum",
+   "col": "4WSQK",
+   "eol": "323361",
+   "commons": "Sequoiadendron giganteum"
+  },
+  "nativaDe": [
+   "US"
+  ],
+  "biomas": {
+   "4": 7,
+   "5": 56,
+   "8": 6,
+   "12": 26,
+   "13": 5
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 42983,
+  "slug": "koala",
+  "chave": "coala",
+  "nome": "Koala",
+  "cientifico": "Phascolarctos cinereus",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Spends most of the day asleep while it digests eucalyptus leaves.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/coala-0.webp",
+    "mini": "/fotos/coala-p.webp",
+    "autor": "Philipp Hoenle",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/190585782",
+    "pos": [
+     50,
+     40
+    ],
+    "razao": 1.04
+   },
+   {
+    "url": "/fotos/coala-1.webp",
+    "mini": "/fotos/coala-1.webp",
+    "autor": "Coen",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/418394339",
+    "razao": 0.827
+   },
+   {
+    "url": "/fotos/coala-2.webp",
+    "mini": "/fotos/coala-2.webp",
+    "autor": "Ged Tranter",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/205816189",
+    "razao": 1.499
+   }
+  ],
+  "risco": "VU",
+  "gbif": 2440012,
+  "registros": 465764,
+  "meses": [
+   22492,
+   15424,
+   16804,
+   19186,
+   21484,
+   19882,
+   23285,
+   26596,
+   43469,
+   98989,
+   90573,
+   40738
+  ],
+  "paises": [
+   [
+    "AU",
+    464326
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Diprotodontia"
+   ],
+   [
+    "Family",
+    "Phascolarctidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Koala",
+   "wikipedia": "https://en.wikipedia.org/wiki/Koala",
+   "col": "4FVNB",
+   "eol": "128425",
+   "commons": "Phascolarctos cinereus"
+  },
+  "nativaDe": [
+   "AU"
+  ],
+  "biomas": {
+   "1": 2,
+   "4": 40,
+   "7": 35,
+   "8": 15,
+   "12": 5,
+   "13": 2
+  },
+  "convivio": {
+   "come": [
+    [
+     "Eucalyptus odorata",
+     "peppermint box"
+    ],
+    [
+     "Eucalyptus microcorys",
+     "tallowwood"
+    ],
+    [
+     "Eucalyptus saligna",
+     "Sydney blue gum"
+    ],
+    [
+     "Eucalyptus racemosa",
+     "scribbly gum"
+    ]
+   ],
+   "comido": [
+    [
+     "Ninox strenua",
+     "powerful owl"
+    ],
+    [
+     "Morelia spilota",
+     "carpet python"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 41970,
+  "slug": "jaguar",
+  "chave": "onca",
+  "nome": "Jaguar",
+  "cientifico": "Panthera onca",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "The largest cat in the Americas. It swims well and often hunts near water.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/onca-0.webp",
+    "mini": "/fotos/onca-p.webp",
+    "autor": "Nicolas Olejnik",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/292428315",
+    "pos": [
+     72,
+     40
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/onca-1.webp",
+    "mini": "/fotos/onca-1.webp",
+    "autor": "Thomas Galewski",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/144990093",
+    "razao": 1
+   },
+   {
+    "url": "/fotos/onca-2.webp",
+    "mini": "/fotos/onca-2.webp",
+    "autor": "Santiago Mailhos",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/321752247",
+    "razao": 1.277
+   }
+  ],
+  "risco": "NT",
+  "gbif": 5219426,
+  "registros": 146855,
+  "meses": [
+   12733,
+   10465,
+   12089,
+   11291,
+   11382,
+   10379,
+   11719,
+   12154,
+   10328,
+   11874,
+   13929,
+   16114
+  ],
+  "paises": [
+   [
+    "BR",
+    97460
+   ],
+   [
+    "PY",
+    21808
+   ],
+   [
+    "AR",
+    8972
+   ],
+   [
+    "MX",
+    6617
+   ],
+   [
+    "CR",
+    6284
+   ],
+   [
+    "CO",
+    1198
+   ],
+   [
+    "EC",
+    763
+   ],
+   [
+    "SR",
+    703
+   ],
+   [
+    "PE",
+    270
+   ],
+   [
+    "BO",
+    189
+   ],
+   [
+    "GT",
+    127
+   ],
+   [
+    "BZ",
+    119
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Carnivora"
+   ],
+   [
+    "Family",
+    "Felidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Jaguar",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jaguar",
+   "col": "4CGXQ",
+   "eol": "328606",
+   "commons": "Panthera onca"
+  },
+  "nativaDe": [
+   "BR",
+   "PY",
+   "AR",
+   "MX",
+   "BO",
+   "PE",
+   "CO",
+   "EC",
+   "VE",
+   "GY",
+   "SR",
+   "GF",
+   "PA",
+   "CR",
+   "NI",
+   "HN",
+   "GT",
+   "BZ"
+  ],
+  "biomas": {
+   "1": 57,
+   "2": 10,
+   "3": 5,
+   "7": 18,
+   "9": 5,
+   "13": 2,
+   "14": 2
+  },
+  "convivio": {
+   "come": [
+    [
+     "Pecari tajacu",
+     "collared peccary"
+    ],
+    [
+     "Tayassu pecari",
+     "white-lipped peccary"
+    ],
+    [
+     "Bos taurus",
+     "cattle"
+    ],
+    [
+     "Tamandua mexicana",
+     "northern tamandua"
+    ],
+    [
+     "Dasypus novemcinctus",
+     "nine-banded armadillo"
+    ],
+    [
+     "Hydrochoerus hydrochaeris",
+     "capybara"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 4504,
+  "slug": "atlantic-puffin",
+  "chave": "puffin",
+  "nome": "Atlantic Puffin",
+  "cientifico": "Fratercula arctica",
+  "planta": false,
+  "grupo": "ave",
+  "resumo": {
+   "texto": "Its bill is bright in the breeding season and turns dull in winter.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498923702/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/498923702/medium.jpg",
+    "autor": "Diego González Dopico",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/277865524",
+    "razao": 1.5,
+    "pos": [
+     27,
+     35
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395084782/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/395084782/medium.jpg",
+    "autor": "Irene",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/223000255",
+    "razao": 0.911
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437792/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/437792/medium.jpg",
+    "autor": "Brian Gratwicke",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/351218",
+    "razao": 1.5
+   }
+  ],
+  "risco": "VU",
+  "gbif": 2481353,
+  "registros": 296186,
+  "meses": [
+   3868,
+   7184,
+   6140,
+   15306,
+   29975,
+   78969,
+   78958,
+   45259,
+   10551,
+   8339,
+   5345,
+   2655
+  ],
+  "paises": [
+   [
+    "GB",
+    145866
+   ],
+   [
+    "US",
+    29585
+   ],
+   [
+    "NO",
+    25468
+   ],
+   [
+    "CA",
+    21964
+   ],
+   [
+    "IS",
+    20337
+   ],
+   [
+    "FO",
+    17636
+   ],
+   [
+    "SE",
+    6333
+   ],
+   [
+    "IE",
+    5808
+   ],
+   [
+    "IM",
+    3551
+   ],
+   [
+    "ES",
+    3038
+   ],
+   [
+    "FR",
+    2792
+   ],
+   [
+    "NL",
+    1596
+   ]
+  ],
+  "totalPaises": 35,
+  "paisesRevisados": false,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Aves"
+   ],
+   [
+    "Order",
+    "Charadriiformes"
+   ],
+   [
+    "Family",
+    "Alcidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Atlantic Puffin",
+   "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+   "col": "6JMR3",
+   "eol": "45509370",
+   "commons": "Fratercula arctica"
+  },
+  "nativaDe": [
+   "GB",
+   "NO",
+   "IS",
+   "FO",
+   "IE",
+   "FR",
+   "CA",
+   "US",
+   "GL",
+   "RU"
+  ],
+  "biomas": {
+   "4": 35,
+   "5": 5,
+   "6": 25,
+   "8": 2,
+   "11": 25,
+   "12": 7
+  },
+  "convivio": {
+   "come": [
+    [
+     "Melanogrammus aeglefinus",
+     "haddock"
+    ],
+    [
+     "Mallotus villosus",
+     "capelin"
+    ],
+    [
+     "Clupea harengus",
+     "Atlantic herring"
+    ],
+    [
+     "Pollachius virens",
+     "pollock"
+    ],
+    [
+     "Ammodytes americanus",
+     "American sand lance"
+    ],
+    [
+     "Trisopterus esmarkii",
+     "Norway pout"
+    ]
+   ],
+   "comido": [
+    [
+     "Ursus maritimus",
+     "polar bear"
+    ],
+    [
+     "Falco rusticolus",
+     "gyrfalcon"
+    ],
+    [
+     "Larus marinus",
+     "great black-backed gull"
+    ],
+    [
+     "Somniosus microcephalus",
+     "Greenland shark"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 82814,
+  "slug": "sacred-lotus",
+  "chave": "lotus",
+  "nome": "Sacred Lotus",
+  "cientifico": "Nelumbo nucifera",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "Water rolls off its leaves and carries the dirt away.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/lotus-0.webp",
+    "mini": "/fotos/lotus-p.webp",
+    "autor": "Chandan Hebbale",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/71675517",
+    "pos": [
+     50,
+     50
+    ],
+    "razao": 0.75
+   },
+   {
+    "url": "/fotos/lotus-1.webp",
+    "mini": "/fotos/lotus-1.webp",
+    "autor": "Oleg Kosterin",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/39273317",
+    "razao": 1.544
+   },
+   {
+    "url": "/fotos/lotus-2.webp",
+    "mini": "/fotos/lotus-2.webp",
+    "autor": "Tom Ferguson",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/169096062",
+    "razao": 0.75
+   }
+  ],
+  "risco": "NE",
+  "gbif": 2882449,
+  "registros": 10050,
+  "meses": [
+   265,
+   260,
+   312,
+   464,
+   524,
+   1156,
+   1660,
+   1705,
+   998,
+   627,
+   373,
+   259
+  ],
+  "paises": [
+   [
+    "CN",
+    1231
+   ],
+   [
+    "JP",
+    942
+   ],
+   [
+    "AU",
+    849
+   ],
+   [
+    "IN",
+    729
+   ],
+   [
+    "TH",
+    618
+   ],
+   [
+    "VN",
+    483
+   ],
+   [
+    "KR",
+    472
+   ],
+   [
+    "ID",
+    222
+   ],
+   [
+    "LK",
+    159
+   ],
+   [
+    "KH",
+    113
+   ],
+   [
+    "MM",
+    24
+   ],
+   [
+    "NP",
+    16
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Proteales"
+   ],
+   [
+    "Family",
+    "Nelumbonaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Sacred Lotus",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+   "col": "465R5",
+   "eol": "596454",
+   "commons": "Nelumbo nucifera"
+  },
+  "nativaDe": [
+   "CN",
+   "IN",
+   "JP",
+   "TH",
+   "VN",
+   "ID",
+   "AU",
+   "KR",
+   "KH",
+   "LA",
+   "MM",
+   "NP",
+   "LK",
+   "BD"
+  ],
+  "biomas": {
+   "1": 35,
+   "2": 17,
+   "4": 31,
+   "7": 8,
+   "13": 4,
+   "14": 1
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 41566,
+  "slug": "humpback-whale",
+  "chave": "jubarte",
+  "nome": "Humpback Whale",
+  "cientifico": "Megaptera novaeangliae",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Feeds in cold waters and travels to warm ones to give birth.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/jubarte-0.webp",
+    "mini": "/fotos/jubarte-p.webp",
+    "autor": "Juan Cruzado Cortés",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/195861153",
+    "pos": [
+     55,
+     40
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/jubarte-1.webp",
+    "mini": "/fotos/jubarte-1.webp",
+    "autor": "Ken-ichi Ueda",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/2306249",
+    "razao": 1.501
+   },
+   {
+    "url": "/fotos/jubarte-2.webp",
+    "mini": "/fotos/jubarte-2.webp",
+    "autor": "Pete Lypkie",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/238879113",
+    "razao": 1.501
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5220086,
+  "registros": 548381,
+  "meses": [
+   44631,
+   52868,
+   43416,
+   20204,
+   23007,
+   38836,
+   69341,
+   81113,
+   61639,
+   42057,
+   28757,
+   31490
+  ],
+  "paises": [
+   [
+    "US",
+    215601
+   ],
+   [
+    "AQ",
+    67324
+   ],
+   [
+    "AU",
+    53303
+   ],
+   [
+    "CA",
+    49869
+   ],
+   [
+    "MX",
+    36124
+   ],
+   [
+    "IS",
+    18113
+   ],
+   [
+    "ZA",
+    16160
+   ],
+   [
+    "BR",
+    9063
+   ],
+   [
+    "NZ",
+    5988
+   ],
+   [
+    "PE",
+    3409
+   ],
+   [
+    "EC",
+    2936
+   ],
+   [
+    "CO",
+    2547
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Cetacea"
+   ],
+   [
+    "Family",
+    "Balaenopteridae"
+   ]
+  ],
+  "marinha": true,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Humpback Whale",
+   "wikipedia": "https://en.wikipedia.org/wiki/Humpback_whale",
+   "col": "3YWY2",
+   "eol": "46559444",
+   "commons": "Megaptera novaeangliae"
+  },
+  "nativaDe": [
+   "US",
+   "AQ",
+   "AU",
+   "CA",
+   "BR",
+   "ZA",
+   "EC",
+   "CO",
+   "NO",
+   "IS",
+   "MX",
+   "MG",
+   "NZ",
+   "PE"
+  ],
+  "biomas": {
+   "1": 10,
+   "2": 3,
+   "4": 21,
+   "5": 15,
+   "6": 9,
+   "7": 3,
+   "8": 3,
+   "11": 21,
+   "12": 7,
+   "13": 6,
+   "14": 2
+  },
+  "convivio": {
+   "come": [
+    [
+     "Engraulis mordax",
+     "Californian anchovy"
+    ],
+    [
+     "Euphausia superba",
+     "Antarctic krill"
+    ],
+    [
+     "Calanus glacialis",
+     "copepods"
+    ],
+    [
+     "Gadus morhua",
+     "Atlantic cod"
+    ],
+    [
+     "Calanus finmarchicus",
+     "copepods"
+    ]
+   ],
+   "comido": [
+    [
+     "Orcinus orca",
+     "orca"
+    ],
+    [
+     "Carcharodon carcharias",
+     "great white shark"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 188952,
+  "slug": "grandidiers-baobab",
+  "chave": "baoba",
+  "nome": "Grandidier’s Baobab",
+  "cientifico": "Adansonia grandidieri",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "The largest of Madagascar’s baobabs. It stores water in its trunk.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/baoba-0.webp",
+    "mini": "/fotos/baoba-p.webp",
+    "autor": "Ioannis Magouras",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/226999567",
+    "pos": [
+     45,
+     45
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/baoba-1.webp",
+    "mini": "/fotos/baoba-1.webp",
+    "autor": "Guilherme Siniciato Terra Garbino",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/303045760",
+    "razao": 0.75
+   },
+   {
+    "url": "/fotos/baoba-2.webp",
+    "mini": "/fotos/baoba-2.webp",
+    "autor": "Valentin Moser",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/413853346",
+    "razao": 1.333
+   }
+  ],
+  "risco": "EN",
+  "gbif": 5663154,
+  "registros": 408,
+  "meses": [
+   35,
+   4,
+   4,
+   6,
+   26,
+   36,
+   47,
+   16,
+   18,
+   66,
+   66,
+   31
+  ],
+  "paises": [
+   [
+    "MG",
+    394
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Malvales"
+   ],
+   [
+    "Family",
+    "Malvaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Grandidier’s Baobab",
+   "wikipedia": "https://en.wikipedia.org/wiki/Adansonia_grandidieri",
+   "col": "9X66",
+   "eol": "5406372",
+   "commons": "Adansonia grandidieri"
+  },
+  "nativaDe": [
+   "MG"
+  ],
+  "biomas": {
+   "1": 16,
+   "2": 6,
+   "13": 77,
+   "14": 1
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 43458,
+  "slug": "japanese-macaque",
+  "chave": "macaque",
+  "nome": "Japanese Macaque",
+  "cientifico": "Macaca fuscata",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Lives farther north than any other wild monkey. Some troops warm up in hot springs in winter.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12751097/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/12751097/medium.jpg",
+    "autor": "Brian Jeffery Beggerly",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/photos/12751097",
+    "razao": 1.5,
+    "pos": [
+     60,
+     45
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21697774/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/21697774/medium.jpg",
+    "autor": "Pedro Henrique Maloso Ramos",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/photos/21697774",
+    "razao": 1.333
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726216850/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/726216850/medium.jpg",
+    "autor": "James Eaton",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/396024758",
+    "razao": 1.333
+   }
+  ],
+  "risco": "LC",
+  "gbif": 2436608,
+  "registros": 11455,
+  "meses": [
+   369,
+   364,
+   517,
+   346,
+   518,
+   750,
+   656,
+   514,
+   476,
+   558,
+   524,
+   431
+  ],
+  "paises": [
+   [
+    "JP",
+    8558
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Primates"
+   ],
+   [
+    "Family",
+    "Cercopithecidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Japanese Macaque",
+   "wikipedia": "https://en.wikipedia.org/wiki/Japanese_macaque",
+   "col": "3WWNF",
+   "eol": "1037940",
+   "commons": "Macaca fuscata"
+  },
+  "nativaDe": [
+   "JP"
+  ],
+  "biomas": {
+   "4": 100
+  },
+  "convivio": {
+   "come": [
+    [
+     "Myrica rubra",
+     "Chinese bayberry"
+    ],
+    [
+     "Psychotria serpens",
+     ""
+    ],
+    [
+     "Myrsine seguinii",
+     ""
+    ],
+    [
+     "Taxillus yadoriki",
+     ""
+    ],
+    [
+     "Ardisia sieboldii",
+     ""
+    ],
+    [
+     "Syzygium buxifolium",
+     ""
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 179027,
+  "slug": "amazon-water-lily",
+  "chave": "vitoria",
+  "nome": "Amazon Water Lily",
+  "cientifico": "Victoria amazonica",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "The flower opens white one night and opens again, pink, the next.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/vitoria-0.webp",
+    "mini": "/fotos/vitoria-p.webp",
+    "autor": "Rosângela Souza",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/60707379",
+    "pos": [
+     45,
+     60
+    ],
+    "razao": 1.778
+   },
+   {
+    "url": "/fotos/vitoria-1.webp",
+    "mini": "/fotos/vitoria-1.webp",
+    "autor": "Bonnie Semmling",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/132357141",
+    "razao": 1.501
+   },
+   {
+    "url": "/fotos/vitoria-2.webp",
+    "mini": "/fotos/vitoria-2.webp",
+    "autor": "Martin Klippel",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/315843827",
+    "razao": 0.8
+   }
+  ],
+  "risco": "NE",
+  "gbif": 5553148,
+  "registros": 1020,
+  "meses": [
+   92,
+   63,
+   77,
+   56,
+   66,
+   64,
+   109,
+   71,
+   67,
+   60,
+   53,
+   90
+  ],
+  "paises": [
+   [
+    "BR",
+    448
+   ],
+   [
+    "PE",
+    207
+   ],
+   [
+    "CO",
+    93
+   ],
+   [
+    "GY",
+    87
+   ],
+   [
+    "BO",
+    16
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Nymphaeales"
+   ],
+   [
+    "Family",
+    "Nymphaeaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Amazon Water Lily",
+   "wikipedia": "https://en.wikipedia.org/wiki/Victoria_amazonica",
+   "col": "7FSHC",
+   "eol": "2865660",
+   "commons": "Victoria amazonica"
+  },
+  "nativaDe": [
+   "BR",
+   "PE",
+   "CO",
+   "GY",
+   "BO"
+  ],
+  "biomas": {
+   "1": 87,
+   "2": 3,
+   "7": 3,
+   "9": 6
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 41979,
+  "slug": "eurasian-lynx",
+  "chave": "lynx",
+  "nome": "Eurasian Lynx",
+  "cientifico": "Lynx lynx",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "The largest of the four lynx species. Its wide, furry paws work like snowshoes.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186702089/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/186702089/medium.jpeg",
+    "autor": "Christoph Moning",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/photos/186702089",
+    "razao": 1.6,
+    "pos": [
+     55,
+     25
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246545275/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/246545275/medium.jpeg",
+    "autor": "Julia Moning",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/photos/246545275",
+    "razao": 1.499
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182958656/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/182958656/medium.jpg",
+    "autor": "Nils",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/108641498",
+    "razao": 0.706
+   }
+  ],
+  "risco": "LC",
+  "gbif": 2435240,
+  "registros": 120557,
+  "meses": [
+   13904,
+   17563,
+   15977,
+   6783,
+   4419,
+   5808,
+   6863,
+   6772,
+   7809,
+   6757,
+   6497,
+   9347
+  ],
+  "paises": [
+   [
+    "CH",
+    39615
+   ],
+   [
+    "NO",
+    35240
+   ],
+   [
+    "FR",
+    9110
+   ],
+   [
+    "SE",
+    4213
+   ],
+   [
+    "FI",
+    2785
+   ],
+   [
+    "EE",
+    2151
+   ],
+   [
+    "UA",
+    828
+   ],
+   [
+    "RU",
+    626
+   ],
+   [
+    "DE",
+    397
+   ],
+   [
+    "AT",
+    338
+   ],
+   [
+    "PL",
+    309
+   ],
+   [
+    "LI",
+    137
+   ]
+  ],
+  "totalPaises": 53,
+  "paisesRevisados": false,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Carnivora"
+   ],
+   [
+    "Family",
+    "Felidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Eurasian Lynx",
+   "wikipedia": "https://en.wikipedia.org/wiki/Eurasian_lynx",
+   "col": "6QR9T",
+   "eol": "328603",
+   "commons": "Lynx lynx"
+  },
+  "nativaDe": [
+   "CH",
+   "NO",
+   "SE",
+   "FI",
+   "EE",
+   "LV",
+   "LT",
+   "PL",
+   "SK",
+   "RO",
+   "RU",
+   "UA",
+   "BY",
+   "FR",
+   "DE",
+   "MN",
+   "CN",
+   "TR"
+  ],
+  "biomas": {
+   "4": 32,
+   "5": 8,
+   "6": 37,
+   "8": 3,
+   "10": 1,
+   "11": 17,
+   "12": 2
+  },
+  "convivio": {
+   "come": [
+    [
+     "Vulpes vulpes",
+     "red fox"
+    ],
+    [
+     "Capreolus pygargus",
+     "Siberian roe deer"
+    ],
+    [
+     "Lepus europaeus",
+     "European hare"
+    ],
+    [
+     "Cervus elaphus",
+     "red deer"
+    ],
+    [
+     "Sus scrofa",
+     "wild boar"
+    ],
+    [
+     "Sciurus vulgaris",
+     "red squirrel"
+    ]
+   ],
+   "comido": [
+    [
+     "Canis lupus",
+     "grey wolf"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 132848,
+  "slug": "king-protea",
+  "chave": "protea",
+  "nome": "King Protea",
+  "cientifico": "Protea cynaroides",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "The national flower of South Africa. It sprouts again after a fire.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/protea-0.webp",
+    "mini": "/fotos/protea-p.webp",
+    "autor": "anneleen_kool",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/346198316",
+    "pos": [
+     48,
+     50
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/protea-1.webp",
+    "mini": "/fotos/protea-1.webp",
+    "autor": "Ren Hoekstra",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/125807302",
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/protea-2.webp",
+    "mini": "/fotos/protea-2.webp",
+    "autor": "lallen",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/417087122",
+    "razao": 1.333
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5637947,
+  "registros": 8355,
+  "meses": [
+   503,
+   511,
+   713,
+   1480,
+   799,
+   387,
+   444,
+   536,
+   652,
+   940,
+   758,
+   476
+  ],
+  "paises": [
+   [
+    "ZA",
+    8248
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Proteales"
+   ],
+   [
+    "Family",
+    "Proteaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "King Protea",
+   "wikipedia": "https://en.wikipedia.org/wiki/Protea_cynaroides",
+   "col": "4N2PR",
+   "eol": "5512832",
+   "commons": "Protea cynaroides"
+  },
+  "nativaDe": [
+   "ZA"
+  ],
+  "biomas": {
+   "1": 6,
+   "7": 3,
+   "12": 75,
+   "13": 15
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 3820,
+  "slug": "emperor-penguin",
+  "chave": "pinguim",
+  "nome": "Emperor Penguin",
+  "cientifico": "Aptenodytes forsteri",
+  "planta": false,
+  "grupo": "ave",
+  "resumo": {
+   "texto": "The male keeps the egg on his feet through the Antarctic winter.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/pinguim-0.webp",
+    "mini": "/fotos/pinguim-p.webp",
+    "autor": "John Barkla",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/2606935",
+    "pos": [
+     50,
+     50
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/pinguim-1.webp",
+    "mini": "/fotos/pinguim-1.webp",
+    "autor": "steve b",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/199385241",
+    "razao": 1.501
+   },
+   {
+    "url": "/fotos/pinguim-2.webp",
+    "mini": "/fotos/pinguim-2.webp",
+    "autor": "Peter Shanks",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/247554295",
+    "razao": 1.333
+   }
+  ],
+  "risco": "NT",
+  "gbif": 2481661,
+  "registros": 132338,
+  "meses": [
+   24168,
+   16117,
+   12415,
+   11024,
+   8828,
+   11764,
+   10340,
+   7705,
+   4192,
+   1885,
+   5937,
+   16635
+  ],
+  "paises": [
+   [
+    "AQ",
+    108706
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Aves"
+   ],
+   [
+    "Order",
+    "Sphenisciformes"
+   ],
+   [
+    "Family",
+    "Spheniscidae"
+   ]
+  ],
+  "marinha": true,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Emperor Penguin",
+   "wikipedia": "https://en.wikipedia.org/wiki/Emperor_penguin",
+   "col": "FYD9",
+   "eol": "45512074",
+   "commons": "Aptenodytes forsteri"
+  },
+  "nativaDe": [
+   "AQ"
+  ],
+  "biomas": {
+   "4": 1,
+   "8": 1,
+   "11": 97
+  },
+  "convivio": {
+   "come": [
+    [
+     "Euphausia superba",
+     "Antarctic krill"
+    ]
+   ],
+   "comido": [
+    [
+     "Stercorarius maccormicki",
+     "south polar skua"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 18938,
+  "slug": "hyacinth-macaw",
+  "chave": "araraazul",
+  "nome": "Hyacinth Macaw",
+  "cientifico": "Anodorhynchus hyacinthinus",
+  "planta": false,
+  "grupo": "ave",
+  "resumo": {
+   "texto": "The largest macaw. Its beak cracks palm nuts that few other animals can open.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/araraazul-0.webp",
+    "mini": "/fotos/araraazul-p.webp",
+    "autor": "Chris Kirby-Lambert",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/333892796",
+    "pos": [
+     45,
+     35
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/araraazul-1.webp",
+    "mini": "/fotos/araraazul-1.webp",
+    "autor": "Paulo Mascaretti",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/137320276",
+    "razao": 0.8
+   },
+   {
+    "url": "/fotos/araraazul-2.webp",
+    "mini": "/fotos/araraazul-2.webp",
+    "autor": "Pedro Henrique Maloso Ramos",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/146080045",
+    "razao": 1.316
+   }
+  ],
+  "risco": "VU",
+  "gbif": 2479359,
+  "registros": 15002,
+  "meses": [
+   348,
+   281,
+   491,
+   439,
+   822,
+   1449,
+   2380,
+   2831,
+   2479,
+   2183,
+   734,
+   338
+  ],
+  "paises": [
+   [
+    "BR",
+    14639
+   ],
+   [
+    "PY",
+    50
+   ],
+   [
+    "BO",
+    47
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Aves"
+   ],
+   [
+    "Order",
+    "Psittaciformes"
+   ],
+   [
+    "Family",
+    "Psittacidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Hyacinth Macaw",
+   "wikipedia": "https://en.wikipedia.org/wiki/Hyacinth_macaw",
+   "col": "66TX6",
+   "eol": "45510821",
+   "commons": "Anodorhynchus hyacinthinus"
+  },
+  "nativaDe": [
+   "BR",
+   "BO",
+   "PY"
+  ],
+  "biomas": {
+   "1": 38,
+   "2": 3,
+   "7": 43,
+   "9": 17
+  },
+  "convivio": {
+   "come": [
+    [
+     "Astrocaryum vulgare",
+     "tucuma palm"
+    ],
+    [
+     "Attalea phalerata",
+     "motacu palm"
+    ],
+    [
+     "Attalea funifera",
+     "piassava palm"
+    ],
+    [
+     "Acrocomia aculeata",
+     "macaw palm"
+    ],
+    [
+     "Attalea speciosa",
+     "babassu palm"
+    ],
+    [
+     "Attalea maripa",
+     "maripa palm"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 74831,
+  "slug": "snow-leopard",
+  "chave": "leopardo",
+  "nome": "Snow Leopard",
+  "cientifico": "Panthera uncia",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "It cannot roar. Its long tail helps with balance and doubles as a blanket.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/leopardo-0.webp",
+    "mini": "/fotos/leopardo-p.webp",
+    "autor": "Luca Napelo",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/53295937",
+    "pos": [
+     48,
+     45
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/leopardo-1.webp",
+    "mini": "/fotos/leopardo-1.webp",
+    "autor": "Biray Pinar",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/264333392",
+    "razao": 1.334
+   },
+   {
+    "url": "/fotos/leopardo-2.webp",
+    "mini": "/fotos/leopardo-2.webp",
+    "autor": "Biray Pinar",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/264339939",
+    "razao": 1.451
+   }
+  ],
+  "risco": "VU",
+  "gbif": 2435238,
+  "registros": 890,
+  "meses": [
+   49,
+   72,
+   85,
+   44,
+   54,
+   42,
+   42,
+   54,
+   37,
+   37,
+   45,
+   28
+  ],
+  "paises": [
+   [
+    "IN",
+    188
+   ],
+   [
+    "CN",
+    100
+   ],
+   [
+    "MN",
+    55
+   ],
+   [
+    "KG",
+    20
+   ],
+   [
+    "NP",
+    17
+   ],
+   [
+    "RU",
+    13
+   ],
+   [
+    "UZ",
+    13
+   ],
+   [
+    "PK",
+    10
+   ],
+   [
+    "KZ",
+    5
+   ],
+   [
+    "TJ",
+    5
+   ],
+   [
+    "AF",
+    3
+   ],
+   [
+    "BT",
+    2
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Carnivora"
+   ],
+   [
+    "Family",
+    "Felidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Snow Leopard",
+   "wikipedia": "https://en.wikipedia.org/wiki/Snow_leopard",
+   "col": "7DHJ4",
+   "eol": "328676",
+   "commons": "Panthera uncia"
+  },
+  "nativaDe": [
+   "IN",
+   "CN",
+   "MN",
+   "NP",
+   "PK",
+   "KG",
+   "KZ",
+   "RU",
+   "BT",
+   "TJ",
+   "AF",
+   "UZ"
+  ],
+  "biomas": {
+   "2": 1,
+   "4": 4,
+   "5": 9,
+   "8": 5,
+   "10": 68,
+   "11": 2,
+   "13": 9
+  },
+  "convivio": {
+   "come": [
+    [
+     "Pseudois nayaur",
+     "bharal"
+    ],
+    [
+     "Ovis aries",
+     "sheep"
+    ],
+    [
+     "Capra sibirica",
+     "Siberian ibex"
+    ],
+    [
+     "Ovis ammon",
+     "argali"
+    ],
+    [
+     "Capra hircus",
+     "goat"
+    ],
+    [
+     "Martes foina",
+     "beech marten"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 48662,
+  "slug": "monarch-butterfly",
+  "chave": "monarca",
+  "nome": "Monarch Butterfly",
+  "cientifico": "Danaus plexippus",
+  "planta": false,
+  "grupo": "inseto",
+  "resumo": {
+   "texto": "A single generation flies thousands of kilometres to Mexico.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/monarca-0.webp",
+    "mini": "/fotos/monarca-p.webp",
+    "autor": "Shirley Zundell",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/28901993",
+    "pos": [
+     60,
+     50
+    ],
+    "razao": 1.435
+   },
+   {
+    "url": "/fotos/monarca-1.webp",
+    "mini": "/fotos/monarca-1.webp",
+    "autor": "Christine Young",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/68558388",
+    "razao": 1.417
+   },
+   {
+    "url": "/fotos/monarca-2.webp",
+    "mini": "/fotos/monarca-2.webp",
+    "autor": "James Kindt",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/399691967",
+    "razao": 1.513
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5133088,
+  "registros": 849418,
+  "meses": [
+   9618,
+   8892,
+   13592,
+   20475,
+   19638,
+   31682,
+   81769,
+   107755,
+   86575,
+   54540,
+   24190,
+   11693
+  ],
+  "paises": [
+   [
+    "US",
+    694515
+   ],
+   [
+    "CA",
+    90722
+   ],
+   [
+    "MX",
+    20209
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Arthropoda"
+   ],
+   [
+    "Class",
+    "Insecta"
+   ],
+   [
+    "Order",
+    "Lepidoptera"
+   ],
+   [
+    "Family",
+    "Nymphalidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Monarch Butterfly",
+   "wikipedia": "https://en.wikipedia.org/wiki/Monarch_butterfly",
+   "col": "6CB8P",
+   "eol": "2682739",
+   "commons": "Danaus plexippus"
+  },
+  "nativaDe": [
+   "US",
+   "CA",
+   "MX"
+  ],
+  "biomas": {
+   "1": 2,
+   "2": 2,
+   "3": 3,
+   "4": 33,
+   "5": 10,
+   "6": 2,
+   "7": 1,
+   "8": 33,
+   "12": 2,
+   "13": 12
+  },
+  "convivio": {
+   "come": [
+    [
+     "Asclepias syriaca",
+     "common milkweed"
+    ],
+    [
+     "Asclepias curassavica",
+     "bloodflower"
+    ],
+    [
+     "Cirsium vulgare",
+     "spear thistle"
+    ],
+    [
+     "Symphyotrichum novae-angliae",
+     "New England aster"
+    ]
+   ],
+   "comido": [
+    [
+     "Anax junius",
+     "common green darner"
+    ],
+    [
+     "Tenodera sinensis",
+     "Chinese mantis"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 124825,
+  "slug": "socotra-dragon-tree",
+  "chave": "dragontree",
+  "nome": "Socotra Dragon Tree",
+  "cientifico": "Dracaena cinnabari",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "Found only on the Socotra islands, in Yemen. Its red sap is known as dragon’s blood.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111803110/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/111803110/medium.jpeg",
+    "autor": "Manuel Schwarz",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/68966536",
+    "razao": 1.5,
+    "pos": [
+     50,
+     35
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181436443/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/181436443/medium.jpg",
+    "autor": "Morten Ross",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/photos/181436443",
+    "razao": 1.503
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255802419/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/255802419/medium.jpg",
+    "autor": "Morten Ross",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/148536008",
+    "razao": 1.5
+   }
+  ],
+  "risco": "VU",
+  "gbif": 5304574,
+  "registros": 328,
+  "meses": [
+   18,
+   99,
+   41,
+   20,
+   5,
+   2,
+   2,
+   0,
+   2,
+   27,
+   18,
+   31
+  ],
+  "paises": [
+   [
+    "YE",
+    295
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Liliopsida"
+   ],
+   [
+    "Order",
+    "Asparagales"
+   ],
+   [
+    "Family",
+    "Asparagaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Socotra Dragon Tree",
+   "wikipedia": "https://en.wikipedia.org/wiki/Dracaena_cinnabari",
+   "col": "6DJGG",
+   "eol": "1087616",
+   "commons": "Dracaena cinnabari"
+  },
+  "nativaDe": [
+   "YE"
+  ],
+  "biomas": {
+   "7": 17,
+   "13": 83
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 42157,
+  "slug": "giraffe",
+  "chave": "girafa",
+  "nome": "Giraffe",
+  "cientifico": "Giraffa camelopardalis",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "The tallest animal in the world has seven neck bones, just like you.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/girafa-0.webp",
+    "mini": "/fotos/girafa-p.webp",
+    "autor": "B Pulman005",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/330772102",
+    "pos": [
+     35,
+     45
+    ],
+    "razao": 1.5
+   }
+  ],
+  "risco": "VU",
+  "gbif": 2441205,
+  "registros": 6871,
+  "meses": [
+   396,
+   236,
+   247,
+   210,
+   121,
+   277,
+   350,
+   356,
+   210,
+   211,
+   1347,
+   237
+  ],
+  "paises": [
+   [
+    "KE",
+    4094
+   ],
+   [
+    "NE",
+    647
+   ],
+   [
+    "UG",
+    629
+   ],
+   [
+    "AO",
+    194
+   ],
+   [
+    "TZ",
+    183
+   ],
+   [
+    "TD",
+    57
+   ],
+   [
+    "ZA",
+    52
+   ],
+   [
+    "ZW",
+    52
+   ],
+   [
+    "CM",
+    33
+   ],
+   [
+    "ET",
+    20
+   ],
+   [
+    "BW",
+    13
+   ],
+   [
+    "NA",
+    12
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Artiodactyla"
+   ],
+   [
+    "Family",
+    "Giraffidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Giraffe",
+   "wikipedia": "https://en.wikipedia.org/wiki/Northern_giraffe",
+   "col": "3G3KN",
+   "eol": "308378",
+   "commons": "Giraffa camelopardalis"
+  },
+  "nativaDe": [
+   "KE",
+   "NE",
+   "UG",
+   "AO",
+   "TZ",
+   "NA",
+   "ZA",
+   "BW",
+   "ZM",
+   "ZW",
+   "ET",
+   "TD",
+   "CM",
+   "MZ"
+  ],
+  "biomas": {
+   "1": 5,
+   "7": 89,
+   "9": 3,
+   "13": 3
+  },
+  "convivio": {
+   "come": [
+    [
+     "Vachellia tortilis",
+     "umbrella thorn"
+    ],
+    [
+     "Vachellia robusta",
+     "splendid thorn"
+    ],
+    [
+     "Senegalia nigrescens",
+     "knob thorn"
+    ],
+    [
+     "Vachellia nilotica",
+     "gum arabic tree"
+    ],
+    [
+     "Vachellia karroo",
+     "sweet thorn"
+    ]
+   ],
+   "comido": [
+    [
+     "Panthera leo",
+     "lion"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 18941,
+  "slug": "kea",
+  "chave": "kea",
+  "nome": "Kea",
+  "cientifico": "Nestor notabilis",
+  "planta": false,
+  "grupo": "ave",
+  "resumo": {
+   "texto": "A mountain parrot, famous for its curiosity and for solving puzzles.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172959642/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/172959642/medium.jpg",
+    "autor": "Carey_Knox_Southern_Scales",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/103356401",
+    "razao": 1.598,
+    "pos": [
+     22,
+     40
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384672622/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/384672622/medium.jpeg",
+    "autor": "Mark Fraser",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/217439596",
+    "razao": 1.5
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53847619/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/53847619/medium.jpg",
+    "autor": "John Barkla",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/34230917",
+    "razao": 1.509
+   }
+  ],
+  "risco": "EN",
+  "gbif": 2479593,
+  "registros": 16961,
+  "meses": [
+   3093,
+   2179,
+   1386,
+   915,
+   455,
+   427,
+   506,
+   639,
+   635,
+   1330,
+   2655,
+   2502
+  ],
+  "paises": [
+   [
+    "NZ",
+    16759
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Aves"
+   ],
+   [
+    "Order",
+    "Psittaciformes"
+   ],
+   [
+    "Family",
+    "Strigopidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Kea",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kea",
+   "col": "4793F",
+   "eol": "45517886",
+   "commons": "Nestor notabilis"
+  },
+  "nativaDe": [
+   "NZ"
+  ],
+  "biomas": {
+   "4": 44,
+   "8": 22,
+   "10": 35
+  },
+  "convivio": {
+   "come": [
+    [
+     "Mycelis muralis",
+     "wall lettuce"
+    ],
+    [
+     "Coprosma propinqua",
+     "mingimingi"
+    ],
+    [
+     "Pentachondra pumila",
+     ""
+    ],
+    [
+     "Podocarpus nivalis",
+     "snow totara"
+    ],
+    [
+     "Phyllocladus trichomanoides",
+     "celery pine"
+    ],
+    [
+     "Coprosma petriei",
+     ""
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 56133,
+  "slug": "english-oak",
+  "chave": "oak",
+  "nome": "English Oak",
+  "cientifico": "Quercus robur",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "It can live for centuries and shelters hundreds of other species.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454986415/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/454986415/medium.jpeg",
+    "autor": "Sylvain Montagner",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/254057460",
+    "razao": 1.5,
+    "pos": [
+     40,
+     40
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216854955/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/216854955/medium.jpeg",
+    "autor": "Nico",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/127718410",
+    "razao": 1.5
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592576646/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/592576646/medium.jpg",
+    "autor": "Patrice Dupont",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/327121814",
+    "razao": 0.75
+   }
+  ],
+  "risco": "LC",
+  "gbif": 2878688,
+  "registros": 1743842,
+  "meses": [
+   77405,
+   36403,
+   55648,
+   97385,
+   162985,
+   193562,
+   198701,
+   182215,
+   156431,
+   103771,
+   55335,
+   33050
+  ],
+  "paises": [
+   [
+    "FR",
+    325070
+   ],
+   [
+    "GB",
+    321146
+   ],
+   [
+    "DE",
+    262908
+   ],
+   [
+    "SE",
+    215420
+   ],
+   [
+    "NL",
+    197104
+   ],
+   [
+    "DK",
+    106546
+   ],
+   [
+    "BE",
+    59484
+   ],
+   [
+    "PL",
+    46579
+   ],
+   [
+    "RU",
+    37845
+   ],
+   [
+    "LU",
+    23541
+   ],
+   [
+    "AT",
+    23489
+   ],
+   [
+    "NO",
+    20811
+   ]
+  ],
+  "totalPaises": 97,
+  "paisesRevisados": false,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Fagales"
+   ],
+   [
+    "Family",
+    "Fagaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "English Oak",
+   "wikipedia": "https://en.wikipedia.org/wiki/Quercus_robur",
+   "col": "4R5YN",
+   "eol": "1151323",
+   "commons": "Quercus robur"
+  },
+  "nativaDe": [
+   "GB",
+   "FR",
+   "DE",
+   "SE",
+   "DK",
+   "NL",
+   "BE",
+   "PL",
+   "NO",
+   "FI",
+   "IE",
+   "ES",
+   "PT",
+   "IT",
+   "CH",
+   "AT",
+   "CZ",
+   "SK",
+   "HU",
+   "RO",
+   "BG",
+   "GR",
+   "UA",
+   "BY",
+   "RU",
+   "EE",
+   "LV",
+   "LT",
+   "TR"
+  ],
+  "biomas": {
+   "4": 66,
+   "5": 5,
+   "6": 11,
+   "8": 8,
+   "10": 1,
+   "11": 1,
+   "12": 7
+  },
+  "convivio": {
+   "come": [
+    [
+     "Bombus terrestris",
+     "buff-tailed bumblebee"
+    ],
+    [
+     "Andrena ferox",
+     ""
+    ],
+    [
+     "Lasioglossum monstrificum",
+     ""
+    ],
+    [
+     "Lasioglossum marginatum",
+     ""
+    ],
+    [
+     "Lasioglossum pygmaeum",
+     ""
+    ],
+    [
+     "Nomada mutica",
+     ""
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 74442,
+  "slug": "capybara",
+  "chave": "capivara",
+  "nome": "Capybara",
+  "cientifico": "Hydrochoerus hydrochaeris",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "The largest living rodent. It lives in groups and never strays far from water.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/capivara-0.webp",
+    "mini": "/fotos/capivara-p.webp",
+    "autor": "Lucas Mantelo Cruz",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/214195082",
+    "pos": [
+     40,
+     50
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/capivara-1.webp",
+    "mini": "/fotos/capivara-1.webp",
+    "autor": "avocat",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/8066919",
+    "razao": 1.501
+   },
+   {
+    "url": "/fotos/capivara-2.webp",
+    "mini": "/fotos/capivara-2.webp",
+    "autor": "Diego Carús",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/20534735",
+    "razao": 1.333
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5786666,
+  "registros": 29277,
+  "meses": [
+   2909,
+   1982,
+   1292,
+   2050,
+   1708,
+   1331,
+   1858,
+   1959,
+   2025,
+   2109,
+   2759,
+   4095
+  ],
+  "paises": [
+   [
+    "BR",
+    11877
+   ],
+   [
+    "CO",
+    10133
+   ],
+   [
+    "AR",
+    3812
+   ],
+   [
+    "BO",
+    959
+   ],
+   [
+    "PE",
+    633
+   ],
+   [
+    "UY",
+    429
+   ],
+   [
+    "EC",
+    224
+   ],
+   [
+    "VE",
+    158
+   ],
+   [
+    "PY",
+    99
+   ],
+   [
+    "GY",
+    50
+   ],
+   [
+    "SR",
+    40
+   ],
+   [
+    "PA",
+    8
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Rodentia"
+   ],
+   [
+    "Family",
+    "Caviidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Capybara",
+   "wikipedia": "https://en.wikipedia.org/wiki/Capybara",
+   "col": "6MK7J",
+   "eol": "326517",
+   "commons": "Hydrochoerus hydrochaeris"
+  },
+  "nativaDe": [
+   "BR",
+   "CO",
+   "AR",
+   "BO",
+   "VE",
+   "PY",
+   "UY",
+   "PE",
+   "EC",
+   "GY",
+   "SR",
+   "GF",
+   "PA"
+  ],
+  "biomas": {
+   "1": 43,
+   "2": 4,
+   "7": 37,
+   "8": 9,
+   "9": 6
+  },
+  "convivio": {
+   "come": [],
+   "comido": [
+    [
+     "Panthera onca",
+     "jaguar"
+    ],
+    [
+     "Puma concolor",
+     "cougar"
+    ],
+    [
+     "Caiman crocodilus",
+     "spectacled caiman"
+    ],
+    [
+     "Coragyps atratus",
+     "black vulture"
+    ],
+    [
+     "Leopardus geoffroyi",
+     "Geoffroy’s cat"
+    ],
+    [
+     "Chrysocyon brachyurus",
+     "maned wolf"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 43582,
+  "slug": "bornean-orangutan",
+  "chave": "orangotango",
+  "nome": "Bornean Orangutan",
+  "cientifico": "Pongo pygmaeus",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Lives in the trees and builds a new nest almost every night.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/orangotango-0.webp",
+    "mini": "/fotos/orangotango-p.webp",
+    "autor": "Pirataber",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/39490830",
+    "pos": [
+     45,
+     35
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/orangotango-1.webp",
+    "mini": "/fotos/orangotango-1.webp",
+    "autor": "Justin Philbois",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/220629297",
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/orangotango-2.webp",
+    "mini": "/fotos/orangotango-2.webp",
+    "autor": "Barry Stewart",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/412673639",
+    "razao": 1.778
+   }
+  ],
+  "risco": "CR",
+  "gbif": 5219532,
+  "registros": 7796,
+  "meses": [
+   125,
+   159,
+   220,
+   269,
+   209,
+   238,
+   539,
+   390,
+   280,
+   253,
+   182,
+   97
+  ],
+  "paises": [
+   [
+    "ID",
+    4273
+   ],
+   [
+    "MY",
+    2267
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Primates"
+   ],
+   [
+    "Family",
+    "Hominidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Bornean Orangutan",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bornean_orangutan",
+   "col": "4LTT2",
+   "eol": "326450",
+   "commons": "Pongo pygmaeus"
+  },
+  "nativaDe": [
+   "ID",
+   "MY"
+  ],
+  "biomas": {
+   "1": 90,
+   "14": 9
+  },
+  "convivio": {
+   "come": [
+    [
+     "Ficus benjamina",
+     "weeping fig"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 54449,
+  "slug": "saguaro",
+  "chave": "saguaro",
+  "nome": "Saguaro",
+  "cientifico": "Carnegiea gigantea",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "Grows very slowly: its first arm can take more than 50 years to appear.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34304159/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/34304159/medium.jpg",
+    "autor": "John Brew",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/22157636",
+    "razao": 1.333,
+    "pos": [
+     70,
+     45
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113108388/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/113108388/medium.jpeg",
+    "autor": "Bob Miller",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/69675929",
+    "razao": 0.75
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173347219/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/173347219/medium.jpg",
+    "autor": "David Rankin",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/103557678",
+    "razao": 1.333
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5384200,
+  "registros": 52422,
+  "meses": [
+   4137,
+   4830,
+   5599,
+   6924,
+   10151,
+   2090,
+   1914,
+   1747,
+   2574,
+   3349,
+   2581,
+   4539
+  ],
+  "paises": [
+   [
+    "US",
+    49935
+   ],
+   [
+    "MX",
+    2339
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Caryophyllales"
+   ],
+   [
+    "Family",
+    "Cactaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Saguaro",
+   "wikipedia": "https://en.wikipedia.org/wiki/Saguaro",
+   "col": "5XBVT",
+   "eol": "483624",
+   "commons": "Carnegiea gigantea"
+  },
+  "nativaDe": [
+   "US",
+   "MX"
+  ],
+  "biomas": {
+   "2": 5,
+   "3": 2,
+   "5": 8,
+   "13": 84
+  },
+  "convivio": {
+   "come": [
+    [
+     "Leptonycteris yerbabuenae",
+     "lesser long-nosed bat"
+    ],
+    [
+     "Leptonycteris nivalis",
+     "Mexican long-nosed bat"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 43617,
+  "slug": "ring-tailed-lemur",
+  "chave": "lemure",
+  "nome": "Ring-tailed Lemur",
+  "cientifico": "Lemur catta",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Starts the day sitting in the sun with its arms wide open.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/lemure-0.webp",
+    "mini": "/fotos/lemure-p.webp",
+    "autor": "Nigel Voaden",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/3210773",
+    "pos": [
+     62,
+     55
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/lemure-1.webp",
+    "mini": "/fotos/lemure-1.webp",
+    "autor": "Rafael Medina",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/1707124",
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/lemure-2.webp",
+    "mini": "/fotos/lemure-2.webp",
+    "autor": "Dan Vickers",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/244512080",
+    "razao": 1
+   }
+  ],
+  "risco": "EN",
+  "gbif": 2436412,
+  "registros": 1898,
+  "meses": [
+   54,
+   32,
+   65,
+   35,
+   74,
+   71,
+   95,
+   145,
+   138,
+   285,
+   273,
+   118
+  ],
+  "paises": [
+   [
+    "MG",
+    1339
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Primates"
+   ],
+   [
+    "Family",
+    "Lemuridae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Ring-tailed Lemur",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ring-tailed_lemur",
+   "col": "3T528",
+   "eol": "326533",
+   "commons": "Lemur catta"
+  },
+  "nativaDe": [
+   "MG"
+  ],
+  "biomas": {
+   "1": 55,
+   "2": 7,
+   "13": 38
+  },
+  "convivio": {
+   "come": [
+    [
+     "Tamarindus indica",
+     "tamarind"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 39659,
+  "slug": "green-sea-turtle",
+  "chave": "tartaruga",
+  "nome": "Green Sea Turtle",
+  "cientifico": "Chelonia mydas",
+  "planta": false,
+  "grupo": "reptil",
+  "resumo": {
+   "texto": "As an adult, it eats almost nothing but seagrass and algae.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/tartaruga-0.webp",
+    "mini": "/fotos/tartaruga-p.webp",
+    "autor": "Matteo Bellucci",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/344728230",
+    "pos": [
+     50,
+     50
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/tartaruga-1.webp",
+    "mini": "/fotos/tartaruga-1.webp",
+    "autor": "Don Loarie",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/37190986",
+    "razao": 1.408
+   },
+   {
+    "url": "/fotos/tartaruga-2.webp",
+    "mini": "/fotos/tartaruga-2.webp",
+    "autor": "nbasargin",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/335058941",
+    "razao": 1
+   }
+  ],
+  "risco": "LC",
+  "gbif": 2442225,
+  "registros": 286712,
+  "meses": [
+   23294,
+   19648,
+   24369,
+   27917,
+   32579,
+   25260,
+   21889,
+   21724,
+   17276,
+   18392,
+   21621,
+   25097
+  ],
+  "paises": [
+   [
+    "AU",
+    137362
+   ],
+   [
+    "US",
+    34829
+   ],
+   [
+    "BR",
+    17029
+   ],
+   [
+    "EC",
+    5371
+   ],
+   [
+    "MX",
+    4743
+   ],
+   [
+    "CR",
+    1859
+   ],
+   [
+    "ID",
+    1753
+   ],
+   [
+    "OM",
+    1427
+   ],
+   [
+    "KE",
+    449
+   ],
+   [
+    "IN",
+    307
+   ],
+   [
+    "MG",
+    133
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Testudines"
+   ],
+   [
+    "Family",
+    "Cheloniidae"
+   ]
+  ],
+  "marinha": true,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Green Sea Turtle",
+   "wikipedia": "https://en.wikipedia.org/wiki/Green_sea_turtle",
+   "col": "TVGD",
+   "eol": "46559469",
+   "commons": "Chelonia mydas"
+  },
+  "nativaDe": [
+   "AU",
+   "US",
+   "RE",
+   "BR",
+   "MX",
+   "ID",
+   "CR",
+   "IN",
+   "KE",
+   "MG",
+   "EC",
+   "OM"
+  ],
+  "biomas": {
+   "1": 29,
+   "2": 8,
+   "3": 2,
+   "4": 10,
+   "5": 1,
+   "7": 10,
+   "8": 6,
+   "12": 11,
+   "13": 15,
+   "14": 6
+  },
+  "convivio": {
+   "come": [
+    [
+     "Chironex fleckeri",
+     "box jellyfish"
+    ],
+    [
+     "Chaetomorpha antennina",
+     ""
+    ]
+   ],
+   "comido": [
+    [
+     "Chroicocephalus novaehollandiae",
+     "silver gull"
+    ],
+    [
+     "Galeocerdo cuvier",
+     "tiger shark"
+    ],
+    [
+     "Epinephelus lanceolatus",
+     "giant grouper"
+    ],
+    [
+     "Coryphaena hippurus",
+     "mahi-mahi"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 85367,
+  "slug": "sturts-desert-pea",
+  "chave": "desertpea",
+  "nome": "Sturt’s Desert Pea",
+  "cientifico": "Swainsona formosa",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "Grows in the dry heart of Australia and is the floral emblem of South Australia.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347600180/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/347600180/medium.jpg",
+    "autor": "Kym Nicolson",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/197368156",
+    "razao": 1.5,
+    "pos": [
+     55,
+     50
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727341034/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/727341034/medium.jpg",
+    "autor": "Em Lamond",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/396617443",
+    "razao": 1.333
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488557951/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/488557951/medium.jpeg",
+    "autor": "Borja Fierro-Leva",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/photos/488557951",
+    "razao": 1.333
+   }
+  ],
+  "risco": "NE",
+  "gbif": 2943491,
+  "registros": 2449,
+  "meses": [
+   46,
+   21,
+   41,
+   84,
+   122,
+   162,
+   245,
+   521,
+   548,
+   314,
+   89,
+   20
+  ],
+  "paises": [
+   [
+    "AU",
+    2378
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Fabales"
+   ],
+   [
+    "Family",
+    "Fabaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Sturt’s Desert Pea",
+   "wikipedia": "https://en.wikipedia.org/wiki/Swainsona_formosa",
+   "col": "53J6F",
+   "eol": "643786",
+   "commons": "Swainsona formosa"
+  },
+  "nativaDe": [
+   "AU"
+  ],
+  "biomas": {
+   "4": 2,
+   "7": 1,
+   "8": 6,
+   "12": 13,
+   "13": 78
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 41644,
+  "slug": "polar-bear",
+  "chave": "ursopolar",
+  "nome": "Polar Bear",
+  "cientifico": "Ursus maritimus",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Depends on sea ice to hunt seals.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/ursopolar-0.webp",
+    "mini": "/fotos/ursopolar-p.webp",
+    "autor": "steve b",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/179552115",
+    "pos": [
+     52,
+     55
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/ursopolar-1.webp",
+    "mini": "/fotos/ursopolar-1.webp",
+    "autor": "steve b",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/177564977",
+    "razao": 1.501
+   },
+   {
+    "url": "/fotos/ursopolar-2.webp",
+    "mini": "/fotos/ursopolar-2.webp",
+    "autor": "Алексей Логинов",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/67694709",
+    "razao": 1.501
+   }
+  ],
+  "risco": "VU",
+  "gbif": 2433451,
+  "registros": 11041,
+  "meses": [
+   741,
+   386,
+   557,
+   503,
+   465,
+   778,
+   816,
+   1118,
+   777,
+   829,
+   551,
+   183
+  ],
+  "paises": [
+   [
+    "CA",
+    3283
+   ],
+   [
+    "US",
+    2799
+   ],
+   [
+    "GL",
+    1265
+   ],
+   [
+    "NO",
+    853
+   ],
+   [
+    "RU",
+    411
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Carnivora"
+   ],
+   [
+    "Family",
+    "Ursidae"
+   ]
+  ],
+  "marinha": true,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Polar Bear",
+   "wikipedia": "https://en.wikipedia.org/wiki/Polar_bear",
+   "col": "7F2J9",
+   "eol": "46559143",
+   "commons": "Ursus maritimus"
+  },
+  "nativaDe": [
+   "CA",
+   "US",
+   "GL",
+   "NO",
+   "SJ",
+   "RU"
+  ],
+  "biomas": {
+   "4": 2,
+   "5": 1,
+   "6": 10,
+   "11": 86
+  },
+  "convivio": {
+   "come": [
+    [
+     "Delphinapterus leucas",
+     "beluga whale"
+    ],
+    [
+     "Odobenus rosmarus",
+     "walrus"
+    ],
+    [
+     "Cystophora cristata",
+     "hooded seal"
+    ],
+    [
+     "Pagophilus groenlandicus",
+     "harp seal"
+    ],
+    [
+     "Monodon monoceros",
+     "narwhal"
+    ],
+    [
+     "Phoca vitulina",
+     "harbour seal"
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 18793,
+  "slug": "toco-toucan",
+  "chave": "tucano",
+  "nome": "Toco Toucan",
+  "cientifico": "Ramphastos toco",
+  "planta": false,
+  "grupo": "ave",
+  "resumo": {
+   "texto": "Its bill looks heavy, but it is almost hollow and helps the bird lose heat.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/tucano-0.webp",
+    "mini": "/fotos/tucano-p.webp",
+    "autor": "Lindolfo Souto",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/324242506",
+    "pos": [
+     55,
+     35
+    ],
+    "razao": 1.477
+   },
+   {
+    "url": "/fotos/tucano-1.webp",
+    "mini": "/fotos/tucano-1.webp",
+    "autor": "Gabriel Martínez",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/198099971",
+    "razao": 1.445
+   },
+   {
+    "url": "/fotos/tucano-2.webp",
+    "mini": "/fotos/tucano-2.webp",
+    "autor": "Paulo Mascaretti",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/143502779",
+    "razao": 0.8
+   }
+  ],
+  "risco": "LC",
+  "gbif": 2478765,
+  "registros": 94871,
+  "meses": [
+   5204,
+   4657,
+   5208,
+   6031,
+   8396,
+   7293,
+   10357,
+   10841,
+   11300,
+   12301,
+   7468,
+   5364
+  ],
+  "paises": [
+   [
+    "BR",
+    72848
+   ],
+   [
+    "AR",
+    15851
+   ],
+   [
+    "BO",
+    3450
+   ],
+   [
+    "PY",
+    1611
+   ],
+   [
+    "GY",
+    541
+   ],
+   [
+    "SR",
+    72
+   ],
+   [
+    "PE",
+    9
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Aves"
+   ],
+   [
+    "Order",
+    "Piciformes"
+   ],
+   [
+    "Family",
+    "Ramphastidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Toco Toucan",
+   "wikipedia": "https://en.wikipedia.org/wiki/Toco_toucan",
+   "col": "78R6G",
+   "eol": "45512578",
+   "commons": "Ramphastos toco"
+  },
+  "nativaDe": [
+   "BR",
+   "AR",
+   "BO",
+   "PY",
+   "PE",
+   "GY",
+   "SR",
+   "GF"
+  ],
+  "biomas": {
+   "1": 33,
+   "2": 6,
+   "7": 54,
+   "9": 5
+  },
+  "convivio": {
+   "come": [
+    [
+     "Euterpe edulis",
+     "jussara palm"
+    ],
+    [
+     "Davilla elliptica",
+     ""
+    ]
+   ],
+   "comido": []
+  }
+ },
+ {
+  "id": 131669,
+  "slug": "silver-fern",
+  "chave": "silverfern",
+  "nome": "Silver Fern",
+  "cientifico": "Cyathea dealbata",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "The underside of its fronds is silvery white. A national symbol of New Zealand.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181138/large.jpg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181138/medium.jpg",
+    "autor": "Jon Sullivan",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/943789",
+    "razao": 1.494,
+    "pos": [
+     50,
+     45
+    ]
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285431887/large.jpeg",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/285431887/medium.jpeg",
+    "autor": "Joey Santore",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/164928630",
+    "razao": 1.5
+   },
+   {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2032368/large.JPG",
+    "mini": "https://inaturalist-open-data.s3.amazonaws.com/photos/2032368/medium.JPG",
+    "autor": "Ian Armitage",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/photos/2032368",
+    "razao": 1.333
+   }
+  ],
+  "risco": "NE",
+  "gbif": 5529608,
+  "registros": 16346,
+  "meses": [
+   2449,
+   2033,
+   1244,
+   1642,
+   935,
+   530,
+   579,
+   544,
+   787,
+   1195,
+   1900,
+   1802
+  ],
+  "paises": [
+   [
+    "NZ",
+    16106
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Polypodiopsida"
+   ],
+   [
+    "Order",
+    "Cyatheales"
+   ],
+   [
+    "Family",
+    "Cyatheaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Silver Fern",
+   "wikipedia": "https://en.wikipedia.org/wiki/Alsophila_dealbata",
+   "col": "KZ425",
+   "eol": null,
+   "commons": "Alsophila dealbata"
+  },
+  "nativaDe": [
+   "NZ"
+  ],
+  "biomas": {
+   "4": 81,
+   "8": 12,
+   "10": 7
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 33004,
+  "slug": "panther-chameleon",
+  "chave": "camaleao",
+  "nome": "Panther Chameleon",
+  "cientifico": "Furcifer pardalis",
+  "planta": false,
+  "grupo": "reptil",
+  "resumo": {
+   "texto": "Changes colour to communicate, not only to hide.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/camaleao-0.webp",
+    "mini": "/fotos/camaleao-p.webp",
+    "autor": "Piotr Lukasik",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/148812284",
+    "pos": [
+     35,
+     50
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/camaleao-1.webp",
+    "mini": "/fotos/camaleao-1.webp",
+    "autor": "Piotr Lukasik",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/146254339",
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/camaleao-2.webp",
+    "mini": "/fotos/camaleao-2.webp",
+    "autor": "Marius Burger",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/110248146",
+    "razao": 1.504
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5221988,
+  "registros": 2877,
+  "meses": [
+   198,
+   166,
+   189,
+   224,
+   183,
+   115,
+   129,
+   134,
+   141,
+   332,
+   317,
+   199
+  ],
+  "paises": [
+   [
+    "MG",
+    1628
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Squamata"
+   ],
+   [
+    "Family",
+    "Chamaeleonidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Panther Chameleon",
+   "wikipedia": "https://en.wikipedia.org/wiki/Panther_chameleon",
+   "col": "6K4Y8",
+   "eol": "1056895",
+   "commons": "Furcifer pardalis"
+  },
+  "nativaDe": [
+   "MG"
+  ],
+  "biomas": {
+   "1": 76,
+   "2": 20,
+   "13": 2,
+   "14": 2
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 233598,
+  "slug": "arctic-fox",
+  "chave": "raposa",
+  "nome": "Arctic Fox",
+  "cientifico": "Vulpes lagopus",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "White in winter and brown in summer.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/raposa-0.webp",
+    "mini": "/fotos/raposa-p.webp",
+    "autor": "Michael Bakker Paiva",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/117580015",
+    "pos": [
+     48,
+     55
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/raposa-1.webp",
+    "mini": "/fotos/raposa-1.webp",
+    "autor": "nbasargin",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/189264486",
+    "razao": 1
+   },
+   {
+    "url": "/fotos/raposa-2.webp",
+    "mini": "/fotos/raposa-2.webp",
+    "autor": "Stan Rullman",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/343552704",
+    "razao": 1.084
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5219303,
+  "registros": 19927,
+  "meses": [
+   713,
+   717,
+   1412,
+   1208,
+   968,
+   1333,
+   1360,
+   954,
+   358,
+   305,
+   1488,
+   2855
+  ],
+  "paises": [
+   [
+    "US",
+    6017
+   ],
+   [
+    "CA",
+    3408
+   ],
+   [
+    "GL",
+    3149
+   ],
+   [
+    "NO",
+    2619
+   ],
+   [
+    "RU",
+    964
+   ],
+   [
+    "IS",
+    716
+   ],
+   [
+    "FI",
+    239
+   ],
+   [
+    "SE",
+    198
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Carnivora"
+   ],
+   [
+    "Family",
+    "Canidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Arctic Fox",
+   "wikipedia": "https://en.wikipedia.org/wiki/Arctic_fox",
+   "col": "7G4SC",
+   "eol": "46559217",
+   "commons": "Vulpes lagopus"
+  },
+  "nativaDe": [
+   "US",
+   "CA",
+   "GL",
+   "NO",
+   "SE",
+   "FI",
+   "IS",
+   "RU",
+   "SJ"
+  ],
+  "biomas": {
+   "4": 2,
+   "6": 27,
+   "11": 69
+  },
+  "convivio": {
+   "come": [
+    [
+     "Uria lomvia",
+     "thick-billed murre"
+    ],
+    [
+     "Lepus arcticus",
+     "Arctic hare"
+    ],
+    [
+     "Fulmarus glacialis",
+     "northern fulmar"
+    ],
+    [
+     "Lemmus lemmus",
+     "Norway lemming"
+    ],
+    [
+     "Dicrostonyx torquatus",
+     "Arctic lemming"
+    ]
+   ],
+   "comido": [
+    [
+     "Vulpes vulpes",
+     "red fox"
+    ]
+   ]
+  }
+ },
+ {
+  "id": 52666,
+  "slug": "venus-flytrap",
+  "chave": "dioneia",
+  "nome": "Venus Flytrap",
+  "cientifico": "Dionaea muscipula",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "Closes its leaf only when an insect touches the hairs twice in a row.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/dioneia-0.webp",
+    "mini": "/fotos/dioneia-p.webp",
+    "autor": "Rosario Douglas",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/179262536",
+    "pos": [
+     50,
+     50
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/dioneia-1.webp",
+    "mini": "/fotos/dioneia-1.webp",
+    "autor": "Reid Hardin",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/259126340",
+    "razao": 1.501
+   },
+   {
+    "url": "/fotos/dioneia-2.webp",
+    "mini": "/fotos/dioneia-2.webp",
+    "autor": "Chris Wyse",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/242486927",
+    "razao": 1.333
+   }
+  ],
+  "risco": "VU",
+  "gbif": 5421410,
+  "registros": 3988,
+  "meses": [
+   49,
+   78,
+   191,
+   411,
+   621,
+   480,
+   233,
+   207,
+   240,
+   262,
+   157,
+   55
+  ],
+  "paises": [
+   [
+    "US",
+    3670
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Magnoliopsida"
+   ],
+   [
+    "Order",
+    "Caryophyllales"
+   ],
+   [
+    "Family",
+    "Droseraceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Venus Flytrap",
+   "wikipedia": "https://en.wikipedia.org/wiki/Venus_flytrap",
+   "col": "36B65",
+   "eol": "584643",
+   "commons": "Dionaea muscipula"
+  },
+  "nativaDe": [
+   "US"
+  ],
+  "biomas": {
+   "4": 19,
+   "5": 11,
+   "8": 69,
+   "12": 2
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 20500,
+  "slug": "southern-cassowary",
+  "chave": "casuar",
+  "nome": "Southern Cassowary",
+  "cientifico": "Casuarius casuarius",
+  "planta": false,
+  "grupo": "ave",
+  "resumo": {
+   "texto": "It cannot fly. It swallows fruit whole and spreads the seeds through the forest.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/casuar-0.webp",
+    "mini": "/fotos/casuar-p.webp",
+    "autor": "Oscar Dove",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/196978347",
+    "pos": [
+     62,
+     50
+    ],
+    "razao": 1.5
+   },
+   {
+    "url": "/fotos/casuar-1.webp",
+    "mini": "/fotos/casuar-1.webp",
+    "autor": "Ian Allen",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/346337206",
+    "razao": 0.75
+   },
+   {
+    "url": "/fotos/casuar-2.webp",
+    "mini": "/fotos/casuar-2.webp",
+    "autor": "Tim",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/98776913",
+    "razao": 1.379
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5231783,
+  "registros": 13473,
+  "meses": [
+   987,
+   717,
+   791,
+   765,
+   713,
+   945,
+   1539,
+   1260,
+   1206,
+   1409,
+   1296,
+   809
+  ],
+  "paises": [
+   [
+    "AU",
+    12613
+   ],
+   [
+    "ID",
+    157
+   ],
+   [
+    "PG",
+    121
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Aves"
+   ],
+   [
+    "Order",
+    "Casuariiformes"
+   ],
+   [
+    "Family",
+    "Casuariidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Southern Cassowary",
+   "wikipedia": "https://en.wikipedia.org/wiki/Southern_cassowary",
+   "col": "RQZ2",
+   "eol": "45515896",
+   "commons": "Casuarius casuarius"
+  },
+  "nativaDe": [
+   "AU",
+   "ID",
+   "PG"
+  ],
+  "biomas": {
+   "1": 55,
+   "4": 2,
+   "7": 37,
+   "13": 2,
+   "14": 2
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 53821,
+  "slug": "welwitschia",
+  "chave": "welwitschia",
+  "nome": "Welwitschia",
+  "cientifico": "Welwitschia mirabilis",
+  "planta": true,
+  "grupo": "planta",
+  "resumo": {
+   "texto": "It has only two leaves, which keep growing for its whole life.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/welwitschia-0.webp",
+    "mini": "/fotos/welwitschia-p.webp",
+    "autor": "dune_ninja",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/140856221",
+    "pos": [
+     50,
+     50
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/welwitschia-1.webp",
+    "mini": "/fotos/welwitschia-1.webp",
+    "autor": "Joey Santore",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/116663126",
+    "razao": 1.501
+   },
+   {
+    "url": "/fotos/welwitschia-2.webp",
+    "mini": "/fotos/welwitschia-2.webp",
+    "autor": "Margaret Bonner",
+    "licenca": "CC0",
+    "link": "https://www.inaturalist.org/observations/408226184",
+    "razao": 1.778
+   }
+  ],
+  "risco": "NE",
+  "gbif": 5275521,
+  "registros": 1548,
+  "meses": [
+   95,
+   66,
+   68,
+   62,
+   87,
+   96,
+   96,
+   104,
+   122,
+   126,
+   100,
+   129
+  ],
+  "paises": [
+   [
+    "NA",
+    1020
+   ],
+   [
+    "AO",
+    198
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Plantae"
+   ],
+   [
+    "Phylum",
+    "Tracheophyta"
+   ],
+   [
+    "Class",
+    "Gnetopsida"
+   ],
+   [
+    "Order",
+    "Welwitschiales"
+   ],
+   [
+    "Family",
+    "Welwitschiaceae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Welwitschia",
+   "wikipedia": "https://en.wikipedia.org/wiki/Welwitschia_mirabilis",
+   "col": "5BX2Q",
+   "eol": "1156352",
+   "commons": "Welwitschia mirabilis"
+  },
+  "nativaDe": [
+   "NA",
+   "AO"
+  ],
+  "biomas": {
+   "7": 15,
+   "13": 85
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ },
+ {
+  "id": 1624576,
+  "slug": "vicuna",
+  "chave": "vicunha",
+  "nome": "Vicuña",
+  "cientifico": "Vicugna vicugna",
+  "planta": false,
+  "grupo": "mamifero",
+  "resumo": {
+   "texto": "Lives high in the Andes and has some of the finest wool in the world.",
+   "url": null
+  },
+  "fotos": [
+   {
+    "url": "/fotos/vicunha-0.webp",
+    "mini": "/fotos/vicunha-p.webp",
+    "autor": "Esteban Poveda",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/68809739",
+    "pos": [
+     45,
+     45
+    ],
+    "razao": 1.333
+   },
+   {
+    "url": "/fotos/vicunha-1.webp",
+    "mini": "/fotos/vicunha-1.webp",
+    "autor": "Slunky",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/250945642",
+    "razao": 1.35
+   },
+   {
+    "url": "/fotos/vicunha-2.webp",
+    "mini": "/fotos/vicunha-2.webp",
+    "autor": "melianie_max_and_asker",
+    "licenca": "CC BY",
+    "link": "https://www.inaturalist.org/observations/9234814",
+    "razao": 1.499
+   }
+  ],
+  "risco": "LC",
+  "gbif": 5220192,
+  "registros": 3703,
+  "meses": [
+   330,
+   208,
+   247,
+   241,
+   205,
+   242,
+   344,
+   219,
+   314,
+   370,
+   376,
+   263
+  ],
+  "paises": [
+   [
+    "CL",
+    1084
+   ],
+   [
+    "AR",
+    831
+   ],
+   [
+    "PE",
+    755
+   ],
+   [
+    "BO",
+    520
+   ],
+   [
+    "EC",
+    324
+   ]
+  ],
+  "paisesRevisados": true,
+  "linhagem": [
+   [
+    "Kingdom",
+    "Animalia"
+   ],
+   [
+    "Phylum",
+    "Chordata"
+   ],
+   [
+    "Class",
+    "Mammalia"
+   ],
+   [
+    "Order",
+    "Artiodactyla"
+   ],
+   [
+    "Family",
+    "Camelidae"
+   ]
+  ],
+  "marinha": false,
+  "destaque": true,
+  "ligacao": {
+   "nome": "Vicuña",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vicu%C3%B1a",
+   "col": "5BD74",
+   "eol": "309016",
+   "commons": "Vicugna vicugna"
+  },
+  "nativaDe": [
+   "CL",
+   "AR",
+   "PE",
+   "BO",
+   "EC"
+  ],
+  "biomas": {
+   "1": 12,
+   "8": 1,
+   "10": 73,
+   "12": 2,
+   "13": 10
+  },
+  "convivio": {
+   "come": [],
+   "comido": []
+  }
+ }
+]

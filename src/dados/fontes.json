@@ -1,0 +1,163 @@
+[
+ {
+  "nome": "GBIF",
+  "faz": "Nearly 4 billion records of where species were seen",
+  "endereco": "https://www.gbif.org",
+  "chave": false,
+  "onde": "dots on the globe, totals, months, countries and risk category"
+ },
+ {
+  "nome": "iNaturalist",
+  "faz": "Photos, common names and sightings",
+  "endereco": "https://www.inaturalist.org",
+  "chave": false,
+  "onde": "search, English names, photos, lists by country and by group"
+ },
+ {
+  "nome": "OBIS",
+  "faz": "Life in the ocean",
+  "endereco": "https://obis.org",
+  "chave": false,
+  "onde": "sea surface temperature where each marine species was recorded"
+ },
+ {
+  "nome": "Catalogue of Life",
+  "faz": "Accepted names and synonyms",
+  "endereco": "https://www.catalogueoflife.org",
+  "chave": false,
+  "onde": "older scientific names"
+ },
+ {
+  "nome": "WoRMS",
+  "faz": "Names of marine species",
+  "endereco": "https://www.marinespecies.org",
+  "chave": false,
+  "onde": "confirms whether a species is marine, and its accepted name"
+ },
+ {
+  "nome": "GloBI",
+  "faz": "Who eats, pollinates and lives on whom",
+  "endereco": "https://www.globalbioticinteractions.org",
+  "chave": false,
+  "onde": "which species each one lives with"
+ },
+ {
+  "nome": "RESOLVE Ecoregions",
+  "faz": "The 846 ecoregions and the 14 biomes",
+  "endereco": "https://ecoregions.appspot.com",
+  "chave": false,
+  "onde": "map of the 14 biomes"
+ },
+ {
+  "nome": "NASA GIBS",
+  "faz": "Images of Earth from space",
+  "endereco": "https://nasa-gibs.github.io/gibs-api-docs/",
+  "chave": false,
+  "onde": "images of the Earth and of the clouds"
+ },
+ {
+  "nome": "Wikipedia",
+  "faz": "Short summaries in English",
+  "endereco": "https://en.wikipedia.org",
+  "chave": false,
+  "onde": "summary of each species"
+ },
+ {
+  "nome": "Wikidata",
+  "faz": "Links between all the databases",
+  "endereco": "https://www.wikidata.org",
+  "chave": false,
+  "onde": "connects the codes of each database and provides backup English names"
+ },
+ {
+  "nome": "Wikimedia Commons",
+  "faz": "Free images and historical illustrations",
+  "endereco": "https://commons.wikimedia.org",
+  "chave": false,
+  "onde": "link to the gallery of each species"
+ },
+ {
+  "nome": "Encyclopedia of Life",
+  "faz": "Traits of each species",
+  "endereco": "https://eol.org",
+  "chave": false,
+  "onde": "link to the page of each species"
+ },
+ {
+  "nome": "Open Tree of Life",
+  "faz": "The tree of life",
+  "endereco": "https://tree.opentreeoflife.org",
+  "chave": false,
+  "onde": "the groups in between on the family tree"
+ },
+ {
+  "nome": "PhyloPic",
+  "faz": "Free silhouettes",
+  "endereco": "https://www.phylopic.org",
+  "chave": false,
+  "onde": "silhouette of each group"
+ },
+ {
+  "nome": "Atlas of Living Australia",
+  "faz": "Animals and plants of Australia",
+  "endereco": "https://www.ala.org.au",
+  "chave": false,
+  "onde": "status in each Australian state"
+ },
+ {
+  "nome": "NatureServe",
+  "faz": "Conservation in North America",
+  "endereco": "https://explorer.natureserve.org",
+  "chave": false,
+  "onde": "status in the United States and Canada"
+ },
+ {
+  "nome": "Paleobiology Database",
+  "faz": "Fossils",
+  "endereco": "https://paleobiodb.org",
+  "chave": false,
+  "onde": "age of the fossils"
+ },
+ {
+  "nome": "NCBI Taxonomy",
+  "faz": "Genetic classification",
+  "endereco": "https://www.ncbi.nlm.nih.gov/taxonomy",
+  "chave": false,
+  "onde": "how many genomes have been sequenced"
+ },
+ {
+  "nome": "IUCN Red List",
+  "faz": "Extinction risk in detail",
+  "endereco": "https://www.iucnredlist.org",
+  "chave": true,
+  "onde": "coming in a future version"
+ },
+ {
+  "nome": "eBird",
+  "faz": "Where each bird was seen recently",
+  "endereco": "https://ebird.org",
+  "chave": true,
+  "onde": "places where the bird was seen in the last 30 days"
+ },
+ {
+  "nome": "xeno-canto",
+  "faz": "Voices of birds and other animals",
+  "endereco": "https://xeno-canto.org",
+  "chave": true,
+  "onde": "sound on each animal’s page"
+ },
+ {
+  "nome": "Biodiversity Heritage Library",
+  "faz": "Old books and plates",
+  "endereco": "https://www.biodiversitylibrary.org",
+  "chave": true,
+  "onde": "illustrations from books up to 1900"
+ },
+ {
+  "nome": "Perenual",
+  "faz": "Growing plants",
+  "endereco": "https://perenual.com",
+  "chave": true,
+  "onde": "water and light for garden plants"
+ }
+]

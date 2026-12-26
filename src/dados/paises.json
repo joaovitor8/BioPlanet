@@ -1,0 +1,4891 @@
+{
+ "ZW": {
+  "nome": "Zimbabwe",
+  "continente": "Africa",
+  "x": 29.9,
+  "y": -18.9,
+  "caixa": [
+   25.2,
+   -22.4,
+   33,
+   -15.6
+  ],
+  "area": 380665,
+  "fauna": 1696390,
+  "flora": 201528,
+  "biomas": {
+   "7": 99.1,
+   "10": 0.7,
+   "13": 0.2
+  },
+  "inat": 7146
+ },
+ "ZM": {
+  "nome": "Zambia",
+  "continente": "Africa",
+  "x": 26.4,
+  "y": -14.7,
+  "caixa": [
+   22,
+   -18,
+   33.7,
+   -8.2
+  ],
+  "area": 738427,
+  "fauna": 1242115,
+  "flora": 201001,
+  "biomas": {
+   "2": 5.1,
+   "7": 79.2,
+   "9": 15.7
+  },
+  "inat": 7145
+ },
+ "YE": {
+  "nome": "Yemen",
+  "continente": "Asia",
+  "x": 45.9,
+  "y": 15.3,
+  "caixa": [
+   42.7,
+   12.6,
+   53.1,
+   19
+  ],
+  "area": 456854,
+  "fauna": 83241,
+  "flora": 76707,
+  "biomas": {
+   "7": 17.4,
+   "13": 82,
+   "14": 0.5
+  },
+  "inat": 7837
+ },
+ "VN": {
+  "nome": "Vietnam",
+  "continente": "Asia",
+  "x": 105.4,
+  "y": 21.7,
+  "caixa": [
+   102.1,
+   8.6,
+   109.4,
+   23.3
+  ],
+  "area": 327611,
+  "fauna": 1117149,
+  "flora": 268782,
+  "biomas": {
+   "1": 66.1,
+   "2": 29.1,
+   "14": 4.9
+  },
+  "inat": 6847
+ },
+ "VE": {
+  "nome": "Venezuela",
+  "continente": "South America",
+  "x": -64.6,
+  "y": 7.2,
+  "caixa": [
+   -73.4,
+   0.7,
+   -59.8,
+   12.2
+  ],
+  "area": 910899,
+  "fauna": 4253368,
+  "flora": 713102,
+  "biomas": {
+   "1": 49.4,
+   "2": 9.8,
+   "7": 26.4,
+   "9": 1,
+   "10": 0.7,
+   "13": 11.6,
+   "14": 1
+  },
+  "inat": 1303
+ },
+ "VA": {
+  "nome": "Vatican City",
+  "continente": "Europe",
+  "x": 12.5,
+  "y": 41.9,
+  "caixa": [
+   12.4,
+   41.9,
+   12.4,
+   41.9
+  ],
+  "area": 71,
+  "fauna": 5978,
+  "flora": 115,
+  "biomas": {
+   "12": 100
+  },
+  "inat": 9213
+ },
+ "VU": {
+  "nome": "Vanuatu",
+  "continente": "Oceania",
+  "x": 166.9,
+  "y": -15.4,
+  "caixa": [
+   166.5,
+   -15.6,
+   167.2,
+   -14.6
+  ],
+  "area": 19798,
+  "fauna": 153194,
+  "flora": 58305,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7082
+ },
+ "UZ": {
+  "nome": "Uzbekistan",
+  "continente": "Asia",
+  "x": 64,
+  "y": 41.7,
+  "caixa": [
+   56,
+   37.2,
+   73.1,
+   45.6
+  ],
+  "area": 430228,
+  "fauna": 137836,
+  "flora": 110175,
+  "biomas": {
+   "8": 24.1,
+   "10": 0.1,
+   "13": 75.8
+  },
+  "inat": 7352
+ },
+ "UY": {
+  "nome": "Uruguay",
+  "continente": "South America",
+  "x": -56,
+  "y": -33,
+  "caixa": [
+   -58.4,
+   -34.9,
+   -53.1,
+   -30.1
+  ],
+  "area": 175610,
+  "fauna": 1649621,
+  "flora": 161733,
+  "biomas": {
+   "7": 99.9
+  },
+  "inat": 7259
+ },
+ "FM": {
+  "nome": "Micronesia",
+  "continente": "Oceania",
+  "x": 158.2,
+  "y": 6.9,
+  "caixa": [
+   158.1,
+   6.8,
+   158.3,
+   7
+  ],
+  "area": 2082,
+  "fauna": 122114,
+  "flora": 54226,
+  "biomas": {
+   "1": 79.1,
+   "2": 20.9
+  },
+  "inat": 10322
+ },
+ "MH": {
+  "nome": "Marshall Islands",
+  "continente": "Oceania",
+  "x": 171.2,
+  "y": 7.1,
+  "caixa": [
+   171,
+   7.1,
+   171.4,
+   7.2
+  ],
+  "area": 2084,
+  "fauna": 113215,
+  "flora": 20084,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10324
+ },
+ "MP": {
+  "nome": "Northern Mariana Islands",
+  "continente": "Oceania",
+  "x": 145.7,
+  "y": 15.2,
+  "caixa": [
+   145.7,
+   15.1,
+   145.8,
+   15.3
+  ],
+  "area": 2022,
+  "fauna": 246408,
+  "flora": 24002,
+  "biomas": {
+   "2": 100
+  },
+  "inat": 8355
+ },
+ "VI": {
+  "nome": "U.S. Virgin Islands",
+  "continente": "North America",
+  "x": -64.8,
+  "y": 17.7,
+  "caixa": [
+   -64.9,
+   17.7,
+   -64.6,
+   17.8
+  ],
+  "area": 1271,
+  "fauna": 450355,
+  "flora": 52031,
+  "biomas": {
+   "1": 72.7,
+   "13": 27.3
+  },
+  "inat": 10319
+ },
+ "GU": {
+  "nome": "Guam",
+  "continente": "Oceania",
+  "x": 144.7,
+  "y": 13.4,
+  "caixa": [
+   144.6,
+   13.3,
+   144.9,
+   13.6
+  ],
+  "area": 1021,
+  "fauna": 146474,
+  "flora": 20065,
+  "biomas": {
+   "2": 100
+  },
+  "inat": 7316
+ },
+ "AS": {
+  "nome": "American Samoa",
+  "continente": "Oceania",
+  "x": -170.7,
+  "y": -14.3,
+  "caixa": [
+   -170.8,
+   -14.4,
+   -170.6,
+   -14.3
+  ],
+  "area": 462,
+  "fauna": 323933,
+  "flora": 18753,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 8548
+ },
+ "PR": {
+  "nome": "Puerto Rico",
+  "continente": "North America",
+  "x": -66.5,
+  "y": 18.2,
+  "caixa": [
+   -67.3,
+   17.9,
+   -65.6,
+   18.5
+  ],
+  "area": 11883,
+  "fauna": 2429222,
+  "flora": 317582,
+  "biomas": {
+   "1": 79.5,
+   "2": 18.9,
+   "14": 1.6
+  },
+  "inat": 6848
+ },
+ "US": {
+  "nome": "United States",
+  "continente": "North America",
+  "x": -97.5,
+  "y": 39.5,
+  "caixa": [
+   -124.7,
+   25.1,
+   -67,
+   49.4
+  ],
+  "area": 9544365,
+  "fauna": 1143441451,
+  "flora": 57993314,
+  "biomas": {
+   "1": 0.1,
+   "3": 0.1,
+   "4": 20.2,
+   "5": 13.5,
+   "6": 5.3,
+   "7": 1,
+   "8": 32.9,
+   "9": 0.2,
+   "11": 10.2,
+   "12": 1.7,
+   "13": 14.6
+  },
+  "inat": 1
+ },
+ "GS": {
+  "nome": "South Georgia and South Sandwich Islands",
+  "continente": "Oceans",
+  "x": -31.1,
+  "y": -55.7,
+  "caixa": [
+   -38,
+   -54.9,
+   -35.8,
+   -54
+  ],
+  "area": 5375,
+  "fauna": 405439,
+  "flora": 17476,
+  "biomas": {
+   "11": 100
+  },
+  "inat": 7985
+ },
+ "IO": {
+  "nome": "British Indian Ocean Territory",
+  "continente": "Oceans",
+  "x": 71.3,
+  "y": -6.2,
+  "caixa": [
+   72.3,
+   -7.4,
+   72.5,
+   -7.2
+  ],
+  "area": 473,
+  "fauna": 29058,
+  "flora": 3399,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10295
+ },
+ "SH": {
+  "nome": "Saint Helena",
+  "continente": "Oceans",
+  "x": -5.7,
+  "y": -16,
+  "caixa": [
+   -5.8,
+   -16,
+   -5.7,
+   -15.9
+  ],
+  "area": 837,
+  "fauna": 36866,
+  "flora": 14501,
+  "biomas": {
+   "7": 100
+  },
+  "inat": 6685
+ },
+ "PN": {
+  "nome": "Pitcairn Islands",
+  "continente": "Oceania",
+  "x": -128.3,
+  "y": -24.4,
+  "caixa": [
+   -128.4,
+   -24.4,
+   -128.3,
+   -24.3
+  ],
+  "area": 348,
+  "fauna": 11265,
+  "flora": 4745,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10309
+ },
+ "AI": {
+  "nome": "Anguilla",
+  "continente": "North America",
+  "x": -63,
+  "y": 18.2,
+  "caixa": [
+   -63.2,
+   18.2,
+   -63,
+   18.3
+  ],
+  "area": 362,
+  "fauna": 232221,
+  "flora": 2164,
+  "biomas": {
+   "2": 33.3,
+   "13": 66.7
+  },
+  "inat": 10281
+ },
+ "FK": {
+  "nome": "Falkland Islands",
+  "continente": "South America",
+  "x": -58.7,
+  "y": -51.6,
+  "caixa": [
+   -59.6,
+   -52.3,
+   -57.8,
+   -51.3
+  ],
+  "area": 15378,
+  "fauna": 261456,
+  "flora": 14958,
+  "biomas": {
+   "8": 100
+  },
+  "inat": 7690
+ },
+ "KY": {
+  "nome": "Cayman Islands",
+  "continente": "North America",
+  "x": -81.2,
+  "y": 19.3,
+  "caixa": [
+   -81.4,
+   19.3,
+   -81.1,
+   19.4
+  ],
+  "area": 1350,
+  "fauna": 389887,
+  "flora": 11762,
+  "biomas": {
+   "2": 73.3,
+   "14": 26.7
+  },
+  "inat": 7488
+ },
+ "BM": {
+  "nome": "Bermuda",
+  "continente": "North America",
+  "x": -64.8,
+  "y": 32.3,
+  "caixa": [
+   -64.9,
+   32.3,
+   -64.7,
+   32.4
+  ],
+  "area": 322,
+  "fauna": 585817,
+  "flora": 36504,
+  "biomas": {
+   "3": 100
+  },
+  "inat": 8638
+ },
+ "VG": {
+  "nome": "British Virgin Islands",
+  "continente": "North America",
+  "x": -64.6,
+  "y": 18.4,
+  "caixa": [
+   -64.7,
+   18.4,
+   -64.5,
+   18.4
+  ],
+  "area": 814,
+  "fauna": 68989,
+  "flora": 8932,
+  "biomas": {
+   "1": 25,
+   "13": 75
+  },
+  "inat": 10318
+ },
+ "TC": {
+  "nome": "Turks and Caicos Islands",
+  "continente": "North America",
+  "x": -71.8,
+  "y": 21.8,
+  "caixa": [
+   -71.8,
+   21.8,
+   -71.6,
+   21.9
+  ],
+  "area": 1330,
+  "fauna": 101900,
+  "flora": 6676,
+  "biomas": {
+   "3": 76.9,
+   "14": 23.1
+  },
+  "inat": 7315
+ },
+ "MS": {
+  "nome": "Montserrat",
+  "continente": "North America",
+  "x": -62.2,
+  "y": 16.7,
+  "caixa": [
+   -62.2,
+   16.7,
+   -62.1,
+   16.8
+  ],
+  "area": 274,
+  "fauna": 54274,
+  "flora": 7386,
+  "biomas": {
+   "2": 100
+  },
+  "inat": 10304
+ },
+ "JE": {
+  "nome": "Jersey",
+  "continente": "Europe",
+  "x": -2.1,
+  "y": 49.2,
+  "caixa": [
+   -2.2,
+   49.2,
+   -2,
+   49.3
+  ],
+  "area": 499,
+  "fauna": 218062,
+  "flora": 16717,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 10296
+ },
+ "GG": {
+  "nome": "Guernsey",
+  "continente": "Europe",
+  "x": -2.6,
+  "y": 49.5,
+  "caixa": [
+   -2.6,
+   49.4,
+   -2.5,
+   49.5
+  ],
+  "area": 248,
+  "fauna": 326897,
+  "flora": 13002,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 10291
+ },
+ "IM": {
+  "nome": "Isle of Man",
+  "continente": "Europe",
+  "x": -4.5,
+  "y": 54.2,
+  "caixa": [
+   -4.8,
+   54.1,
+   -4.3,
+   54.4
+  ],
+  "area": 893,
+  "fauna": 1329004,
+  "flora": 578221,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 10294
+ },
+ "GB": {
+  "nome": "United Kingdom",
+  "continente": "Europe",
+  "x": -2.1,
+  "y": 54.4,
+  "caixa": [
+   -6.1,
+   50,
+   1.7,
+   58.6
+  ],
+  "area": 259726,
+  "fauna": 170486138,
+  "flora": 91601158,
+  "biomas": {
+   "4": 92.1,
+   "5": 7.9
+  },
+  "inat": 6857
+ },
+ "AE": {
+  "nome": "United Arab Emirates",
+  "continente": "Asia",
+  "x": 54.5,
+  "y": 23.5,
+  "caixa": [
+   51.6,
+   22.6,
+   56.4,
+   26.1
+  ],
+  "area": 69917,
+  "fauna": 1994077,
+  "flora": 16077,
+  "biomas": {
+   "8": 5.2,
+   "13": 94.8
+  },
+  "inat": 7359
+ },
+ "UA": {
+  "nome": "Ukraine",
+  "continente": "Europe",
+  "x": 32.1,
+  "y": 49.7,
+  "caixa": [
+   22.1,
+   45.2,
+   40.1,
+   52.4
+  ],
+  "area": 559339,
+  "fauna": 3008679,
+  "flora": 2136699,
+  "biomas": {
+   "4": 54.3,
+   "5": 5.5,
+   "8": 40.3
+  },
+  "inat": 8860
+ },
+ "UG": {
+  "nome": "Uganda",
+  "continente": "Africa",
+  "x": 32.9,
+  "y": 2,
+  "caixa": [
+   29.6,
+   -1.5,
+   35,
+   4.2
+  ],
+  "area": 233495,
+  "fauna": 2493286,
+  "flora": 158675,
+  "biomas": {
+   "1": 10.3,
+   "7": 89.3,
+   "10": 0.4
+  },
+  "inat": 6968
+ },
+ "TM": {
+  "nome": "Turkmenistan",
+  "continente": "Asia",
+  "x": 58.7,
+  "y": 39.9,
+  "caixa": [
+   52.5,
+   35.2,
+   66.6,
+   42.8
+  ],
+  "area": 473932,
+  "fauna": 24815,
+  "flora": 37038,
+  "biomas": {
+   "8": 0.8,
+   "10": 7.6,
+   "13": 91.6
+  },
+  "inat": 7351
+ },
+ "TR": {
+  "nome": "Türkiye",
+  "continente": "Asia",
+  "x": 34.5,
+  "y": 39.3,
+  "caixa": [
+   26.1,
+   35.8,
+   44.8,
+   42.1
+  ],
+  "area": 784734,
+  "fauna": 3841505,
+  "flora": 662073,
+  "biomas": {
+   "4": 34.8,
+   "5": 15.6,
+   "8": 13.9,
+   "12": 35.7
+  },
+  "inat": 7183
+ },
+ "TN": {
+  "nome": "Tunisia",
+  "continente": "Africa",
+  "x": 9,
+  "y": 33.7,
+  "caixa": [
+   7.5,
+   30.2,
+   11.5,
+   37.3
+  ],
+  "area": 156254,
+  "fauna": 213205,
+  "flora": 75841,
+  "biomas": {
+   "9": 8.2,
+   "12": 52.1,
+   "13": 39.7
+  },
+  "inat": 7312
+ },
+ "TT": {
+  "nome": "Trinidad and Tobago",
+  "continente": "North America",
+  "x": -60.9,
+  "y": 11,
+  "caixa": [
+   -61.9,
+   10.1,
+   -60.9,
+   10.8
+  ],
+  "area": 6668,
+  "fauna": 1153940,
+  "flora": 93030,
+  "biomas": {
+   "1": 84.1,
+   "2": 11.6,
+   "14": 4.3
+  },
+  "inat": 7375
+ },
+ "TO": {
+  "nome": "Tonga",
+  "continente": "Oceania",
+  "x": -175.2,
+  "y": -21.2,
+  "caixa": [
+   -175.4,
+   -21.3,
+   -175.1,
+   -21.1
+  ],
+  "area": 1252,
+  "fauna": 136611,
+  "flora": 25218,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7841
+ },
+ "TG": {
+  "nome": "Togo",
+  "continente": "Africa",
+  "x": 1.1,
+  "y": 8.8,
+  "caixa": [
+   -0.1,
+   6.1,
+   1.8,
+   11.1
+  ],
+  "area": 50528,
+  "fauna": 62235,
+  "flora": 71630,
+  "biomas": {
+   "1": 7.3,
+   "7": 92.7
+  },
+  "inat": 8516
+ },
+ "TL": {
+  "nome": "Timor-Leste",
+  "continente": "Asia",
+  "x": 125.9,
+  "y": -8.8,
+  "caixa": [
+   124.9,
+   -9.5,
+   127.3,
+   -8.3
+  ],
+  "area": 16801,
+  "fauna": 102900,
+  "flora": 9348,
+  "biomas": {
+   "2": 100
+  },
+  "inat": 10314
+ },
+ "TH": {
+  "nome": "Thailand",
+  "continente": "Asia",
+  "x": 101.1,
+  "y": 15.5,
+  "caixa": [
+   97.4,
+   5.6,
+   105.6,
+   20.4
+  ],
+  "area": 509674,
+  "fauna": 7218596,
+  "flora": 471767,
+  "biomas": {
+   "1": 57.5,
+   "2": 40,
+   "14": 2.5
+  },
+  "inat": 6967
+ },
+ "TZ": {
+  "nome": "Tanzania",
+  "continente": "Africa",
+  "x": 35,
+  "y": -6.1,
+  "caixa": [
+   29.3,
+   -11.7,
+   40.5,
+   -1
+  ],
+  "area": 944010,
+  "fauna": 2606999,
+  "flora": 700291,
+  "biomas": {
+   "1": 8.2,
+   "7": 81.6,
+   "9": 6.7,
+   "10": 3.3
+  },
+  "inat": 7144
+ },
+ "TJ": {
+  "nome": "Tajikistan",
+  "continente": "Asia",
+  "x": 72.6,
+  "y": 38.2,
+  "caixa": [
+   67.3,
+   36.7,
+   75.1,
+   41
+  ],
+  "area": 138500,
+  "fauna": 81377,
+  "flora": 64878,
+  "biomas": {
+   "8": 46.1,
+   "10": 50.6,
+   "11": 1,
+   "13": 2.3
+  },
+  "inat": 8435
+ },
+ "TW": {
+  "nome": "Taiwan",
+  "continente": "Asia",
+  "x": 120.9,
+  "y": 23.7,
+  "caixa": [
+   120.1,
+   21.9,
+   121.9,
+   25.3
+  ],
+  "area": 40294,
+  "fauna": 21425504,
+  "flora": 2291929,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7887
+ },
+ "SY": {
+  "nome": "Syria",
+  "continente": "Asia",
+  "x": 38.3,
+  "y": 35,
+  "caixa": [
+   35.8,
+   32.3,
+   42.4,
+   37.3
+  ],
+  "area": 185006,
+  "fauna": 41628,
+  "flora": 119849,
+  "biomas": {
+   "8": 51,
+   "12": 24.9,
+   "13": 24.2
+  },
+  "inat": 8207
+ },
+ "CH": {
+  "nome": "Switzerland",
+  "continente": "Europe",
+  "x": 7.5,
+  "y": 46.7,
+  "caixa": [
+   6,
+   45.8,
+   10.5,
+   47.8
+  ],
+  "area": 36280,
+  "fauna": 35440887,
+  "flora": 18153903,
+  "biomas": {
+   "4": 45.1,
+   "5": 54.9
+  },
+  "inat": 7236
+ },
+ "SE": {
+  "nome": "Sweden",
+  "continente": "Europe",
+  "x": 19,
+  "y": 65.9,
+  "caixa": [
+   11.1,
+   55.3,
+   24.2,
+   69
+  ],
+  "area": 447723,
+  "fauna": 122692907,
+  "flora": 27185172,
+  "biomas": {
+   "4": 30.7,
+   "6": 57.6,
+   "11": 11.7
+  },
+  "inat": 7599
+ },
+ "SZ": {
+  "nome": "Eswatini",
+  "continente": "Africa",
+  "x": 31.5,
+  "y": -26.5,
+  "caixa": [
+   30.8,
+   -27.3,
+   32.1,
+   -25.7
+  ],
+  "area": 14694,
+  "fauna": 408439,
+  "flora": 56703,
+  "biomas": {
+   "1": 15.7,
+   "7": 71.5,
+   "10": 12.8
+  },
+  "inat": 7143
+ },
+ "SR": {
+  "nome": "Suriname",
+  "continente": "South America",
+  "x": -55.9,
+  "y": 4.1,
+  "caixa": [
+   -58.1,
+   1.8,
+   -54,
+   6
+  ],
+  "area": 140959,
+  "fauna": 645054,
+  "flora": 160189,
+  "biomas": {
+   "1": 96.4,
+   "7": 0.2,
+   "14": 3.4
+  },
+  "inat": 7827
+ },
+ "SS": {
+  "nome": "South Sudan",
+  "continente": "Africa",
+  "x": 30.4,
+  "y": 7.2,
+  "caixa": [
+   24.1,
+   3.5,
+   35.3,
+   12.2
+  ],
+  "area": 611905,
+  "fauna": 33363,
+  "flora": 4207,
+  "biomas": {
+   "1": 0.3,
+   "7": 69.9,
+   "9": 29.8
+  },
+  "inat": 51754
+ },
+ "SD": {
+  "nome": "Sudan",
+  "continente": "Africa",
+  "x": 29.3,
+  "y": 16.3,
+  "caixa": [
+   21.8,
+   8.7,
+   38.6,
+   22.2
+  ],
+  "area": 1855022,
+  "fauna": 113042,
+  "flora": 80233,
+  "biomas": {
+   "7": 70.9,
+   "13": 28.9
+  },
+  "inat": 7064
+ },
+ "LK": {
+  "nome": "Sri Lanka",
+  "continente": "Asia",
+  "x": 80.7,
+  "y": 7.6,
+  "caixa": [
+   79.7,
+   5.9,
+   81.9,
+   9.8
+  ],
+  "area": 71078,
+  "fauna": 2763234,
+  "flora": 233205,
+  "biomas": {
+   "1": 25.5,
+   "2": 70.6,
+   "13": 3.9
+  },
+  "inat": 7077
+ },
+ "ES": {
+  "nome": "Spain",
+  "continente": "Europe",
+  "x": -3.5,
+  "y": 40.1,
+  "caixa": [
+   -9.2,
+   36,
+   3.3,
+   43.8
+  ],
+  "area": 512810,
+  "fauna": 63625974,
+  "flora": 21640597,
+  "biomas": {
+   "4": 14.6,
+   "12": 85.4
+  },
+  "inat": 6774
+ },
+ "KR": {
+  "nome": "South Korea",
+  "continente": "Asia",
+  "x": 128.1,
+  "y": 36.4,
+  "caixa": [
+   126.2,
+   34.3,
+   129.6,
+   38.6
+  ],
+  "area": 104962,
+  "fauna": 5995860,
+  "flora": 2277522,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 6891
+ },
+ "ZA": {
+  "nome": "South Africa",
+  "continente": "Africa",
+  "x": 23.7,
+  "y": -29.7,
+  "caixa": [
+   16.4,
+   -34.8,
+   32.9,
+   -22.1
+  ],
+  "area": 1217365,
+  "fauna": 44232988,
+  "flora": 4538663,
+  "biomas": {
+   "1": 2.3,
+   "7": 25.4,
+   "10": 18.5,
+   "12": 7.7,
+   "13": 45.9,
+   "14": 0.1
+  },
+  "inat": 6986
+ },
+ "SO": {
+  "nome": "Somalia",
+  "continente": "Africa",
+  "x": 45.2,
+  "y": 3.6,
+  "caixa": [
+   41,
+   -1.7,
+   51.4,
+   12
+  ],
+  "area": 474825,
+  "fauna": 49503,
+  "flora": 47849,
+  "biomas": {
+   "1": 12.6,
+   "7": 74.5,
+   "13": 12.6,
+   "14": 0.3
+  },
+  "inat": 7218
+ },
+ "SB": {
+  "nome": "Solomon Islands",
+  "continente": "Oceania",
+  "x": 159.2,
+  "y": -8,
+  "caixa": [
+   159.6,
+   -9.9,
+   160.8,
+   -9.3
+  ],
+  "area": 40277,
+  "fauna": 274902,
+  "flora": 158345,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7081
+ },
+ "SK": {
+  "nome": "Slovakia",
+  "continente": "Europe",
+  "x": 19,
+  "y": 48.7,
+  "caixa": [
+   16.9,
+   47.8,
+   22.5,
+   49.6
+  ],
+  "area": 45006,
+  "fauna": 885650,
+  "flora": 3825549,
+  "biomas": {
+   "4": 70.1,
+   "5": 29.9
+  },
+  "inat": 8267
+ },
+ "SI": {
+  "nome": "Slovenia",
+  "continente": "Europe",
+  "x": 14.9,
+  "y": 46.1,
+  "caixa": [
+   13.4,
+   45.4,
+   16.5,
+   46.9
+  ],
+  "area": 16951,
+  "fauna": 665664,
+  "flora": 321473,
+  "biomas": {
+   "4": 73.8,
+   "5": 17.1,
+   "12": 9.1
+  },
+  "inat": 8228
+ },
+ "SG": {
+  "nome": "Singapore",
+  "continente": "Asia",
+  "x": 103.8,
+  "y": 1.4,
+  "caixa": [
+   103.7,
+   1.3,
+   104,
+   1.4
+  ],
+  "area": 572,
+  "fauna": 2293988,
+  "flora": 77223,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 6734
+ },
+ "SL": {
+  "nome": "Sierra Leone",
+  "continente": "Africa",
+  "x": -11.8,
+  "y": 8.6,
+  "caixa": [
+   -13.3,
+   6.9,
+   -10.3,
+   10
+  ],
+  "area": 69986,
+  "fauna": 95497,
+  "flora": 62705,
+  "biomas": {
+   "1": 67.4,
+   "7": 23.5,
+   "14": 9
+  },
+  "inat": 7487
+ },
+ "SC": {
+  "nome": "Seychelles",
+  "continente": "Oceans",
+  "x": 55.5,
+  "y": -4.7,
+  "caixa": [
+   55.4,
+   -4.8,
+   55.5,
+   -4.6
+  ],
+  "area": 380,
+  "fauna": 290961,
+  "flora": 111320,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 8358
+ },
+ "RS": {
+  "nome": "Serbia",
+  "continente": "Europe",
+  "x": 20.8,
+  "y": 44.2,
+  "caixa": [
+   18.8,
+   42.2,
+   23,
+   46.2
+  ],
+  "area": 71588,
+  "fauna": 1955793,
+  "flora": 58723,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 7147
+ },
+ "SN": {
+  "nome": "Senegal",
+  "continente": "Africa",
+  "x": -14.8,
+  "y": 15.1,
+  "caixa": [
+   -17.5,
+   12.3,
+   -11.4,
+   16.7
+  ],
+  "area": 189156,
+  "fauna": 710230,
+  "flora": 150394,
+  "biomas": {
+   "7": 99.1,
+   "14": 0.9
+  },
+  "inat": 6845
+ },
+ "SA": {
+  "nome": "Saudi Arabia",
+  "continente": "Asia",
+  "x": 44.7,
+  "y": 23.8,
+  "caixa": [
+   34.6,
+   16.4,
+   55.6,
+   32.1
+  ],
+  "area": 1934340,
+  "fauna": 463977,
+  "flora": 57777,
+  "biomas": {
+   "7": 1.2,
+   "13": 98.5,
+   "14": 0.4
+  },
+  "inat": 7358
+ },
+ "ST": {
+  "nome": "São Tomé and Príncipe",
+  "continente": "Africa",
+  "x": 7,
+  "y": 1,
+  "caixa": [
+   6.5,
+   0,
+   6.8,
+   0.4
+  ],
+  "area": 1814,
+  "fauna": 146377,
+  "flora": 31937,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 9173
+ },
+ "SM": {
+  "nome": "San Marino",
+  "continente": "Europe",
+  "x": 12.4,
+  "y": 43.9,
+  "caixa": [
+   12.4,
+   43.9,
+   12.5,
+   44
+  ],
+  "area": 275,
+  "fauna": 4596,
+  "flora": 1169,
+  "biomas": {
+   "12": 100
+  },
+  "inat": 10310
+ },
+ "WS": {
+  "nome": "Samoa",
+  "continente": "Oceania",
+  "x": -172.4,
+  "y": -13.6,
+  "caixa": [
+   -172.8,
+   -13.8,
+   -172.2,
+   -13.5
+  ],
+  "area": 4267,
+  "fauna": 56044,
+  "flora": 47309,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 8504
+ },
+ "VC": {
+  "nome": "Saint Vincent and Grenadines",
+  "continente": "North America",
+  "x": -61.3,
+  "y": 13.1,
+  "caixa": [
+   -61.3,
+   13.1,
+   -61.1,
+   13.4
+  ],
+  "area": 1116,
+  "fauna": 69340,
+  "flora": 12426,
+  "biomas": {
+   "1": 18.2,
+   "2": 36.3,
+   "13": 9.1,
+   "14": 36.4
+  },
+  "inat": 10317
+ },
+ "LC": {
+  "nome": "Saint Lucia",
+  "continente": "North America",
+  "x": -61,
+  "y": 13.9,
+  "caixa": [
+   -61.1,
+   13.7,
+   -60.9,
+   14.1
+  ],
+  "area": 1205,
+  "fauna": 119855,
+  "flora": 8947,
+  "biomas": {
+   "2": 88.9,
+   "13": 11.1
+  },
+  "inat": 10300
+ },
+ "KN": {
+  "nome": "Saint Kitts and Nevis",
+  "continente": "North America",
+  "x": -62.8,
+  "y": 17.3,
+  "caixa": [
+   -62.8,
+   17.2,
+   -62.6,
+   17.4
+  ],
+  "area": 912,
+  "fauna": 50361,
+  "flora": 10052,
+  "biomas": {
+   "1": 62.5,
+   "13": 12.5,
+   "14": 25
+  },
+  "inat": 10297
+ },
+ "RW": {
+  "nome": "Rwanda",
+  "continente": "Africa",
+  "x": 30.1,
+  "y": -1.9,
+  "caixa": [
+   28.9,
+   -2.8,
+   30.9,
+   -1.1
+  ],
+  "area": 24627,
+  "fauna": 433187,
+  "flora": 70298,
+  "biomas": {
+   "1": 40.3,
+   "7": 58.5,
+   "10": 1.2
+  },
+  "inat": 7142
+ },
+ "RU": {
+  "nome": "Russia",
+  "continente": "Europe",
+  "x": 44.7,
+  "y": 58.2,
+  "caixa": [
+   27.4,
+   41.2,
+   180,
+   77.7
+  ],
+  "area": 16969869,
+  "fauna": 9863693,
+  "flora": 10043852,
+  "biomas": {
+   "4": 10.2,
+   "5": 2.8,
+   "6": 56.2,
+   "8": 8.8,
+   "9": 0.2,
+   "10": 0.4,
+   "11": 20.7,
+   "13": 0.6
+  },
+  "inat": 7161
+ },
+ "RO": {
+  "nome": "Romania",
+  "continente": "Europe",
+  "x": 25,
+  "y": 45.7,
+  "caixa": [
+   20.2,
+   43.7,
+   29.7,
+   48.3
+  ],
+  "area": 236091,
+  "fauna": 1422437,
+  "flora": 398154,
+  "biomas": {
+   "4": 68,
+   "5": 20.9,
+   "8": 11.2
+  },
+  "inat": 8858
+ },
+ "QA": {
+  "nome": "Qatar",
+  "continente": "Asia",
+  "x": 51.1,
+  "y": 25.2,
+  "caixa": [
+   50.8,
+   24.6,
+   51.6,
+   26.2
+  ],
+  "area": 12781,
+  "fauna": 122450,
+  "flora": 10483,
+  "biomas": {},
+  "inat": 7357
+ },
+ "PT": {
+  "nome": "Portugal",
+  "continente": "Europe",
+  "x": -8.3,
+  "y": 39.6,
+  "caixa": [
+   -9.5,
+   37,
+   -6.2,
+   42.1
+  ],
+  "area": 100947,
+  "fauna": 16884908,
+  "flora": 5820635,
+  "biomas": {
+   "4": 20,
+   "12": 80
+  },
+  "inat": 7122
+ },
+ "PL": {
+  "nome": "Poland",
+  "continente": "Europe",
+  "x": 19.5,
+  "y": 52,
+  "caixa": [
+   14.1,
+   49,
+   24.1,
+   54.8
+  ],
+  "area": 313170,
+  "fauna": 11939335,
+  "flora": 7093497,
+  "biomas": {
+   "4": 93.7,
+   "5": 6.3
+  },
+  "inat": 7800
+ },
+ "PH": {
+  "nome": "Philippines",
+  "continente": "Asia",
+  "x": 122.5,
+  "y": 11.2,
+  "caixa": [
+   119.8,
+   12.6,
+   124.1,
+   18.6
+  ],
+  "area": 350282,
+  "fauna": 2800143,
+  "flora": 743715,
+  "biomas": {
+   "1": 97.3,
+   "3": 2.7
+  },
+  "inat": 6873
+ },
+ "PE": {
+  "nome": "Peru",
+  "continente": "South America",
+  "x": -72.9,
+  "y": -13,
+  "caixa": [
+   -81.3,
+   -18.3,
+   -68.7,
+   0
+  ],
+  "area": 1281347,
+  "fauna": 8839987,
+  "flora": 1888434,
+  "biomas": {
+   "1": 70.1,
+   "2": 3.4,
+   "10": 11,
+   "13": 15.5
+  },
+  "inat": 7513
+ },
+ "PY": {
+  "nome": "Paraguay",
+  "continente": "South America",
+  "x": -60.1,
+  "y": -21.7,
+  "caixa": [
+   -62.7,
+   -27.6,
+   -54.2,
+   -19.3
+  ],
+  "area": 388780,
+  "fauna": 1155785,
+  "flora": 434969,
+  "biomas": {
+   "1": 20.4,
+   "7": 78.9,
+   "9": 0.7
+  },
+  "inat": 7254
+ },
+ "PG": {
+  "nome": "Papua New Guinea",
+  "continente": "Oceania",
+  "x": 143.9,
+  "y": -5.7,
+  "caixa": [
+   140.9,
+   -10.7,
+   150.8,
+   -2.6
+  ],
+  "area": 497969,
+  "fauna": 1456002,
+  "flora": 901826,
+  "biomas": {
+   "1": 92.8,
+   "7": 4.3,
+   "10": 1.9,
+   "14": 1.1
+  },
+  "inat": 7013
+ },
+ "PA": {
+  "nome": "Panama",
+  "continente": "North America",
+  "x": -80.4,
+  "y": 8.7,
+  "caixa": [
+   -83,
+   7.2,
+   -77.2,
+   9.6
+  ],
+  "area": 80381,
+  "fauna": 7462942,
+  "flora": 509275,
+  "biomas": {
+   "1": 77.5,
+   "2": 6.9,
+   "14": 15.6
+  },
+  "inat": 7003
+ },
+ "PW": {
+  "nome": "Palau",
+  "continente": "Oceania",
+  "x": 134.6,
+  "y": 7.5,
+  "caixa": [
+   134.5,
+   7.4,
+   134.7,
+   7.7
+  ],
+  "area": 947,
+  "fauna": 252938,
+  "flora": 26870,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7320
+ },
+ "PK": {
+  "nome": "Pakistan",
+  "continente": "Asia",
+  "x": 68.5,
+  "y": 29.3,
+  "caixa": [
+   60.8,
+   23.8,
+   77,
+   37
+  ],
+  "area": 855169,
+  "fauna": 795373,
+  "flora": 229328,
+  "biomas": {
+   "3": 1.3,
+   "4": 0.6,
+   "5": 4.2,
+   "9": 0.4,
+   "10": 13.1,
+   "13": 80.3
+  },
+  "inat": 7076
+ },
+ "OM": {
+  "nome": "Oman",
+  "continente": "Asia",
+  "x": 57.3,
+  "y": 22.1,
+  "caixa": [
+   52,
+   16.6,
+   59.8,
+   25
+  ],
+  "area": 324794,
+  "fauna": 607685,
+  "flora": 35547,
+  "biomas": {
+   "7": 5.5,
+   "8": 35.9,
+   "13": 58.6
+  },
+  "inat": 7356
+ },
+ "NO": {
+  "nome": "Norway",
+  "continente": "Europe",
+  "x": 9.7,
+  "y": 61.4,
+  "caixa": [
+   4.9,
+   58,
+   31,
+   71.1
+  ],
+  "area": 417901,
+  "fauna": 51838923,
+  "flora": 10550990,
+  "biomas": {
+   "4": 2,
+   "5": 5.7,
+   "6": 22.4,
+   "11": 69.9
+  },
+  "inat": 7016
+ },
+ "KP": {
+  "nome": "North Korea",
+  "continente": "Asia",
+  "x": 126.4,
+  "y": 39.9,
+  "caixa": [
+   124.3,
+   37.7,
+   130.7,
+   43
+  ],
+  "area": 124889,
+  "fauna": 19406,
+  "flora": 62771,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 8432
+ },
+ "NG": {
+  "nome": "Nigeria",
+  "continente": "Africa",
+  "x": 7.5,
+  "y": 9.4,
+  "caixa": [
+   2.7,
+   4.3,
+   14.6,
+   13.9
+  ],
+  "area": 903733,
+  "fauna": 1002904,
+  "flora": 252313,
+  "biomas": {
+   "1": 13.7,
+   "7": 83,
+   "10": 1.4,
+   "14": 1.9
+  },
+  "inat": 7141
+ },
+ "NE": {
+  "nome": "Niger",
+  "continente": "Africa",
+  "x": 9.5,
+  "y": 17.4,
+  "caixa": [
+   0.2,
+   11.7,
+   16,
+   23.5
+  ],
+  "area": 1177172,
+  "fauna": 36079,
+  "flora": 76290,
+  "biomas": {
+   "7": 55.3,
+   "13": 44.7
+  },
+  "inat": 8515
+ },
+ "NI": {
+  "nome": "Nicaragua",
+  "continente": "North America",
+  "x": -85.1,
+  "y": 12.7,
+  "caixa": [
+   -87.7,
+   10.7,
+   -83.2,
+   15
+  ],
+  "area": 129334,
+  "fauna": 1592110,
+  "flora": 323509,
+  "biomas": {
+   "1": 53.3,
+   "2": 18,
+   "3": 10,
+   "7": 12.3,
+   "14": 6.4
+  },
+  "inat": 6925
+ },
+ "NZ": {
+  "nome": "New Zealand",
+  "continente": "Oceania",
+  "x": 172.8,
+  "y": -39.8,
+  "caixa": [
+   166.5,
+   -46.6,
+   174.4,
+   -40.5
+  ],
+  "area": 289980,
+  "fauna": 12673228,
+  "flora": 4834520,
+  "biomas": {
+   "4": 65.6,
+   "8": 18.5,
+   "10": 15.4,
+   "11": 0.4
+  },
+  "inat": 6803
+ },
+ "NU": {
+  "nome": "Niue",
+  "continente": "Oceania",
+  "x": -169.9,
+  "y": -19,
+  "caixa": [
+   -169.9,
+   -19.1,
+   -169.8,
+   -19
+  ],
+  "area": 631,
+  "fauna": 20253,
+  "flora": 8945,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10307
+ },
+ "CK": {
+  "nome": "Cook Islands",
+  "continente": "Oceania",
+  "x": -159.8,
+  "y": -21.2,
+  "caixa": [
+   -159.8,
+   -21.2,
+   -159.7,
+   -21.2
+  ],
+  "area": 178,
+  "fauna": 58184,
+  "flora": 23947,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10288
+ },
+ "NL": {
+  "nome": "Netherlands",
+  "continente": "Europe",
+  "x": 5.6,
+  "y": 52.4,
+  "caixa": [
+   3.4,
+   50.8,
+   7.2,
+   53.4
+  ],
+  "area": 37992,
+  "fauna": 111740817,
+  "flora": 35314140,
+  "biomas": {
+   "2": 0.5,
+   "4": 97.8,
+   "13": 1.2,
+   "14": 0.5
+  },
+  "inat": 7506
+ },
+ "AW": {
+  "nome": "Aruba",
+  "continente": "North America",
+  "x": -70,
+  "y": 12.5,
+  "caixa": [
+   -70.1,
+   12.4,
+   -69.9,
+   12.6
+  ],
+  "area": 559,
+  "fauna": 282432,
+  "flora": 9755,
+  "biomas": {
+   "13": 50,
+   "14": 50
+  },
+  "inat": 8359
+ },
+ "CW": {
+  "nome": "Curaçao",
+  "continente": "North America",
+  "x": -68.9,
+  "y": 12.1,
+  "caixa": [
+   -69.2,
+   12,
+   -68.8,
+   12.4
+  ],
+  "area": 746,
+  "fauna": 345424,
+  "flora": 45426,
+  "biomas": {
+   "13": 85.7,
+   "14": 14.3
+  },
+  "inat": 10408
+ },
+ "NP": {
+  "nome": "Nepal",
+  "continente": "Asia",
+  "x": 83.6,
+  "y": 28.3,
+  "caixa": [
+   80.1,
+   26.4,
+   88.2,
+   30.4
+  ],
+  "area": 138631,
+  "fauna": 1870656,
+  "flora": 278300,
+  "biomas": {
+   "1": 13,
+   "3": 22.6,
+   "4": 6.9,
+   "5": 24.6,
+   "7": 17.6,
+   "10": 14.6,
+   "11": 0.7
+  },
+  "inat": 7335
+ },
+ "NR": {
+  "nome": "Nauru",
+  "continente": "Oceania",
+  "x": 166.9,
+  "y": -0.5,
+  "caixa": [
+   166.9,
+   -0.6,
+   167,
+   -0.5
+  ],
+  "area": 191,
+  "fauna": 4543,
+  "flora": 898,
+  "biomas": {},
+  "inat": 10308
+ },
+ "NA": {
+  "nome": "Namibia",
+  "continente": "Africa",
+  "x": 17.1,
+  "y": -20.6,
+  "caixa": [
+   11.7,
+   -28.9,
+   25.3,
+   -17
+  ],
+  "area": 826936,
+  "fauna": 2427724,
+  "flora": 221120,
+  "biomas": {
+   "7": 35.2,
+   "9": 2,
+   "13": 62.8
+  },
+  "inat": 7140
+ },
+ "MZ": {
+  "nome": "Mozambique",
+  "continente": "Africa",
+  "x": 37.8,
+  "y": -13.9,
+  "caixa": [
+   30.2,
+   -26.9,
+   40.8,
+   -10.5
+  ],
+  "area": 804641,
+  "fauna": 852672,
+  "flora": 150648,
+  "biomas": {
+   "1": 18.7,
+   "7": 78.4,
+   "9": 2.9
+  },
+  "inat": 7134
+ },
+ "MA": {
+  "nome": "Morocco",
+  "continente": "Africa",
+  "x": -7.2,
+  "y": 31.7,
+  "caixa": [
+   -17,
+   21.4,
+   -1.1,
+   35.9
+  ],
+  "area": 578543,
+  "fauna": 1693554,
+  "flora": 344186,
+  "biomas": {
+   "12": 56,
+   "13": 44
+  },
+  "inat": 7306
+ },
+ "EH": {
+  "nome": "Western Sahara",
+  "continente": "Africa",
+  "x": -12.6,
+  "y": 24,
+  "caixa": [
+   -17.1,
+   20.8,
+   -8.7,
+   27.7
+  ],
+  "area": 93100,
+  "fauna": 265693,
+  "flora": 1624,
+  "biomas": {
+   "13": 100
+  },
+  "inat": 10321
+ },
+ "ME": {
+  "nome": "Montenegro",
+  "continente": "Europe",
+  "x": 19.1,
+  "y": 42.8,
+  "caixa": [
+   18.4,
+   41.9,
+   20.3,
+   43.5
+  ],
+  "area": 12825,
+  "fauna": 179702,
+  "flora": 49764,
+  "biomas": {
+   "4": 66.3,
+   "12": 33.7
+  },
+  "inat": 8859
+ },
+ "MN": {
+  "nome": "Mongolia",
+  "continente": "Asia",
+  "x": 104.2,
+  "y": 46,
+  "caixa": [
+   87.7,
+   41.6,
+   119.9,
+   52.1
+  ],
+  "area": 1556139,
+  "fauna": 708642,
+  "flora": 119697,
+  "biomas": {
+   "5": 8.8,
+   "6": 2.7,
+   "8": 41.4,
+   "10": 2.2,
+   "13": 44.9
+  },
+  "inat": 7347
+ },
+ "MD": {
+  "nome": "Moldova",
+  "continente": "Europe",
+  "x": 28.5,
+  "y": 47.4,
+  "caixa": [
+   26.6,
+   45.5,
+   30.1,
+   48.5
+  ],
+  "area": 36998,
+  "fauna": 104516,
+  "flora": 24497,
+  "biomas": {
+   "4": 71.4,
+   "8": 28.6
+  },
+  "inat": 10302
+ },
+ "MC": {
+  "nome": "Monaco",
+  "continente": "Europe",
+  "x": 7.4,
+  "y": 43.7,
+  "caixa": [
+   7.4,
+   43.7,
+   7.4,
+   43.8
+  ],
+  "area": 0,
+  "fauna": 12956,
+  "flora": 2264,
+  "biomas": {},
+  "inat": 8227
+ },
+ "MX": {
+  "nome": "Mexico",
+  "continente": "North America",
+  "x": -102.3,
+  "y": 23.9,
+  "caixa": [
+   -117.1,
+   14.5,
+   -86.8,
+   32.7
+  ],
+  "area": 2005682,
+  "fauna": 26789294,
+  "flora": 6990387,
+  "biomas": {
+   "1": 14.4,
+   "2": 18.7,
+   "3": 26.4,
+   "7": 0.9,
+   "12": 0.8,
+   "13": 37.5,
+   "14": 1.3
+  },
+  "inat": 6793
+ },
+ "MU": {
+  "nome": "Mauritius",
+  "continente": "Oceans",
+  "x": 57.6,
+  "y": -20.3,
+  "caixa": [
+   57.3,
+   -20.5,
+   57.8,
+   -20
+  ],
+  "area": 2777,
+  "fauna": 134602,
+  "flora": 44040,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 8357
+ },
+ "MR": {
+  "nome": "Mauritania",
+  "continente": "Africa",
+  "x": -9.7,
+  "y": 19.6,
+  "caixa": [
+   -17.1,
+   14.7,
+   -4.8,
+   27.3
+  ],
+  "area": 1037194,
+  "fauna": 309693,
+  "flora": 24817,
+  "biomas": {
+   "7": 45.2,
+   "9": 0.4,
+   "13": 54.4
+  },
+  "inat": 7133
+ },
+ "MT": {
+  "nome": "Malta",
+  "continente": "Europe",
+  "x": 14.4,
+  "y": 35.9,
+  "caixa": [
+   14.4,
+   35.8,
+   14.6,
+   36
+  ],
+  "area": 773,
+  "fauna": 106097,
+  "flora": 28231,
+  "biomas": {
+   "12": 100
+  },
+  "inat": 8240
+ },
+ "ML": {
+  "nome": "Mali",
+  "continente": "Africa",
+  "x": -2,
+  "y": 18.7,
+  "caixa": [
+   -12.3,
+   10.1,
+   4.2,
+   25
+  ],
+  "area": 1259628,
+  "fauna": 130418,
+  "flora": 84199,
+  "biomas": {
+   "7": 62.1,
+   "9": 3.2,
+   "13": 34.7
+  },
+  "inat": 7846
+ },
+ "MV": {
+  "nome": "Maldives",
+  "continente": "Oceans",
+  "x": 73.5,
+  "y": 4.2,
+  "caixa": [
+   73.5,
+   4.2,
+   73.5,
+   4.2
+  ],
+  "area": 667,
+  "fauna": 82979,
+  "flora": 10260,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 8425
+ },
+ "MY": {
+  "nome": "Malaysia",
+  "continente": "Asia",
+  "x": 113.8,
+  "y": 2.5,
+  "caixa": [
+   109.5,
+   0.9,
+   119.3,
+   7
+  ],
+  "area": 337424,
+  "fauna": 3721583,
+  "flora": 854689,
+  "biomas": {
+   "1": 93.9,
+   "10": 0.3,
+   "14": 5.7
+  },
+  "inat": 7155
+ },
+ "MW": {
+  "nome": "Malawi",
+  "continente": "Africa",
+  "x": 33.6,
+  "y": -13.4,
+  "caixa": [
+   32.7,
+   -17.1,
+   35.9,
+   -9.4
+  ],
+  "area": 130202,
+  "fauna": 379419,
+  "flora": 184813,
+  "biomas": {
+   "7": 88,
+   "9": 4.7,
+   "10": 7.3
+  },
+  "inat": 7113
+ },
+ "MG": {
+  "nome": "Madagascar",
+  "continente": "Africa",
+  "x": 46.7,
+  "y": -18.6,
+  "caixa": [
+   43.3,
+   -25.6,
+   50.5,
+   -12.1
+  ],
+  "area": 612453,
+  "fauna": 2386058,
+  "flora": 1213094,
+  "biomas": {
+   "1": 53.7,
+   "2": 23.5,
+   "13": 21.5,
+   "14": 1.2
+  },
+  "inat": 7783
+ },
+ "MK": {
+  "nome": "North Macedonia",
+  "continente": "Europe",
+  "x": 21.6,
+  "y": 41.6,
+  "caixa": [
+   20.4,
+   40.8,
+   23,
+   42.4
+  ],
+  "area": 23209,
+  "fauna": 178222,
+  "flora": 34415,
+  "biomas": {
+   "4": 80.2,
+   "12": 19.8
+  },
+  "inat": 10303
+ },
+ "LU": {
+  "nome": "Luxembourg",
+  "continente": "Europe",
+  "x": 6.1,
+  "y": 49.7,
+  "caixa": [
+   5.7,
+   49.4,
+   6.5,
+   50.2
+  ],
+  "area": 1726,
+  "fauna": 2446734,
+  "flora": 1667313,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 8147
+ },
+ "LT": {
+  "nome": "Lithuania",
+  "continente": "Europe",
+  "x": 24.1,
+  "y": 55.1,
+  "caixa": [
+   21,
+   53.9,
+   26.8,
+   56.4
+  ],
+  "area": 63148,
+  "fauna": 1419128,
+  "flora": 175987,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 8266
+ },
+ "LI": {
+  "nome": "Liechtenstein",
+  "continente": "Europe",
+  "x": 9.6,
+  "y": 47.1,
+  "caixa": [
+   9.5,
+   47.1,
+   9.6,
+   47.3
+  ],
+  "area": 195,
+  "fauna": 94615,
+  "flora": 56804,
+  "biomas": {
+   "4": 66.6,
+   "5": 33.4
+  },
+  "inat": 8263
+ },
+ "LY": {
+  "nome": "Libya",
+  "continente": "Africa",
+  "x": 18,
+  "y": 26.6,
+  "caixa": [
+   9.3,
+   19.5,
+   25.2,
+   33.2
+  ],
+  "area": 1627162,
+  "fauna": 44386,
+  "flora": 45604,
+  "biomas": {
+   "9": 0.2,
+   "12": 3.9,
+   "13": 95.9
+  },
+  "inat": 7305
+ },
+ "LR": {
+  "nome": "Liberia",
+  "continente": "Africa",
+  "x": -9.5,
+  "y": 6.4,
+  "caixa": [
+   -11.5,
+   4.4,
+   -7.4,
+   8.5
+  ],
+  "area": 93091,
+  "fauna": 141000,
+  "flora": 104443,
+  "biomas": {
+   "1": 99.2,
+   "14": 0.8
+  },
+  "inat": 8514
+ },
+ "LS": {
+  "nome": "Lesotho",
+  "continente": "Africa",
+  "x": 28.2,
+  "y": -29.5,
+  "caixa": [
+   27.1,
+   -30.6,
+   29.4,
+   -28.6
+  ],
+  "area": 32971,
+  "fauna": 111753,
+  "flora": 36751,
+  "biomas": {
+   "7": 48.7,
+   "10": 51.3
+  },
+  "inat": 8489
+ },
+ "LB": {
+  "nome": "Lebanon",
+  "continente": "Asia",
+  "x": 36,
+  "y": 34.1,
+  "caixa": [
+   35.1,
+   33.1,
+   36.6,
+   34.7
+  ],
+  "area": 10931,
+  "fauna": 185890,
+  "flora": 65318,
+  "biomas": {
+   "12": 100
+  },
+  "inat": 10299
+ },
+ "LV": {
+  "nome": "Latvia",
+  "continente": "Europe",
+  "x": 25.5,
+  "y": 57.1,
+  "caixa": [
+   21,
+   55.7,
+   28.2,
+   58.1
+  ],
+  "area": 66446,
+  "fauna": 641773,
+  "flora": 184012,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 8050
+ },
+ "LA": {
+  "nome": "Laos",
+  "continente": "Asia",
+  "x": 102.5,
+  "y": 19.4,
+  "caixa": [
+   100.1,
+   13.9,
+   107.7,
+   22.5
+  ],
+  "area": 236446,
+  "fauna": 265886,
+  "flora": 90699,
+  "biomas": {
+   "1": 84.2,
+   "2": 15.8
+  },
+  "inat": 7001
+ },
+ "KG": {
+  "nome": "Kyrgyzstan",
+  "continente": "Asia",
+  "x": 74.5,
+  "y": 41.7,
+  "caixa": [
+   69.2,
+   39.2,
+   80.2,
+   43.2
+  ],
+  "area": 197483,
+  "fauna": 222174,
+  "flora": 68167,
+  "biomas": {
+   "5": 5.8,
+   "8": 47.3,
+   "10": 45.6,
+   "13": 1.4
+  },
+  "inat": 7346
+ },
+ "KW": {
+  "nome": "Kuwait",
+  "continente": "Asia",
+  "x": 47.3,
+  "y": 29.4,
+  "caixa": [
+   46.5,
+   28.5,
+   48.4,
+   30.1
+  ],
+  "area": 19158,
+  "fauna": 280184,
+  "flora": 9140,
+  "biomas": {
+   "13": 100
+  },
+  "inat": 7355
+ },
+ "XK": {
+  "nome": "Kosovo",
+  "continente": "Europe",
+  "x": 20.9,
+  "y": 42.6,
+  "caixa": [
+   20,
+   41.9,
+   21.8,
+   43.3
+  ],
+  "area": 12165,
+  "fauna": 41733,
+  "flora": 4637,
+  "biomas": {
+   "4": 97.7,
+   "12": 2.3
+  },
+  "inat": 10298
+ },
+ "KI": {
+  "nome": "Kiribati",
+  "continente": "Oceania",
+  "x": -157.4,
+  "y": 1.8,
+  "caixa": [
+   -157.6,
+   1.7,
+   -157.2,
+   2
+  ],
+  "area": 5909,
+  "fauna": 57998,
+  "flora": 14050,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10323
+ },
+ "KE": {
+  "nome": "Kenya",
+  "continente": "Africa",
+  "x": 37.9,
+  "y": 0.5,
+  "caixa": [
+   33.9,
+   -4.7,
+   41.9,
+   5.5
+  ],
+  "area": 604568,
+  "fauna": 5482390,
+  "flora": 368240,
+  "biomas": {
+   "1": 10,
+   "7": 88.9,
+   "10": 1.1
+  },
+  "inat": 7042
+ },
+ "KZ": {
+  "nome": "Kazakhstan",
+  "continente": "Asia",
+  "x": 68.7,
+  "y": 49.1,
+  "caixa": [
+   46.6,
+   40.6,
+   87.3,
+   55.4
+  ],
+  "area": 2741272,
+  "fauna": 507611,
+  "flora": 308653,
+  "biomas": {
+   "5": 0.6,
+   "8": 41.1,
+   "10": 1.5,
+   "13": 56.8
+  },
+  "inat": 7342
+ },
+ "JO": {
+  "nome": "Jordan",
+  "continente": "Asia",
+  "x": 36.4,
+  "y": 30.8,
+  "caixa": [
+   35,
+   29.2,
+   39.3,
+   33.4
+  ],
+  "area": 89998,
+  "fauna": 162545,
+  "flora": 57267,
+  "biomas": {
+   "8": 25.2,
+   "12": 3.8,
+   "13": 71
+  },
+  "inat": 7833
+ },
+ "JP": {
+  "nome": "Japan",
+  "continente": "Asia",
+  "x": 138.4,
+  "y": 36.1,
+  "caixa": [
+   130.9,
+   33.5,
+   142,
+   41.5
+  ],
+  "area": 411363,
+  "fauna": 10505032,
+  "flora": 5276288,
+  "biomas": {
+   "1": 1.7,
+   "4": 85.5,
+   "5": 12.8
+  },
+  "inat": 6737
+ },
+ "JM": {
+  "nome": "Jamaica",
+  "continente": "North America",
+  "x": -77.3,
+  "y": 18.1,
+  "caixa": [
+   -78.3,
+   17.7,
+   -76.2,
+   18.5
+  ],
+  "area": 13068,
+  "fauna": 641094,
+  "flora": 224407,
+  "biomas": {
+   "1": 74.8,
+   "2": 23,
+   "14": 2.2
+  },
+  "inat": 8748
+ },
+ "IT": {
+  "nome": "Italy",
+  "continente": "Europe",
+  "x": 11.1,
+  "y": 44.7,
+  "caixa": [
+   6.6,
+   37.9,
+   18.5,
+   47.1
+  ],
+  "area": 317102,
+  "fauna": 9585758,
+  "flora": 4616905,
+  "biomas": {
+   "4": 22,
+   "5": 15.7,
+   "12": 62.3
+  },
+  "inat": 6973
+ },
+ "IL": {
+  "nome": "Israel",
+  "continente": "Asia",
+  "x": 34.8,
+  "y": 30.9,
+  "caixa": [
+   34.2,
+   29.5,
+   35.9,
+   33.4
+  ],
+  "area": 22059,
+  "fauna": 7671243,
+  "flora": 1770116,
+  "biomas": {
+   "8": 2.2,
+   "12": 38.7,
+   "13": 59.1
+  },
+  "inat": 6815
+ },
+ "PS": {
+  "nome": "Palestinian Territories",
+  "continente": "Asia",
+  "x": 35.3,
+  "y": 32,
+  "caixa": [
+   34.9,
+   31.4,
+   35.6,
+   32.5
+  ],
+  "area": 8189,
+  "fauna": 378732,
+  "flora": 63544,
+  "biomas": {
+   "8": 1,
+   "12": 67.2,
+   "13": 31.8
+  },
+  "inat": 9753
+ },
+ "IE": {
+  "nome": "Ireland",
+  "continente": "Europe",
+  "x": -7.8,
+  "y": 53.1,
+  "caixa": [
+   -10.4,
+   51.5,
+   -6,
+   55.4
+  ],
+  "area": 76432,
+  "fauna": 6756186,
+  "flora": 1028867,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 6718
+ },
+ "IQ": {
+  "nome": "Iraq",
+  "continente": "Asia",
+  "x": 43.3,
+  "y": 33.1,
+  "caixa": [
+   38.8,
+   29.1,
+   48.5,
+   37.4
+  ],
+  "area": 439401,
+  "fauna": 92796,
+  "flora": 88664,
+  "biomas": {
+   "4": 6.8,
+   "8": 8.8,
+   "9": 6.3,
+   "12": 0.3,
+   "13": 77.9
+  },
+  "inat": 8206
+ },
+ "IR": {
+  "nome": "Iran",
+  "continente": "Asia",
+  "x": 54.9,
+  "y": 32.2,
+  "caixa": [
+   44,
+   25.1,
+   63.3,
+   39.8
+  ],
+  "area": 1638803,
+  "fauna": 749893,
+  "flora": 289995,
+  "biomas": {
+   "4": 25.7,
+   "5": 4.4,
+   "8": 4.1,
+   "9": 0.5,
+   "10": 9.4,
+   "13": 56
+  },
+  "inat": 6818
+ },
+ "ID": {
+  "nome": "Indonesia",
+  "continente": "Asia",
+  "x": 101.9,
+  "y": -1,
+  "caixa": [
+   108.9,
+   -4.2,
+   119,
+   4.4
+  ],
+  "area": 2043961,
+  "fauna": 3842118,
+  "flora": 1305923,
+  "biomas": {
+   "1": 90.8,
+   "2": 4,
+   "3": 0.2,
+   "7": 0.4,
+   "10": 0.7,
+   "14": 3.8
+  },
+  "inat": 6966
+ },
+ "IN": {
+  "nome": "India",
+  "continente": "Asia",
+  "x": 79.4,
+  "y": 22.7,
+  "caixa": [
+   68.2,
+   8.1,
+   97.3,
+   35.5
+  ],
+  "area": 3177642,
+  "fauna": 54315236,
+  "flora": 2474118,
+  "biomas": {
+   "1": 35.3,
+   "2": 30.1,
+   "3": 1.4,
+   "4": 3.1,
+   "5": 1.3,
+   "7": 0.4,
+   "9": 0.9,
+   "10": 3.2,
+   "11": 0.2,
+   "13": 24.1,
+   "14": 0.2
+  },
+  "inat": 6681
+ },
+ "IS": {
+  "nome": "Iceland",
+  "continente": "Europe",
+  "x": -18.7,
+  "y": 64.8,
+  "caixa": [
+   -24.5,
+   63.4,
+   -13.6,
+   66.5
+  ],
+  "area": 109851,
+  "fauna": 1870077,
+  "flora": 554136,
+  "biomas": {
+   "6": 100
+  },
+  "inat": 7278
+ },
+ "HU": {
+  "nome": "Hungary",
+  "continente": "Europe",
+  "x": 19.4,
+  "y": 47.1,
+  "caixa": [
+   16.1,
+   45.8,
+   22.9,
+   48.6
+  ],
+  "area": 94707,
+  "fauna": 2288216,
+  "flora": 420883,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 7399
+ },
+ "HN": {
+  "nome": "Honduras",
+  "continente": "North America",
+  "x": -86.9,
+  "y": 14.8,
+  "caixa": [
+   -89.4,
+   13,
+   -83.2,
+   16
+  ],
+  "area": 118260,
+  "fauna": 2659777,
+  "flora": 175954,
+  "biomas": {
+   "1": 24.2,
+   "2": 10.8,
+   "3": 52.4,
+   "7": 8.7,
+   "14": 3.9
+  },
+  "inat": 6929
+ },
+ "HT": {
+  "nome": "Haiti",
+  "continente": "North America",
+  "x": -72.2,
+  "y": 19.3,
+  "caixa": [
+   -74.5,
+   18,
+   -71.6,
+   19.9
+  ],
+  "area": 30080,
+  "fauna": 195853,
+  "flora": 75296,
+  "biomas": {
+   "1": 63.8,
+   "2": 20.6,
+   "3": 14.3,
+   "14": 1.3
+  },
+  "inat": 7526
+ },
+ "GY": {
+  "nome": "Guyana",
+  "continente": "South America",
+  "x": -58.9,
+  "y": 5.1,
+  "caixa": [
+   -61.4,
+   1.2,
+   -56.5,
+   8.5
+  ],
+  "area": 214681,
+  "fauna": 657562,
+  "flora": 283610,
+  "biomas": {
+   "1": 91,
+   "7": 8.7,
+   "14": 0.3
+  },
+  "inat": 8142
+ },
+ "GW": {
+  "nome": "Guinea-Bissau",
+  "continente": "Africa",
+  "x": -14.5,
+  "y": 12.2,
+  "caixa": [
+   -16.7,
+   10.9,
+   -13.7,
+   12.7
+  ],
+  "area": 36805,
+  "fauna": 89137,
+  "flora": 17473,
+  "biomas": {
+   "7": 67.9,
+   "14": 32.1
+  },
+  "inat": 8513
+ },
+ "GN": {
+  "nome": "Guinea",
+  "continente": "Africa",
+  "x": -10,
+  "y": 10.6,
+  "caixa": [
+   -15.1,
+   7.2,
+   -7.7,
+   12.7
+  ],
+  "area": 255140,
+  "fauna": 304473,
+  "flora": 157268,
+  "biomas": {
+   "1": 23.5,
+   "7": 74.7,
+   "14": 1.8
+  },
+  "inat": 8512
+ },
+ "GT": {
+  "nome": "Guatemala",
+  "continente": "North America",
+  "x": -90.5,
+  "y": 15,
+  "caixa": [
+   -92.2,
+   13.7,
+   -88.2,
+   17.8
+  ],
+  "area": 110956,
+  "fauna": 3959280,
+  "flora": 315400,
+  "biomas": {
+   "1": 62.4,
+   "2": 5.2,
+   "3": 26.2,
+   "13": 3.1,
+   "14": 3.1
+  },
+  "inat": 6940
+ },
+ "GD": {
+  "nome": "Grenada",
+  "continente": "North America",
+  "x": -61.7,
+  "y": 12.1,
+  "caixa": [
+   -61.8,
+   12,
+   -61.6,
+   12.2
+  ],
+  "area": 653,
+  "fauna": 146367,
+  "flora": 11570,
+  "biomas": {
+   "2": 100
+  },
+  "inat": 9992
+ },
+ "GR": {
+  "nome": "Greece",
+  "continente": "Europe",
+  "x": 21.7,
+  "y": 39.5,
+  "caixa": [
+   20,
+   36.4,
+   26.6,
+   41.7
+  ],
+  "area": 155742,
+  "fauna": 3597313,
+  "flora": 977236,
+  "biomas": {
+   "4": 8.6,
+   "12": 91.4
+  },
+  "inat": 7094
+ },
+ "GH": {
+  "nome": "Ghana",
+  "continente": "Africa",
+  "x": -1,
+  "y": 7.7,
+  "caixa": [
+   -3.2,
+   4.8,
+   1.2,
+   11.2
+  ],
+  "area": 239690,
+  "fauna": 1350298,
+  "flora": 218974,
+  "biomas": {
+   "1": 31.8,
+   "7": 67.6,
+   "14": 0.6
+  },
+  "inat": 7228
+ },
+ "DE": {
+  "nome": "Germany",
+  "continente": "Europe",
+  "x": 9.7,
+  "y": 51,
+  "caixa": [
+   5.9,
+   47.3,
+   15,
+   54.9
+  ],
+  "area": 357387,
+  "fauna": 46050255,
+  "flora": 36668017,
+  "biomas": {
+   "4": 99.7,
+   "5": 0.3
+  },
+  "inat": 7207
+ },
+ "GE": {
+  "nome": "Georgia",
+  "continente": "Asia",
+  "x": 43.7,
+  "y": 41.9,
+  "caixa": [
+   40,
+   41.1,
+   46.7,
+   43.6
+  ],
+  "area": 71586,
+  "fauna": 1143384,
+  "flora": 177942,
+  "biomas": {
+   "4": 83.6,
+   "8": 8.5,
+   "13": 7.9
+  },
+  "inat": 8857
+ },
+ "GM": {
+  "nome": "Gambia",
+  "continente": "Africa",
+  "x": -15,
+  "y": 13.6,
+  "caixa": [
+   -16.8,
+   13.1,
+   -13.8,
+   13.8
+  ],
+  "area": 14398,
+  "fauna": 857509,
+  "flora": 12168,
+  "biomas": {
+   "7": 86.4,
+   "14": 13.6
+  },
+  "inat": 7063
+ },
+ "GA": {
+  "nome": "Gabon",
+  "continente": "Africa",
+  "x": 11.8,
+  "y": -0.4,
+  "caixa": [
+   8.7,
+   -3.9,
+   14.5,
+   2.3
+  ],
+  "area": 257318,
+  "fauna": 300930,
+  "flora": 659058,
+  "biomas": {
+   "1": 79.1,
+   "7": 18.2,
+   "14": 2.8
+  },
+  "inat": 7112
+ },
+ "FR": {
+  "nome": "France",
+  "continente": "Europe",
+  "x": 2.6,
+  "y": 46.7,
+  "caixa": [
+   -4.8,
+   42.3,
+   8.1,
+   51.1
+  ],
+  "area": 655512,
+  "fauna": 106911764,
+  "flora": 95827215,
+  "biomas": {
+   "1": 13.6,
+   "4": 72.8,
+   "5": 2.5,
+   "12": 10.4,
+   "13": 0.2,
+   "14": 0.4
+  },
+  "inat": 6753
+ },
+ "PM": {
+  "nome": "Saint Pierre and Miquelon",
+  "continente": "North America",
+  "x": -56.3,
+  "y": 47,
+  "caixa": [
+   -56.4,
+   46.8,
+   -56.3,
+   47.1
+  ],
+  "area": 652,
+  "fauna": 88461,
+  "flora": 6442,
+  "biomas": {
+   "6": 100
+  },
+  "inat": 10311
+ },
+ "WF": {
+  "nome": "Wallis and Futuna",
+  "continente": "Oceania",
+  "x": -178.1,
+  "y": -14.3,
+  "caixa": [
+   -178.2,
+   -14.3,
+   -178,
+   -14.2
+  ],
+  "area": 649,
+  "fauna": 45312,
+  "flora": 9884,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7334
+ },
+ "MF": {
+  "nome": "Saint Martin",
+  "continente": "North America",
+  "x": -63,
+  "y": 18.1,
+  "caixa": [
+   -63.1,
+   18.1,
+   -63,
+   18.1
+  ],
+  "area": 90,
+  "fauna": 76012,
+  "flora": 8059,
+  "biomas": {
+   "13": 100
+  },
+  "inat": 51360
+ },
+ "BL": {
+  "nome": "Saint Barthélemy",
+  "continente": "North America",
+  "x": -62.8,
+  "y": 17.9,
+  "caixa": [
+   -62.9,
+   17.9,
+   -62.8,
+   17.9
+  ],
+  "area": 181,
+  "fauna": 28114,
+  "flora": 11893,
+  "biomas": {
+   "14": 100
+  },
+  "inat": 51356
+ },
+ "PF": {
+  "nome": "French Polynesia",
+  "continente": "Oceania",
+  "x": -149.5,
+  "y": -17.6,
+  "caixa": [
+   -149.6,
+   -17.9,
+   -149.2,
+   -17.5
+  ],
+  "area": 8458,
+  "fauna": 524059,
+  "flora": 151086,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 6748
+ },
+ "NC": {
+  "nome": "New Caledonia",
+  "continente": "Oceania",
+  "x": 165.1,
+  "y": -21.1,
+  "caixa": [
+   164,
+   -22.4,
+   167,
+   -20.1
+  ],
+  "area": 23762,
+  "fauna": 780253,
+  "flora": 459656,
+  "biomas": {
+   "1": 86,
+   "2": 14
+  },
+  "inat": 7083
+ },
+ "TF": {
+  "nome": "French Southern Territories",
+  "continente": "Oceans",
+  "x": 69.1,
+  "y": -49.3,
+  "caixa": [
+   68.8,
+   -49.7,
+   70.6,
+   -48.7
+  ],
+  "area": 9424,
+  "fauna": 283310,
+  "flora": 17582,
+  "biomas": {
+   "11": 100
+  },
+  "inat": 9319
+ },
+ "AX": {
+  "nome": "Åland Islands",
+  "continente": "Europe",
+  "x": 19.9,
+  "y": 60.2,
+  "caixa": [
+   19.7,
+   60.1,
+   20.3,
+   60.4
+  ],
+  "area": 1566,
+  "fauna": 1426387,
+  "flora": 364928,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 10282
+ },
+ "FI": {
+  "nome": "Finland",
+  "continente": "Europe",
+  "x": 27.3,
+  "y": 63.3,
+  "caixa": [
+   20.6,
+   59.8,
+   31.5,
+   70.1
+  ],
+  "area": 340275,
+  "fauna": 41251857,
+  "flora": 10851915,
+  "biomas": {
+   "4": 1.3,
+   "6": 97.2,
+   "11": 1.5
+  },
+  "inat": 7020
+ },
+ "FJ": {
+  "nome": "Fiji",
+  "continente": "Oceania",
+  "x": 178,
+  "y": -17.8,
+  "caixa": [
+   177.3,
+   -18.3,
+   178.7,
+   -17.3
+  ],
+  "area": 27970,
+  "fauna": 367912,
+  "flora": 137397,
+  "biomas": {
+   "1": 71.2,
+   "2": 28.8
+  },
+  "inat": 7332
+ },
+ "ET": {
+  "nome": "Ethiopia",
+  "continente": "Africa",
+  "x": 39.1,
+  "y": 8,
+  "caixa": [
+   33,
+   3.5,
+   48,
+   14.9
+  ],
+  "area": 1140055,
+  "fauna": 801708,
+  "flora": 410958,
+  "biomas": {
+   "1": 6.7,
+   "7": 59.2,
+   "9": 1.1,
+   "10": 20.5,
+   "13": 12.5
+  },
+  "inat": 6846
+ },
+ "EE": {
+  "nome": "Estonia",
+  "continente": "Europe",
+  "x": 25.9,
+  "y": 58.7,
+  "caixa": [
+   23.4,
+   57.5,
+   28.2,
+   59.6
+  ],
+  "area": 50251,
+  "fauna": 6121112,
+  "flora": 1803038,
+  "biomas": {
+   "4": 99.9
+  },
+  "inat": 8265
+ },
+ "ER": {
+  "nome": "Eritrea",
+  "continente": "Africa",
+  "x": 38.3,
+  "y": 15.8,
+  "caixa": [
+   36.4,
+   12.4,
+   43.1,
+   18
+  ],
+  "area": 133140,
+  "fauna": 21114,
+  "flora": 17973,
+  "biomas": {
+   "7": 44.5,
+   "10": 16.4,
+   "13": 39.1
+  },
+  "inat": 8208
+ },
+ "GQ": {
+  "nome": "Equatorial Guinea",
+  "continente": "Africa",
+  "x": 9,
+  "y": 2.3,
+  "caixa": [
+   9.4,
+   1,
+   11.3,
+   2.3
+  ],
+  "area": 27874,
+  "fauna": 67231,
+  "flora": 78413,
+  "biomas": {
+   "1": 94.7,
+   "14": 5.3
+  },
+  "inat": 9240
+ },
+ "SV": {
+  "nome": "El Salvador",
+  "continente": "North America",
+  "x": -88.9,
+  "y": 13.7,
+  "caixa": [
+   -90.1,
+   13.2,
+   -87.7,
+   14.4
+  ],
+  "area": 23378,
+  "fauna": 1116698,
+  "flora": 173588,
+  "biomas": {
+   "1": 2.4,
+   "2": 26.2,
+   "3": 64.1,
+   "14": 7.3
+  },
+  "inat": 7563
+ },
+ "EG": {
+  "nome": "Egypt",
+  "continente": "Africa",
+  "x": 29.4,
+  "y": 26.2,
+  "caixa": [
+   24.7,
+   22,
+   36.9,
+   31.7
+  ],
+  "area": 1018839,
+  "fauna": 697809,
+  "flora": 109275,
+  "biomas": {
+   "9": 7.2,
+   "12": 0.3,
+   "13": 92.5
+  },
+  "inat": 7055
+ },
+ "EC": {
+  "nome": "Ecuador",
+  "continente": "South America",
+  "x": -78.2,
+  "y": -1.3,
+  "caixa": [
+   -81,
+   -5,
+   -75.2,
+   1.5
+  ],
+  "area": 267266,
+  "fauna": 10767700,
+  "flora": 1758027,
+  "biomas": {
+   "1": 75.9,
+   "2": 9.4,
+   "9": 0.8,
+   "10": 7.4,
+   "13": 3.8,
+   "14": 2.7
+  },
+  "inat": 7512
+ },
+ "DO": {
+  "nome": "Dominican Republic",
+  "continente": "North America",
+  "x": -70.7,
+  "y": 19.1,
+  "caixa": [
+   -72,
+   17.6,
+   -68.3,
+   19.9
+  ],
+  "area": 54037,
+  "fauna": 824537,
+  "flora": 198907,
+  "biomas": {
+   "1": 59.2,
+   "2": 17.4,
+   "3": 20.9,
+   "9": 0.2,
+   "14": 2.4
+  },
+  "inat": 6931
+ },
+ "DM": {
+  "nome": "Dominica",
+  "continente": "North America",
+  "x": -61.3,
+  "y": 15.5,
+  "caixa": [
+   -61.5,
+   15.2,
+   -61.3,
+   15.6
+  ],
+  "area": 1196,
+  "fauna": 77094,
+  "flora": 41259,
+  "biomas": {
+   "1": 90.9,
+   "13": 9.1
+  },
+  "inat": 9184
+ },
+ "DJ": {
+  "nome": "Djibouti",
+  "continente": "Africa",
+  "x": 42.5,
+  "y": 12,
+  "caixa": [
+   41.8,
+   10.9,
+   43.4,
+   12.7
+  ],
+  "area": 24405,
+  "fauna": 32636,
+  "flora": 4602,
+  "biomas": {
+   "7": 0.4,
+   "13": 96.2,
+   "14": 3.4
+  },
+  "inat": 8511
+ },
+ "GL": {
+  "nome": "Greenland",
+  "continente": "North America",
+  "x": -39.3,
+  "y": 74.3,
+  "caixa": [
+   -72.8,
+   59.8,
+   -11.4,
+   83.6
+  ],
+  "area": 2198789,
+  "fauna": 551505,
+  "flora": 299210,
+  "biomas": {
+   "11": 100
+  },
+  "inat": 7704
+ },
+ "FO": {
+  "nome": "Faroe Islands",
+  "continente": "Europe",
+  "x": -7.1,
+  "y": 62.2,
+  "caixa": [
+   -7.2,
+   62,
+   -6.6,
+   62.3
+  ],
+  "area": 2373,
+  "fauna": 293699,
+  "flora": 42807,
+  "biomas": {
+   "8": 100
+  },
+  "inat": 10290
+ },
+ "DK": {
+  "nome": "Denmark",
+  "continente": "Europe",
+  "x": 9,
+  "y": 56,
+  "caixa": [
+   8.1,
+   54.8,
+   10.9,
+   57.7
+  ],
+  "area": 50863,
+  "fauna": 50310297,
+  "flora": 14244789,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 8051
+ },
+ "CZ": {
+  "nome": "Czechia",
+  "continente": "Europe",
+  "x": 15.4,
+  "y": 49.9,
+  "caixa": [
+   12.1,
+   48.6,
+   18.8,
+   51
+  ],
+  "area": 82040,
+  "fauna": 4580947,
+  "flora": 3776478,
+  "biomas": {
+   "4": 98.9,
+   "5": 1.1
+  },
+  "inat": 8264
+ },
+ "CY": {
+  "nome": "Cyprus",
+  "continente": "Asia",
+  "x": 33.1,
+  "y": 34.9,
+  "caixa": [
+   32.3,
+   34.6,
+   34.1,
+   35.2
+  ],
+  "area": 7674,
+  "fauna": 707048,
+  "flora": 111073,
+  "biomas": {
+   "12": 100
+  },
+  "inat": 10289
+ },
+ "CU": {
+  "nome": "Cuba",
+  "continente": "North America",
+  "x": -78,
+  "y": 21.3,
+  "caixa": [
+   -84.9,
+   19.9,
+   -74.1,
+   23.2
+  ],
+  "area": 123485,
+  "fauna": 1611790,
+  "flora": 332430,
+  "biomas": {
+   "1": 25.6,
+   "2": 45.7,
+   "3": 9.5,
+   "9": 11.5,
+   "13": 3,
+   "14": 4.6
+  },
+  "inat": 6944
+ },
+ "HR": {
+  "nome": "Croatia",
+  "continente": "Europe",
+  "x": 16.4,
+  "y": 45.8,
+  "caixa": [
+   13.5,
+   42.9,
+   19.4,
+   46.5
+  ],
+  "area": 61352,
+  "fauna": 1246450,
+  "flora": 342641,
+  "biomas": {
+   "4": 70,
+   "12": 30
+  },
+  "inat": 8196
+ },
+ "CI": {
+  "nome": "Côte d’Ivoire",
+  "continente": "Africa",
+  "x": -5.6,
+  "y": 7.5,
+  "caixa": [
+   -8.6,
+   4.4,
+   -2.5,
+   10.7
+  ],
+  "area": 332464,
+  "fauna": 702412,
+  "flora": 241497,
+  "biomas": {
+   "1": 45.6,
+   "7": 54,
+   "14": 0.5
+  },
+  "inat": 8004
+ },
+ "CR": {
+  "nome": "Costa Rica",
+  "continente": "North America",
+  "x": -84.1,
+  "y": 10.1,
+  "caixa": [
+   -85.9,
+   8.1,
+   -82.6,
+   11.2
+  ],
+  "area": 57943,
+  "fauna": 32779817,
+  "flora": 1388384,
+  "biomas": {
+   "1": 80.6,
+   "2": 7.8,
+   "14": 11.6
+  },
+  "inat": 6924
+ },
+ "CD": {
+  "nome": "DR Congo",
+  "continente": "Africa",
+  "x": 23.5,
+  "y": -1.9,
+  "caixa": [
+   12.2,
+   -13.5,
+   31.3,
+   5.3
+  ],
+  "area": 2330429,
+  "fauna": 793457,
+  "flora": 705479,
+  "biomas": {
+   "1": 48.9,
+   "7": 50.9,
+   "9": 0.1
+  },
+  "inat": 7054
+ },
+ "CG": {
+  "nome": "Republic of the Congo",
+  "continente": "Africa",
+  "x": 15.9,
+  "y": 0.1,
+  "caixa": [
+   11.1,
+   -5,
+   18.6,
+   3.7
+  ],
+  "area": 354016,
+  "fauna": 150688,
+  "flora": 46512,
+  "biomas": {
+   "1": 65.4,
+   "7": 34.6
+  },
+  "inat": 7046
+ },
+ "KM": {
+  "nome": "Comoros",
+  "continente": "Africa",
+  "x": 43.3,
+  "y": -11.7,
+  "caixa": [
+   43.2,
+   -11.9,
+   43.5,
+   -11.4
+  ],
+  "area": 3176,
+  "fauna": 34178,
+  "flora": 22672,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 8421
+ },
+ "CO": {
+  "nome": "Colombia",
+  "continente": "South America",
+  "x": -73.2,
+  "y": 3.4,
+  "caixa": [
+   -79,
+   -4.2,
+   -66.9,
+   12.4
+  ],
+  "area": 1157737,
+  "fauna": 26694047,
+  "flora": 6175292,
+  "biomas": {
+   "1": 74.2,
+   "2": 5.8,
+   "7": 13.5,
+   "10": 2.7,
+   "13": 2.5,
+   "14": 1.1
+  },
+  "inat": 7196
+ },
+ "CN": {
+  "nome": "China",
+  "continente": "Asia",
+  "x": 106.3,
+  "y": 32.5,
+  "caixa": [
+   73.6,
+   20.3,
+   134.8,
+   53.6
+  ],
+  "area": 9450044,
+  "fauna": 7201639,
+  "flora": 6189989,
+  "biomas": {
+   "1": 16.4,
+   "4": 24.7,
+   "5": 5,
+   "8": 6.8,
+   "9": 1.1,
+   "10": 27,
+   "11": 0.6,
+   "13": 18.3
+  },
+  "inat": 6903
+ },
+ "MO": {
+  "nome": "Macao",
+  "continente": "Asia",
+  "x": 113.6,
+  "y": 22.1,
+  "caixa": [
+   113.5,
+   22.2,
+   113.5,
+   22.2
+  ],
+  "area": 176,
+  "fauna": 76632,
+  "flora": 20232,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10301
+ },
+ "HK": {
+  "nome": "Hong Kong",
+  "continente": "Asia",
+  "x": 114.1,
+  "y": 22.4,
+  "caixa": [
+   113.9,
+   22.3,
+   114.3,
+   22.6
+  ],
+  "area": 2296,
+  "fauna": 2266555,
+  "flora": 132405,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7613
+ },
+ "CL": {
+  "nome": "Chile",
+  "continente": "South America",
+  "x": -72.3,
+  "y": -38.2,
+  "caixa": [
+   -75.7,
+   -53.9,
+   -67,
+   -17.5
+  ],
+  "area": 769619,
+  "fauna": 17784755,
+  "flora": 840467,
+  "biomas": {
+   "4": 47.9,
+   "8": 3.7,
+   "10": 13.6,
+   "11": 1.6,
+   "12": 19.4,
+   "13": 13.7
+  },
+  "inat": 7182
+ },
+ "TD": {
+  "nome": "Chad",
+  "continente": "Africa",
+  "x": 18.6,
+  "y": 15.1,
+  "caixa": [
+   13.4,
+   7.5,
+   24,
+   23.4
+  ],
+  "area": 1273803,
+  "fauna": 52718,
+  "flora": 48287,
+  "biomas": {
+   "7": 67.4,
+   "13": 32.6
+  },
+  "inat": 7074
+ },
+ "CF": {
+  "nome": "Central African Republic",
+  "continente": "Africa",
+  "x": 20.9,
+  "y": 7,
+  "caixa": [
+   14.4,
+   2.3,
+   27.4,
+   11
+  ],
+  "area": 630613,
+  "fauna": 95986,
+  "flora": 53381,
+  "biomas": {
+   "1": 10.4,
+   "7": 89.6
+  },
+  "inat": 8356
+ },
+ "CV": {
+  "nome": "Cape Verde",
+  "continente": "Africa",
+  "x": -23.6,
+  "y": 15.1,
+  "caixa": [
+   -23.8,
+   14.9,
+   -23.4,
+   15.3
+  ],
+  "area": 7344,
+  "fauna": 141455,
+  "flora": 33016,
+  "biomas": {
+   "2": 100
+  },
+  "inat": 9445
+ },
+ "CA": {
+  "nome": "Canada",
+  "continente": "North America",
+  "x": -101.9,
+  "y": 60.3,
+  "caixa": [
+   -141,
+   41.7,
+   -55.7,
+   72
+  ],
+  "area": 10115019,
+  "fauna": 197869091,
+  "flora": 9013764,
+  "biomas": {
+   "4": 7.4,
+   "5": 7.8,
+   "6": 49.3,
+   "8": 4.7,
+   "11": 30.7
+  },
+  "inat": 6712
+ },
+ "CM": {
+  "nome": "Cameroon",
+  "continente": "Africa",
+  "x": 12.5,
+  "y": 4.6,
+  "caixa": [
+   8.5,
+   1.7,
+   16.2,
+   13.1
+  ],
+  "area": 483845,
+  "fauna": 433217,
+  "flora": 631276,
+  "biomas": {
+   "1": 52.7,
+   "7": 46.8,
+   "14": 0.5
+  },
+  "inat": 7546
+ },
+ "KH": {
+  "nome": "Cambodia",
+  "continente": "Asia",
+  "x": 104.5,
+  "y": 12.6,
+  "caixa": [
+   102.3,
+   10.4,
+   107.6,
+   14.7
+  ],
+  "area": 191056,
+  "fauna": 1059157,
+  "flora": 42745,
+  "biomas": {
+   "1": 34.2,
+   "2": 64.1,
+   "14": 1.7
+  },
+  "inat": 7002
+ },
+ "MM": {
+  "nome": "Myanmar",
+  "continente": "Asia",
+  "x": 95.8,
+  "y": 21.6,
+  "caixa": [
+   92.2,
+   10,
+   101.1,
+   28.5
+  ],
+  "area": 697106,
+  "fauna": 401497,
+  "flora": 100997,
+  "biomas": {
+   "1": 93,
+   "2": 0.1,
+   "3": 0.4,
+   "4": 2.1,
+   "5": 1,
+   "10": 0.6,
+   "14": 2.8
+  },
+  "inat": 6992
+ },
+ "BI": {
+  "nome": "Burundi",
+  "continente": "Africa",
+  "x": 29.9,
+  "y": -3.3,
+  "caixa": [
+   29,
+   -4.5,
+   30.8,
+   -2.3
+  ],
+  "area": 30987,
+  "fauna": 48590,
+  "flora": 91109,
+  "biomas": {
+   "1": 31.7,
+   "7": 67.7,
+   "9": 0.7
+  },
+  "inat": 7106
+ },
+ "BF": {
+  "nome": "Burkina Faso",
+  "continente": "Africa",
+  "x": -1.4,
+  "y": 12.7,
+  "caixa": [
+   -5.5,
+   9.4,
+   2.4,
+   15.1
+  ],
+  "area": 282916,
+  "fauna": 119652,
+  "flora": 161720,
+  "biomas": {
+   "7": 100
+  },
+  "inat": 8510
+ },
+ "BG": {
+  "nome": "Bulgaria",
+  "continente": "Europe",
+  "x": 25.2,
+  "y": 42.5,
+  "caixa": [
+   22.3,
+   41.2,
+   28.6,
+   44.2
+  ],
+  "area": 118774,
+  "fauna": 2843867,
+  "flora": 199709,
+  "biomas": {
+   "4": 98.7,
+   "8": 1,
+   "12": 0.3
+  },
+  "inat": 8241
+ },
+ "BN": {
+  "nome": "Brunei",
+  "continente": "Asia",
+  "x": 114.6,
+  "y": 4.4,
+  "caixa": [
+   114.1,
+   4,
+   115,
+   5
+  ],
+  "area": 8378,
+  "fauna": 39058,
+  "flora": 56251,
+  "biomas": {
+   "1": 91.7,
+   "14": 8.3
+  },
+  "inat": 7838
+ },
+ "BR": {
+  "nome": "Brazil",
+  "continente": "South America",
+  "x": -49.6,
+  "y": -12.1,
+  "caixa": [
+   -74,
+   -33.7,
+   -34.8,
+   5.3
+  ],
+  "area": 8565473,
+  "fauna": 29394797,
+  "flora": 13059751,
+  "biomas": {
+   "1": 59.6,
+   "2": 12.5,
+   "7": 25.9,
+   "9": 1.7,
+   "14": 0.4
+  },
+  "inat": 6878
+ },
+ "BW": {
+  "nome": "Botswana",
+  "continente": "Africa",
+  "x": 24.2,
+  "y": -22.1,
+  "caixa": [
+   20,
+   -26.9,
+   29.4,
+   -17.8
+  ],
+  "area": 594514,
+  "fauna": 1336272,
+  "flora": 86536,
+  "biomas": {
+   "7": 36.8,
+   "9": 6.4,
+   "13": 56.8
+  },
+  "inat": 7105
+ },
+ "BA": {
+  "nome": "Bosnia and Herzegovina",
+  "continente": "Europe",
+  "x": 18.1,
+  "y": 44.1,
+  "caixa": [
+   15.7,
+   42.6,
+   19.6,
+   45.3
+  ],
+  "area": 55416,
+  "fauna": 108566,
+  "flora": 48091,
+  "biomas": {
+   "4": 88.1,
+   "12": 11.9
+  },
+  "inat": 8268
+ },
+ "BO": {
+  "nome": "Bolivia",
+  "continente": "South America",
+  "x": -64.6,
+  "y": -16.7,
+  "caixa": [
+   -69.6,
+   -22.9,
+   -57.5,
+   -9.7
+  ],
+  "area": 1107930,
+  "fauna": 1633567,
+  "flora": 1144154,
+  "biomas": {
+   "1": 36.3,
+   "2": 18.9,
+   "7": 19.4,
+   "9": 4,
+   "10": 21.4
+  },
+  "inat": 6783
+ },
+ "BT": {
+  "nome": "Bhutan",
+  "continente": "Asia",
+  "x": 90,
+  "y": 27.5,
+  "caixa": [
+   88.7,
+   26.7,
+   92.1,
+   28.3
+  ],
+  "area": 44258,
+  "fauna": 556395,
+  "flora": 54958,
+  "biomas": {
+   "1": 22.5,
+   "3": 5.2,
+   "4": 12.1,
+   "5": 42.6,
+   "7": 3.3,
+   "10": 11.8,
+   "11": 2.5
+  },
+  "inat": 7707
+ },
+ "BJ": {
+  "nome": "Benin",
+  "continente": "Africa",
+  "x": 2.4,
+  "y": 10.3,
+  "caixa": [
+   0.8,
+   6.2,
+   3.8,
+   12.4
+  ],
+  "area": 124441,
+  "fauna": 275894,
+  "flora": 789263,
+  "biomas": {
+   "1": 0.9,
+   "7": 99.1
+  },
+  "inat": 8509
+ },
+ "BZ": {
+  "nome": "Belize",
+  "continente": "North America",
+  "x": -88.7,
+  "y": 17.2,
+  "caixa": [
+   -89.2,
+   15.9,
+   -88.1,
+   18.5
+  ],
+  "area": 27277,
+  "fauna": 5791501,
+  "flora": 151561,
+  "biomas": {
+   "1": 87.5,
+   "7": 0.3,
+   "14": 12.2
+  },
+  "inat": 6953
+ },
+ "BE": {
+  "nome": "Belgium",
+  "continente": "Europe",
+  "x": 4.8,
+  "y": 50.8,
+  "caixa": [
+   2.5,
+   49.5,
+   6.4,
+   51.5
+  ],
+  "area": 34704,
+  "fauna": 30770702,
+  "flora": 15207922,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 7008
+ },
+ "BY": {
+  "nome": "Belarus",
+  "continente": "Europe",
+  "x": 28.4,
+  "y": 53.8,
+  "caixa": [
+   23.2,
+   51.3,
+   32.7,
+   56.1
+  ],
+  "area": 215098,
+  "fauna": 555054,
+  "flora": 233796,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 7578
+ },
+ "BB": {
+  "nome": "Barbados",
+  "continente": "North America",
+  "x": -59.6,
+  "y": 13.2,
+  "caixa": [
+   -59.6,
+   13.1,
+   -59.4,
+   13.3
+  ],
+  "area": 836,
+  "fauna": 201648,
+  "flora": 11300,
+  "biomas": {
+   "13": 100
+  },
+  "inat": 10285
+ },
+ "BD": {
+  "nome": "Bangladesh",
+  "continente": "Asia",
+  "x": 89.7,
+  "y": 24.2,
+  "caixa": [
+   88,
+   20.8,
+   92.6,
+   26.6
+  ],
+  "area": 151469,
+  "fauna": 861046,
+  "flora": 52385,
+  "biomas": {
+   "1": 86.9,
+   "7": 0.2,
+   "14": 13
+  },
+  "inat": 7154
+ },
+ "BH": {
+  "nome": "Bahrain",
+  "continente": "Asia",
+  "x": 50.6,
+  "y": 26.1,
+  "caixa": [
+   50.5,
+   25.8,
+   50.6,
+   26.2
+  ],
+  "area": 858,
+  "fauna": 36620,
+  "flora": 2374,
+  "biomas": {},
+  "inat": 10284
+ },
+ "BS": {
+  "nome": "Bahamas",
+  "continente": "North America",
+  "x": -77.1,
+  "y": 26.4,
+  "caixa": [
+   -78.4,
+   24.3,
+   -77.7,
+   25.2
+  ],
+  "area": 23511,
+  "fauna": 921516,
+  "flora": 73136,
+  "biomas": {
+   "3": 71.1,
+   "14": 28.9
+  },
+  "inat": 7313
+ },
+ "AZ": {
+  "nome": "Azerbaijan",
+  "continente": "Asia",
+  "x": 47.2,
+  "y": 40.4,
+  "caixa": [
+   45,
+   38.4,
+   50.4,
+   41.9
+  ],
+  "area": 90463,
+  "fauna": 193466,
+  "flora": 88868,
+  "biomas": {
+   "4": 37,
+   "8": 5.7,
+   "13": 57.4
+  },
+  "inat": 8434
+ },
+ "AT": {
+  "nome": "Austria",
+  "continente": "Europe",
+  "x": 14.1,
+  "y": 47.5,
+  "caixa": [
+   9.5,
+   46.4,
+   17.1,
+   49
+  ],
+  "area": 90958,
+  "fauna": 9267346,
+  "flora": 9471367,
+  "biomas": {
+   "4": 45.8,
+   "5": 54.2
+  },
+  "inat": 8057
+ },
+ "AU": {
+  "nome": "Australia",
+  "continente": "Oceania",
+  "x": 134,
+  "y": -24.1,
+  "caixa": [
+   113.2,
+   -39.1,
+   153.6,
+   -10.7
+  ],
+  "area": 7790804,
+  "fauna": 139506887,
+  "flora": 29678979,
+  "biomas": {
+   "1": 0.6,
+   "4": 7.5,
+   "7": 28.6,
+   "8": 7.9,
+   "12": 9.9,
+   "13": 45.6
+  },
+  "inat": 6744
+ },
+ "HM": {
+  "nome": "Heard and McDonald Islands",
+  "continente": "Oceans",
+  "x": 73.5,
+  "y": -53.1,
+  "caixa": [
+   73.3,
+   -53.2,
+   73.8,
+   -53
+  ],
+  "area": 917,
+  "fauna": 176533,
+  "flora": 2229,
+  "biomas": {
+   "11": 100
+  },
+  "inat": 10293
+ },
+ "NF": {
+  "nome": "Norfolk Island",
+  "continente": "Oceania",
+  "x": 168,
+  "y": -29,
+  "caixa": [
+   167.9,
+   -29.1,
+   168,
+   -29
+  ],
+  "area": 250,
+  "fauna": 96446,
+  "flora": 13144,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 7333
+ },
+ "AM": {
+  "nome": "Armenia",
+  "continente": "Asia",
+  "x": 44.8,
+  "y": 40.5,
+  "caixa": [
+   43.4,
+   38.9,
+   46.6,
+   41.3
+  ],
+  "area": 33162,
+  "fauna": 393685,
+  "flora": 142981,
+  "biomas": {
+   "4": 44.6,
+   "8": 55.4
+  },
+  "inat": 8433
+ },
+ "AR": {
+  "nome": "Argentina",
+  "continente": "South America",
+  "x": -64.2,
+  "y": -33.5,
+  "caixa": [
+   -73.6,
+   -52.4,
+   -53.7,
+   -21.8
+  ],
+  "area": 2827546,
+  "fauna": 14562401,
+  "flora": 1373262,
+  "biomas": {
+   "1": 3.2,
+   "4": 3.1,
+   "7": 22.8,
+   "8": 56.3,
+   "9": 2.6,
+   "10": 12
+  },
+  "inat": 7190
+ },
+ "AG": {
+  "nome": "Antigua and Barbuda",
+  "continente": "North America",
+  "x": -61.8,
+  "y": 17.4,
+  "caixa": [
+   -61.9,
+   17,
+   -61.7,
+   17.2
+  ],
+  "area": 1185,
+  "fauna": 113529,
+  "flora": 9229,
+  "biomas": {
+   "1": 18.2,
+   "2": 45.5,
+   "13": 36.3
+  },
+  "inat": 10283
+ },
+ "AO": {
+  "nome": "Angola",
+  "continente": "Africa",
+  "x": 18,
+  "y": -12.2,
+  "caixa": [
+   11.7,
+   -18,
+   24,
+   -5.9
+  ],
+  "area": 1276011,
+  "fauna": 271054,
+  "flora": 174737,
+  "biomas": {
+   "1": 0.2,
+   "2": 0.8,
+   "7": 88,
+   "9": 5,
+   "10": 0.8,
+   "13": 5.1,
+   "14": 0.1
+  },
+  "inat": 7100
+ },
+ "AD": {
+  "nome": "Andorra",
+  "continente": "Europe",
+  "x": 1.5,
+  "y": 42.5,
+  "caixa": [
+   1.4,
+   42.4,
+   1.7,
+   42.6
+  ],
+  "area": 774,
+  "fauna": 95126,
+  "flora": 91257,
+  "biomas": {
+   "4": 100
+  },
+  "inat": 8226
+ },
+ "DZ": {
+  "nome": "Algeria",
+  "continente": "Africa",
+  "x": 2.8,
+  "y": 27.4,
+  "caixa": [
+   -8.7,
+   19,
+   12,
+   37.1
+  ],
+  "area": 2343178,
+  "fauna": 359376,
+  "flora": 220396,
+  "biomas": {
+   "5": 0.2,
+   "7": 1.4,
+   "9": 0.6,
+   "12": 12.8,
+   "13": 85
+  },
+  "inat": 7300
+ },
+ "AL": {
+  "nome": "Albania",
+  "continente": "Europe",
+  "x": 20.1,
+  "y": 40.7,
+  "caixa": [
+   19.3,
+   39.7,
+   21,
+   42.6
+  ],
+  "area": 31788,
+  "fauna": 162824,
+  "flora": 58087,
+  "biomas": {
+   "4": 8.1,
+   "12": 91.9
+  },
+  "inat": 8505
+ },
+ "AF": {
+  "nome": "Afghanistan",
+  "continente": "Asia",
+  "x": 66.5,
+  "y": 34.2,
+  "caixa": [
+   60.5,
+   29.4,
+   74.9,
+   38.5
+  ],
+  "area": 659933,
+  "fauna": 52097,
+  "flora": 541004,
+  "biomas": {
+   "5": 2.4,
+   "8": 0.6,
+   "10": 19.4,
+   "13": 77.6
+  },
+  "inat": 7341
+ },
+ "AQ": {
+  "nome": "Antarctica",
+  "continente": "Antarctica",
+  "x": 35.9,
+  "y": -79.8,
+  "caixa": [
+   -180,
+   -90,
+   180,
+   -63.2
+  ],
+  "area": 12361887,
+  "fauna": 3021807,
+  "flora": 70334,
+  "biomas": {
+   "11": 100
+  },
+  "inat": null
+ },
+ "SX": {
+  "nome": "Sint Maarten",
+  "continente": "North America",
+  "x": -63.1,
+  "y": 18,
+  "caixa": [
+   -63.1,
+   18,
+   -63,
+   18.1
+  ],
+  "area": 272,
+  "fauna": 47374,
+  "flora": 5248,
+  "biomas": {
+   "13": 100
+  },
+  "inat": 10411
+ },
+ "TV": {
+  "nome": "Tuvalu",
+  "continente": "Oceania",
+  "x": 179.2,
+  "y": -8.5,
+  "caixa": [
+   179.2,
+   -8.5,
+   179.2,
+   -8.5
+  ],
+  "area": 283,
+  "fauna": 11906,
+  "flora": 1043,
+  "biomas": {
+   "1": 100
+  },
+  "inat": 10315
+ }
+}
